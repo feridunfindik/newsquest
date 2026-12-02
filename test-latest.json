@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-02",
-  "generated": "2026-12-02 08:44 JST",
+  "date": "2026-12-03",
+  "generated": "2026-12-03 08:46 JST",
   "questions": [
     {
-      "question": "Trump'a göre Türkiye, F-35 savaş uçaklarını alabilmek için hangi sistemden kurtulmayı kabul etti?",
+      "question": "TÜİK, kasım ayı enflasyon rakamlarını ne zaman açıklayacak?",
       "options": [
-        "Çin yapımı HQ-9 hava savunma sistemleri",
-        "Rus yapımı S-300 hava savunma sistemleri",
-        "Amerikan yapımı Patriot hava savunma sistemleri",
-        "Rus yapımı S-400 hava savunma sistemleri"
+        "Gelecek hafta",
+        "Ekim ayında",
+        "Yarın",
+        "Bugün"
       ],
       "answer": 3,
-      "explanation": "Özete göre Trump, Türkiye'nin F-35'leri alabilmek için Rus yapımı S-400 sistemlerinden kurtulmayı kabul ettiğini söyledi.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Trump, F-35 açıklamasını yaparken Beyaz Saray'da kimi ağırlıyordu?",
-      "options": [
-        "Çin Devlet Başkanı Şi Cinping'i",
-        "Rusya Devlet Başkanı Vladimir Putin'i",
-        "Ukrayna Devlet Başkanı Volodimir Zelenskiy'i",
-        "Azerbaycan Cumhurbaşkanı İlham Aliyev'i"
-      ],
-      "answer": 3,
-      "explanation": "Özet, Trump'ın açıklamayı Beyaz Saray'da Azerbaycan Cumhurbaşkanı İlham Aliyev'i ağırlarken yaptığını belirtiyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Kar yağışı nedeniyle eğitime ara verilen illerden biri hangisidir?",
-      "options": [
-        "İzmir",
-        "Bursa",
-        "Antalya",
-        "Konya"
-      ],
-      "answer": 3,
-      "explanation": "Özet, Hakkari, Konya, Tekirdağ ve Kırklareli'nin bazı ilçelerinde 2 Aralık'ta eğitime ara verildiğini belirtiyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html"
-    },
-    {
-      "question": "Konya'da eğitime ara verilen ilçelerden biri hangisidir?",
-      "options": [
-        "Meram",
-        "Selçuklu",
-        "Karatay",
-        "Beyşehir"
-      ],
-      "answer": 3,
-      "explanation": "Özet, Konya'da Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir'de okulların bir gün tatil edildiğini belirtiyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html"
-    },
-    {
-      "question": "Beşiktaş'taki gece kulübü yangını hangi tarihte çıktı?",
-      "options": [
-        "2 Mayıs 2024",
-        "2 Nisan 2023",
-        "2 Nisan 2024",
-        "12 Nisan 2024"
-      ],
-      "answer": 2,
-      "explanation": "Özet, yangının 2 Nisan 2024'te çıktığını ve 29 kişinin öldüğünü belirtiyor.",
+      "explanation": "Özet, TÜİK'in kasım ayı enflasyon rakamlarını bugün açıklayacağını belirtiyor.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Savcı, 5 sanık için 'olası kastla kasten öldürme' suçundan kaç kez 20 ila 25 yıl hapis istedi?",
+      "question": "AA Finans anketine göre ekonomistler, kasım ayı yıllık enflasyonunun yüzde kaç olmasını bekliyor?",
       "options": [
-        "28'er kez",
-        "17'şer kez",
-        "22'şer kez",
-        "29'ar kez"
+        "Yüzde 30,10",
+        "Yüzde 1,13",
+        "Yüzde 29,77",
+        "Yüzde 2,58"
       ],
       "answer": 0,
-      "explanation": "Özet, savcının 5 sanık için 28'er kez 20 ila 25 yıl hapis istediğini belirtiyor.",
+      "explanation": "Özet, AA Finans anketine katılan 20 ekonomistin yıllık enflasyonun yüzde 30,10 olmasını beklediğini belirtiyor.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Üçüncü çeyrekte tarım sektörü yüzde kaç büyüdü?",
+      "question": "Konya'da kaç ilçede eğitime ara verildi?",
       "options": [
-        "Yüzde 19",
-        "Yüzde 24",
-        "Yüzde 143",
-        "Yüzde 90"
+        "14 ilçede",
+        "4 ilçede",
+        "20 ilçede",
+        "8 ilçede"
       ],
       "answer": 0,
-      "explanation": "Özet, üçüncü çeyrekte tarım sektörünün yüzde 19 büyüdüğünü belirtiyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+      "explanation": "Özet, Konya'da 14 ilçede okulların tatil edildiğini belirtiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html"
     },
     {
-      "question": "Bakan Yumaklı'ya göre bu yıl bitkisel üretim ne kadar olacak?",
+      "question": "Edirne ve Tekirdağ'ın bazı ilçelerinde eğitime nasıl ara verildi?",
       "options": [
-        "143 milyon tonun üzerinde",
-        "19 milyon tonun üzerinde",
-        "24 milyon tonun üzerinde",
-        "90 milyon tonun üzerinde"
+        "Sadece anaokulları tatil edildi",
+        "Taşımalı eğitime ara verildi",
+        "Eğitim uzaktan devam etti",
+        "Tüm okullar bir hafta tatil edildi"
       ],
-      "answer": 0,
-      "explanation": "Özet, bu yıl 143 milyon tonun üzerinde bitkisel üretimle rekor kırılacağını belirtiyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+      "answer": 1,
+      "explanation": "Özet, Edirne ve Tekirdağ'ın bazı ilçelerinde taşımalı eğitime ara verildiğini belirtiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html"
     },
     {
-      "question": "Kaçak botoks operasyonu kaç ilde düzenlendi?",
+      "question": "Cumhurbaşkanı Erdoğan'ın kabul ettiği heyette DEM Parti Eş Genel Başkanı olarak kim yer aldı?",
       "options": [
-        "13 ilde",
-        "22 ilde",
-        "50 ilde",
-        "500 ilde"
+        "Efkan Ala",
+        "Tuncer Bakırhan",
+        "Pervin Buldan",
+        "Ayşegül Doğan"
       ],
-      "answer": 0,
-      "explanation": "Özet, Ankara merkezli 13 ilde düzenlenen operasyonda 50 şüphelinin gözaltına alındığını belirtiyor.",
+      "answer": 1,
+      "explanation": "Özet, görüşmeye DEM Parti Eş Genel Başkanı Tuncer Bakırhan'ın katıldığını belirtiyor.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452"
+      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477"
     },
     {
-      "question": "Operasyonda ne kadar vergi kaybının önüne geçildi?",
+      "question": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini nerede kabul etti?",
       "options": [
-        "13 milyon lira",
-        "50 milyon lira",
-        "500 milyon lira",
-        "143 milyon lira"
+        "TBMM'de",
+        "Cumhurbaşkanlığı Külliyesi'nde",
+        "Çankaya Köşkü'nde",
+        "AK Parti Genel Merkezi'nde"
       ],
-      "answer": 2,
-      "explanation": "Özet, aramalarda çok sayıda ürün ele geçirilirken 500 milyon lira tutarında vergi kaybının önüne geçildiğini belirtiyor.",
+      "answer": 1,
+      "explanation": "Özet, kabulün Cumhurbaşkanlığı Külliyesi'nde ve basına kapalı gerçekleştirildiğini belirtiyor.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452"
+      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477"
+    },
+    {
+      "question": "Gazze'de selden etkilenen çadır sayısı kaçtır?",
+      "options": [
+        "2,1 milyon",
+        "20 binden fazla",
+        "1,4 milyon",
+        "20 bin tam olarak"
+      ],
+      "answer": 1,
+      "explanation": "Özet, Gazze'de şiddetli yağışlar nedeniyle 20 binden fazla çadırı sel bastığını belirtiyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Birleşmiş Milletler verilerine göre Gazze nüfusunun ne kadarı çadırlarda ya da derme çatma barınaklarda yaşıyor?",
+      "options": [
+        "20 binden fazla",
+        "Yaklaşık 2 milyon",
+        "2,1 milyon",
+        "Yaklaşık 1,4 milyon"
+      ],
+      "answer": 3,
+      "explanation": "Özet, Birleşmiş Milletler verilerine göre Gazze'nin 2,1 milyonluk nüfusunun yaklaşık 1,4 milyonunun çadırlarda yaşadığını belirtiyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Gaziantep baklavası hangi listeye kaydedildi?",
+      "options": [
+        "UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi",
+        "UNESCO Dünya Mirası Listesi",
+        "UNESCO Somut Kültürel Miras Listesi",
+        "Türkiye Coğrafi İşaret Listesi"
+      ],
+      "answer": 0,
+      "explanation": "Özet, Gaziantep baklavasının UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'ne kaydedildiğini belirtiyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+    },
+    {
+      "question": "Baklava adaylık dosyası Türkiye ile birlikte hangi ülkeyle hazırlandı?",
+      "options": [
+        "Azerbaycan",
+        "Yunanistan",
+        "Çin",
+        "Kırgızistan"
+      ],
+      "answer": 0,
+      "explanation": "Özet, baklava adaylık dosyasının Türkiye ve Azerbaycan tarafından hazırlandığını belirtiyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
     }
   ]
 }

@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-03",
+  "news": {
+    "articles": [
+      {
+        "cat": "💹 Ekonomi",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80b1/live/6763a250-ee60-11f1-b48a-a788ca38e8ae.jpg",
+        "source": "BBC Türkçe",
+        "summary": "Türkiye İstatistik Kurumu (TÜİK), kasım ayı enflasyon rakamlarını bugün açıklayacak. AA Finans anketine katılan 20 ekonomist, yıllık enflasyonun yüzde 30,10, aylık enflasyonun yüzde 1,13 olmasını bekliyor. Bloomberg HT anketinde de yıllık beklenti yüzde 30,10 çıktı. Ekim ayında enflasyon aylık yüzde 2,58, yıllık yüzde 29,77 olmuştu.",
+        "time": "2 Aralık 18:11",
+        "title": "Enflasyon rakamları açıklanacak: Yeniden %30'un üzerine çıkması bekleniyor",
+        "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "source": "TRT Haber",
+        "summary": "Yoğun kar yağışı nedeniyle Konya, Karaman, Aksaray, Çanakkale, Kırklareli, Kırşehir, Kırıkkale ve Ordu'nun bazı ilçelerinde bugün eğitime ara verildi. Konya'da 14 ilçede, Karaman'da kent merkezi ve 4 ilçede okullar tatil edildi. Edirne ve Tekirdağ'ın bazı ilçelerinde ise taşımalı eğitime ara verildi.",
+        "time": "2 Aralık 20:00",
+        "title": "Bazı il ve ilçelerde eğitime kar tatili",
+        "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/kar-tatil-aa-2330857.jpg"
+      },
+      {
+        "cat": "🏛️ Siyaset",
+        "source": "Anadolu Ajansı",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde DEM Parti heyetini kabul etti. Görüşmeye TBMM Başkanvekili ve DEM Parti Van Milletvekili Pervin Buldan, DEM Parti Eş Genel Başkanı Tuncer Bakırhan ve DEM Parti Sözcüsü Ayşegül Doğan katıldı. AK Parti Genel Başkanvekili Efkan Ala ile AK Parti Bursa Milletvekili Cemalettin Kani Torun da görüşmede hazır bulundu. Kabul, basına kapalı gerçekleştirildi.",
+        "time": "2 Aralık 15:41",
+        "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/02/thumbs_b_c_fdb3b1bcde9f603566f77a0fff758c6e.jpg"
+      },
+      {
+        "cat": "🌍 Dünya",
+        "source": "DW Türkçe",
+        "summary": "Gazze'de şiddetli yağışlar nedeniyle 20 binden fazla çadırı sel bastı. Hamas, salı akşamı başlayan yağışların ardından çadırlarda yaşayan ailelerin, çocukların ve yaşlıların zor durumda olduğunu açıkladı. Birleşmiş Milletler verilerine göre Gazze'nin 2,1 milyonluk nüfusunun yaklaşık 1,4 milyonu çadırlarda ya da derme çatma barınaklarda yaşıyor.",
+        "time": "2 Aralık 21:41",
+        "title": "Gazze'yi şimdi de sel vurdu: 20 binden fazla çadır sular altında",
+        "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "cat": "🏠 Yaşam",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b102549716333c09cfed109.jpg",
+        "source": "Hürriyet",
+        "summary": "Gaziantep baklavası, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'ne kaydedildi. Türkiye ve Azerbaycan tarafından hazırlanan ortak adaylık dosyası, Çin'in Xiamen kentinde düzenlenen 21. Oturum toplantısında kabul edildi. Aynı oturumda geleneksel keçe yapımı da listeye alındı; Türkiye'nin listedeki unsur sayısı 34'e ulaştı.",
+        "time": "2 Aralık 17:08",
+        "title": "Gaziantep baklavası UNESCO tarafından tescillendi",
+        "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+      }
+    ],
+    "date": "2026-12-03",
+    "updated": "2026-12-03 02:47 TSİ"
+  },
+  "quiz": {
+    "date": "2026-12-03",
+    "generated": "2026-12-03 08:46 JST",
+    "questions": [
+      {
+        "question": "TÜİK, kasım ayı enflasyon rakamlarını ne zaman açıklayacak?",
+        "options": [
+          "Gelecek hafta",
+          "Ekim ayında",
+          "Yarın",
+          "Bugün"
+        ],
+        "answer": 3,
+        "explanation": "Özet, TÜİK'in kasım ayı enflasyon rakamlarını bugün açıklayacağını belirtiyor.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "AA Finans anketine göre ekonomistler, kasım ayı yıllık enflasyonunun yüzde kaç olmasını bekliyor?",
+        "options": [
+          "Yüzde 30,10",
+          "Yüzde 1,13",
+          "Yüzde 29,77",
+          "Yüzde 2,58"
+        ],
+        "answer": 0,
+        "explanation": "Özet, AA Finans anketine katılan 20 ekonomistin yıllık enflasyonun yüzde 30,10 olmasını beklediğini belirtiyor.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Konya'da kaç ilçede eğitime ara verildi?",
+        "options": [
+          "14 ilçede",
+          "4 ilçede",
+          "20 ilçede",
+          "8 ilçede"
+        ],
+        "answer": 0,
+        "explanation": "Özet, Konya'da 14 ilçede okulların tatil edildiğini belirtiyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html"
+      },
+      {
+        "question": "Edirne ve Tekirdağ'ın bazı ilçelerinde eğitime nasıl ara verildi?",
+        "options": [
+          "Sadece anaokulları tatil edildi",
+          "Taşımalı eğitime ara verildi",
+          "Eğitim uzaktan devam etti",
+          "Tüm okullar bir hafta tatil edildi"
+        ],
+        "answer": 1,
+        "explanation": "Özet, Edirne ve Tekirdağ'ın bazı ilçelerinde taşımalı eğitime ara verildiğini belirtiyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html"
+      },
+      {
+        "question": "Cumhurbaşkanı Erdoğan'ın kabul ettiği heyette DEM Parti Eş Genel Başkanı olarak kim yer aldı?",
+        "options": [
+          "Efkan Ala",
+          "Tuncer Bakırhan",
+          "Pervin Buldan",
+          "Ayşegül Doğan"
+        ],
+        "answer": 1,
+        "explanation": "Özet, görüşmeye DEM Parti Eş Genel Başkanı Tuncer Bakırhan'ın katıldığını belirtiyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477"
+      },
+      {
+        "question": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini nerede kabul etti?",
+        "options": [
+          "TBMM'de",
+          "Cumhurbaşkanlığı Külliyesi'nde",
+          "Çankaya Köşkü'nde",
+          "AK Parti Genel Merkezi'nde"
+        ],
+        "answer": 1,
+        "explanation": "Özet, kabulün Cumhurbaşkanlığı Külliyesi'nde ve basına kapalı gerçekleştirildiğini belirtiyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477"
+      },
+      {
+        "question": "Gazze'de selden etkilenen çadır sayısı kaçtır?",
+        "options": [
+          "2,1 milyon",
+          "20 binden fazla",
+          "1,4 milyon",
+          "20 bin tam olarak"
+        ],
+        "answer": 1,
+        "explanation": "Özet, Gazze'de şiddetli yağışlar nedeniyle 20 binden fazla çadırı sel bastığını belirtiyor.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Birleşmiş Milletler verilerine göre Gazze nüfusunun ne kadarı çadırlarda ya da derme çatma barınaklarda yaşıyor?",
+        "options": [
+          "20 binden fazla",
+          "Yaklaşık 2 milyon",
+          "2,1 milyon",
+          "Yaklaşık 1,4 milyon"
+        ],
+        "answer": 3,
+        "explanation": "Özet, Birleşmiş Milletler verilerine göre Gazze'nin 2,1 milyonluk nüfusunun yaklaşık 1,4 milyonunun çadırlarda yaşadığını belirtiyor.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Gaziantep baklavası hangi listeye kaydedildi?",
+        "options": [
+          "UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi",
+          "UNESCO Dünya Mirası Listesi",
+          "UNESCO Somut Kültürel Miras Listesi",
+          "Türkiye Coğrafi İşaret Listesi"
+        ],
+        "answer": 0,
+        "explanation": "Özet, Gaziantep baklavasının UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'ne kaydedildiğini belirtiyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+      },
+      {
+        "question": "Baklava adaylık dosyası Türkiye ile birlikte hangi ülkeyle hazırlandı?",
+        "options": [
+          "Azerbaycan",
+          "Yunanistan",
+          "Çin",
+          "Kırgızistan"
+        ],
+        "answer": 0,
+        "explanation": "Özet, baklava adaylık dosyasının Türkiye ve Azerbaycan tarafından hazırlandığını belirtiyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+      }
+    ]
+  }
+}
