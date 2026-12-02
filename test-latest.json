@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02 08:44 JST",
+  "questions": [
+    {
+      "question": "Trump'a göre Türkiye, F-35 savaş uçaklarını alabilmek için hangi sistemden kurtulmayı kabul etti?",
+      "options": [
+        "Çin yapımı HQ-9 hava savunma sistemleri",
+        "Rus yapımı S-300 hava savunma sistemleri",
+        "Amerikan yapımı Patriot hava savunma sistemleri",
+        "Rus yapımı S-400 hava savunma sistemleri"
+      ],
+      "answer": 3,
+      "explanation": "Özete göre Trump, Türkiye'nin F-35'leri alabilmek için Rus yapımı S-400 sistemlerinden kurtulmayı kabul ettiğini söyledi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Trump, F-35 açıklamasını yaparken Beyaz Saray'da kimi ağırlıyordu?",
+      "options": [
+        "Çin Devlet Başkanı Şi Cinping'i",
+        "Rusya Devlet Başkanı Vladimir Putin'i",
+        "Ukrayna Devlet Başkanı Volodimir Zelenskiy'i",
+        "Azerbaycan Cumhurbaşkanı İlham Aliyev'i"
+      ],
+      "answer": 3,
+      "explanation": "Özet, Trump'ın açıklamayı Beyaz Saray'da Azerbaycan Cumhurbaşkanı İlham Aliyev'i ağırlarken yaptığını belirtiyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Kar yağışı nedeniyle eğitime ara verilen illerden biri hangisidir?",
+      "options": [
+        "İzmir",
+        "Bursa",
+        "Antalya",
+        "Konya"
+      ],
+      "answer": 3,
+      "explanation": "Özet, Hakkari, Konya, Tekirdağ ve Kırklareli'nin bazı ilçelerinde 2 Aralık'ta eğitime ara verildiğini belirtiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html"
+    },
+    {
+      "question": "Konya'da eğitime ara verilen ilçelerden biri hangisidir?",
+      "options": [
+        "Meram",
+        "Selçuklu",
+        "Karatay",
+        "Beyşehir"
+      ],
+      "answer": 3,
+      "explanation": "Özet, Konya'da Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir'de okulların bir gün tatil edildiğini belirtiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html"
+    },
+    {
+      "question": "Beşiktaş'taki gece kulübü yangını hangi tarihte çıktı?",
+      "options": [
+        "2 Mayıs 2024",
+        "2 Nisan 2023",
+        "2 Nisan 2024",
+        "12 Nisan 2024"
+      ],
+      "answer": 2,
+      "explanation": "Özet, yangının 2 Nisan 2024'te çıktığını ve 29 kişinin öldüğünü belirtiyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Savcı, 5 sanık için 'olası kastla kasten öldürme' suçundan kaç kez 20 ila 25 yıl hapis istedi?",
+      "options": [
+        "28'er kez",
+        "17'şer kez",
+        "22'şer kez",
+        "29'ar kez"
+      ],
+      "answer": 0,
+      "explanation": "Özet, savcının 5 sanık için 28'er kez 20 ila 25 yıl hapis istediğini belirtiyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Üçüncü çeyrekte tarım sektörü yüzde kaç büyüdü?",
+      "options": [
+        "Yüzde 19",
+        "Yüzde 24",
+        "Yüzde 143",
+        "Yüzde 90"
+      ],
+      "answer": 0,
+      "explanation": "Özet, üçüncü çeyrekte tarım sektörünün yüzde 19 büyüdüğünü belirtiyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+    },
+    {
+      "question": "Bakan Yumaklı'ya göre bu yıl bitkisel üretim ne kadar olacak?",
+      "options": [
+        "143 milyon tonun üzerinde",
+        "19 milyon tonun üzerinde",
+        "24 milyon tonun üzerinde",
+        "90 milyon tonun üzerinde"
+      ],
+      "answer": 0,
+      "explanation": "Özet, bu yıl 143 milyon tonun üzerinde bitkisel üretimle rekor kırılacağını belirtiyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+    },
+    {
+      "question": "Kaçak botoks operasyonu kaç ilde düzenlendi?",
+      "options": [
+        "13 ilde",
+        "22 ilde",
+        "50 ilde",
+        "500 ilde"
+      ],
+      "answer": 0,
+      "explanation": "Özet, Ankara merkezli 13 ilde düzenlenen operasyonda 50 şüphelinin gözaltına alındığını belirtiyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452"
+    },
+    {
+      "question": "Operasyonda ne kadar vergi kaybının önüne geçildi?",
+      "options": [
+        "13 milyon lira",
+        "50 milyon lira",
+        "500 milyon lira",
+        "143 milyon lira"
+      ],
+      "answer": 2,
+      "explanation": "Özet, aramalarda çok sayıda ürün ele geçirilirken 500 milyon lira tutarında vergi kaybının önüne geçildiğini belirtiyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-30",
+  "news": {
+    "date": "2026-11-30",
+    "updated": "2026-11-30 02:46 TSİ",
+    "articles": [
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "30 Kasım 02:03",
+        "title": "İspanya'da Halk Partisi lideri Alberto Nunez Feijoo seçim zaferini ilan etti",
+        "summary": "İspanya'da yapılan erken genel seçimleri merkez sağdaki Halk Partisi kazandı. Parti lideri Alberto Nunez Feijoo, seçim zaferini ilan etti. Halk Partisi'nin oyların yüzde 32'sinden fazlasını alması bekleniyor. Seçime katılım, 1970'lerden bu yana görülen en yüksek seviyeye ulaştı.",
+        "url": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Türkçe",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e69c/live/1c76bc60-ec48-11f1-99a1-253766e7ad8b.png"
+      },
+      {
+        "cat": "🌍 Dünya",
+        "time": "29 Kasım 23:42",
+        "title": "İran: Hürmüz Boğazı'nda bugün 3. petrol tankeri mayına çarparak patladı",
+        "summary": "Hürmüz Boğazı'nda bugün üçüncü bir petrol tankeri deniz mayınına çarparak patladı. İran Devrim Muhafızları, tankerin Umman'a ait Ganem Adası'na 2 kilometre mesafede mayına çarptığını duyurdu. Sabah saatlerinde de iki tanker aynı bölgede mayına çarparak alev almıştı. İran, belirlediği rota dışında geçen gemileri hedef alacağını açıklamıştı.",
+        "url": "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi-43395547",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0c8e2d716333c09cfec698.jpg"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "time": "30 Kasım 00:40",
+        "title": "Asgari ücret maratonu başlıyor",
+        "summary": "Milyonlarca çalışanı ilgilendiren yeni asgari ücret için görüşmeler aralık ayında başlıyor. Hükümet, işçi ve işveren temsilcilerinden oluşan Asgari Ücret Tespit Komisyonu, ilk toplantıda takvimi belirleyecek. Komisyonun 4 toplantı yapması ve kararını 31 Aralık'a kadar açıklaması bekleniyor. Yeni ücret 1 Ocak 2027'de yürürlüğe girecek. Mevcut asgari ücret net 28 bin 75 lira 50 kuruş.",
+        "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2422000/asgari-ucret-2422212.jpg"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "time": "29 Kasım 12:00",
+        "title": "İstanbul'da kuvvetli rüzgar ve yağış hayatı olumsuz etkiliyor",
+        "summary": "Sibirya kökenli soğuk hava dalgası İstanbul'da kuvvetli rüzgar ve yağışa yol açtı. Ulaşımda aksamalar yaşandı; Şehir Hatları'nın bazı seferleri iptal edildi, iki teleferik hattı çalışmadı. Çatalca'da Karamandere'nin taşması sonucu mahsur kalan 66 kişi kurtarıldı. Trakya'da da etkili olan fırtınanın 1 Aralık Salı gününe kadar sürmesi bekleniyor.",
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-kuvvetli-ruzgar-ve-yagis-hayati-olumsuz-etkiliyor/4141896",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_400794d098d6d7c47c6f7e95e9dc40b8.jpg"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "time": "29 Kasım 18:00",
+        "title": "Sendikalardan Kartal'da ortak eylem: Gündem fon krizi ve asgari ücret",
+        "summary": "Farklı sendikalar ve basın örgütlerinden binlerce kişi İstanbul Kartal'da ortak eylem düzenledi. Katılımcılar düşük maaşlara, işçi ölümlerine ve fon kriziyle ortaya çıkan yolsuzluğa tepki gösterdi. Sendikalar, eylemi fon krizi ve asgari ücret gündemiyle düzenledi.",
+        "url": "https://www.dw.com/tr/sendikalardan-kartal-da-ortak-eylem-gündem-fon-krizi-ve-asgari-ücret/a-80090770?maca=tur-rss-tur-all-1495-rdf",
+        "source": "DW Türkçe"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-11-30",
+    "generated": "2026-11-30 08:48 JST",
+    "questions": [
+      {
+        "question": "İspanya'daki erken genel seçimleri hangi parti kazandı?",
+        "options": [
+          "Halk Partisi",
+          "Sosyalist Parti",
+          "Yeşiller Partisi",
+          "Vox"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre erken genel seçimleri merkez sağdaki Halk Partisi kazandı.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Halk Partisi'nin oy oranı hakkında özet ne söylüyor?",
+        "options": [
+          "Oyların yüzde 32'sinden azını alması bekleniyor",
+          "Oyların yüzde 22'sinden fazlasını alması bekleniyor",
+          "Oyların yüzde 42'sinden fazlasını alması bekleniyor",
+          "Oyların yüzde 32'sinden fazlasını alması bekleniyor"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre Halk Partisi'nin oyların yüzde 32'sinden fazlasını alması bekleniyor.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Hürmüz Boğazı'nda bugün kaç petrol tankeri deniz mayınına çarptı?",
+        "options": [
+          "İki",
+          "Dört",
+          "Üç",
+          "Bir"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre bugün üçüncü bir petrol tankeri mayına çarparak patladı; sabah saatlerinde de iki tanker alev almıştı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi-43395547"
+      },
+      {
+        "question": "Üçüncü tanker mayına nerede çarptı?",
+        "options": [
+          "Hürmüz Boğazı'nın kuzeyinde",
+          "Umman'a ait Ganem Adası'na 20 kilometre mesafede",
+          "Basra Körfezi'nin ortasında",
+          "Umman'a ait Ganem Adası'na 2 kilometre mesafede"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre tanker, Umman'a ait Ganem Adası'na 2 kilometre mesafede mayına çarptı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi-43395547"
+      },
+      {
+        "question": "Asgari Ücret Tespit Komisyonu'nun kararını ne zamana kadar açıklaması bekleniyor?",
+        "options": [
+          "1 Ocak'a kadar",
+          "1 Aralık'a kadar",
+          "31 Aralık'a kadar",
+          "15 Aralık'a kadar"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre komisyonun kararını 31 Aralık'a kadar açıklaması bekleniyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html"
+      },
+      {
+        "question": "Yeni asgari ücret ne zaman yürürlüğe girecek?",
+        "options": [
+          "1 Aralık 2026'da",
+          "31 Aralık 2026'da",
+          "1 Ocak 2027'de",
+          "1 Şubat 2027'de"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre yeni ücret 1 Ocak 2027'de yürürlüğe girecek.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html"
+      },
+      {
+        "question": "Çatalca'da sel nedeniyle mahsur kalan kaç kişi kurtarıldı?",
+        "options": [
+          "66 kişi",
+          "16 kişi",
+          "56 kişi",
+          "76 kişi"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre Çatalca'da Karamandere'nin taşması sonucu mahsur kalan 66 kişi kurtarıldı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-kuvvetli-ruzgar-ve-yagis-hayati-olumsuz-etkiliyor/4141896"
+      },
+      {
+        "question": "İstanbul'daki kuvvetli rüzgar ve yağışa ne yol açtı?",
+        "options": [
+          "Balkanlar'dan gelen yağmur bulutu",
+          "Karadeniz'den gelen nemli hava",
+          "Akdeniz'den gelen sıcak hava dalgası",
+          "Sibirya kökenli soğuk hava dalgası"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre Sibirya kökenli soğuk hava dalgası İstanbul'da kuvvetli rüzgar ve yağışa yol açtı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-kuvvetli-ruzgar-ve-yagis-hayati-olumsuz-etkiliyor/4141896"
+      },
+      {
+        "question": "Kartal'daki ortak eyleme kimler katıldı?",
+        "options": [
+          "Yalnızca siyasi partiler",
+          "Farklı sendikalar ve basın örgütleri",
+          "Yalnızca öğrenci kulüpleri",
+          "Yalnızca emekli dernekleri"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre farklı sendikalar ve basın örgütlerinden binlerce kişi Kartal'da ortak eylem düzenledi.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/sendikalardan-kartal-da-ortak-eylem-gündem-fon-krizi-ve-asgari-ücret/a-80090770?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Eylemciler neye tepki gösterdi?",
+        "options": [
+          "Yeni vergi indirimlerine",
+          "Düşük maaşlara, işçi ölümlerine ve fon kriziyle ortaya çıkan yolsuzluğa",
+          "Basın özgürlüğünün genişletilmesine",
+          "Yüksek maaşlara ve işçi alımlarına"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre katılımcılar düşük maaşlara, işçi ölümlerine ve fon kriziyle ortaya çıkan yolsuzluğa tepki gösterdi.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/sendikalardan-kartal-da-ortak-eylem-gündem-fon-krizi-ve-asgari-ücret/a-80090770?maca=tur-rss-tur-all-1495-rdf"
+      }
+    ]
+  }
+}

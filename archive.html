@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>過去のニュースとクイズ | NewsQuest</title>
+<!-- Google tag (gtag.js) — NewsQuest 計測 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JNGTF5K7F8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JNGTF5K7F8');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="archive.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>📚 過去のニュースとクイズ</h1>
+    <p id="date-line">読み込み中…</p>
+  </header>
+
+  <!-- カレンダー（クイズを解いた日に✓が付く） -->
+  <section id="calendar" class="cal-card">
+    <div class="cal-head">
+      <button id="cal-prev" class="cal-nav" aria-label="前の月">←</button>
+      <h2 id="cal-title">…</h2>
+      <button id="cal-next" class="cal-nav" aria-label="次の月">→</button>
+    </div>
+    <div class="cal-grid cal-dows"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div>
+    <div class="cal-grid" id="cal-days"></div>
+    <p class="cal-note">✓ はクイズを解いた日です（この端末の記録）</p>
+  </section>
+
+  <!-- 日付の一覧（archive/index.json から作る） -->
+  <section id="days"></section>
+
+  <!-- 選んだ日のニュース -->
+  <section id="day-view" class="hidden">
+    <p class="back"><a href="#" id="back-link">← 日付一覧に戻る</a></p>
+    <main id="list"></main>
+    <div style="text-align:center;margin-top:18px">
+      <a id="quiz-link" href="#" style="display:inline-block;background:#E4572E;color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:13px 34px;box-shadow:0 3px 8px rgba(228,87,46,.35)">🎮 この日のクイズに挑戦</a>
+      <p id="no-quiz" class="hidden" style="color:#8A8496;margin-top:6px">この日のクイズはありません。</p>
+    </div>
+  </section>
+
+  <footer>要約はAIによるものです。くわしくは各記事のリンク先をご確認ください。<br>
+  <a href="news.html" style="color:#E4572E;font-weight:700;text-decoration:none">🗾 今日のニュースTOP5へ</a></footer>
+</div>
+
+<script src="archive.js"></script>
+</body>
+</html>

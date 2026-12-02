@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-01",
+  "news": {
+    "date": "2026-12-01",
+    "updated": "2026-12-01 07:44 JST",
+    "articles": [
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月1日 7:06",
+        "title": "金正恩氏 中国に向けて平壌を出発",
+        "summary": "北朝鮮の金正恩総書記が11月30日夕方、習近平国家主席の招きを受けて中国に向けて平壌を出発しました。専用列車を使い、外相ら幹部も同行したと朝鮮中央通信が伝えています。国賓としての訪中は初めてとされ、首脳会談が予定されています。アメリカをめぐるやりとりが焦点になるとみられています。",
+        "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
+        "source": "Yahoo!ニュース",
+        "img": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/1/cd1ab3bc7154729815de66f3c139ba68f185c23ec969bf0698d6186e7d21b774.jpg"
+      },
+      {
+        "cat": "💹 経済",
+        "time": "11月30日 21:25",
+        "title": "ハウス食品、「ココイチ」を売却 KKRに710億円で",
+        "summary": "ハウス食品グループは30日、カレーチェーン「ココイチ」を運営する子会社の壱番屋を、アメリカの投資ファンドKKRに約710億円で売却すると発表しました。KKRは株式の公開買い付けを行い、成立すれば壱番屋は上場廃止になります。買い付け価格は1株1250円で、来年1月下旬に始める予定です。",
+        "url": "https://www.sankei.com/article/20261130-ISQ2U2BG4BM73EK5RAP2DZYTPE/?obOrigUrl=true",
+        "source": "産経ニュース"
+      },
+      {
+        "cat": "🔬 テクノロジー",
+        "time": "12月1日 7:21",
+        "title": "Google、アカウントの誤凍結対策を強化 SMS認証を拡大",
+        "summary": "米グーグルは、誤ってアカウントが止められてしまった人が、自分でSMS認証を使って復旧できる場合を、11月30日から大幅に広げると発表しました。きっかけは、AI開発環境を使おうとした人のアカウントが止まった騒動でした。グーグルは「自社のミスで、AIの利用とは関係ない」と説明しています。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003579/10013306/2048"
+      },
+      {
+        "cat": "🚨 社会・事故",
+        "time": "12月1日 7:30",
+        "title": "運転免許学科試験「無断キャンセル」相次ぐ 警視庁が予約枠160増",
+        "summary": "警視庁は12月1日から、都内の運転免許試験場で行う学科試験の予約枠を増やします。予約したのに受けに来ない「無断キャンセル」が相次ぎ、予約が取りにくくなっているためです。来年1月末までの2か月間、1日の上限を670人から830人にします。オンライン予約の本人確認も厳しくします。",
+        "url": "http://www.asahi.com/articles/ASVCZ2K0MVCZUTIL005M.html?ref=rss",
+        "source": "朝日新聞",
+        "img": "https://imgopt.asahi.com/ogp/AS20261130003070_comm.jpg"
+      },
+      {
+        "cat": "🏠 くらし・健康",
+        "time": "11月30日 8:33",
+        "title": "東京都の無痛分べん助成 申請件数は想定の1.5倍",
+        "summary": "東京都が去年10月に始めた、痛みを和らげる「無痛分べん」の費用助成について、始めてから1年間の申請件数が都の想定の1.5倍にのぼることが分かりました。想定を大きく上回る利用でした。東京では出産のうち無痛分べんの割合が40％を超え、全国で最も高くなっています。",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83416",
+        "source": "NHK",
+        "img": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83416/20261130de83416_E0000003789_1_l.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-01",
+    "generated": "2026-12-01 07:45 JST",
+    "questions": [
+      {
+        "question": "金正恩総書記が中国に向けて平壌を出発したのはいつですか。",
+        "options": [
+          "12月1日朝",
+          "11月30日夕方",
+          "11月29日夜",
+          "12月1日夕方"
+        ],
+        "answer": 1,
+        "explanation": "要約によると、金正恩総書記は11月30日夕方に平壌を出発しました。",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss"
+      },
+      {
+        "question": "金正恩総書記はだれの招きを受けて中国を訪れますか。",
+        "options": [
+          "韓国の大統領",
+          "習近平国家主席",
+          "朝鮮中央通信",
+          "崔善姫外相"
+        ],
+        "answer": 1,
+        "explanation": "習近平国家主席の招きを受けて訪中すると要約に書かれています。",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss"
+      },
+      {
+        "question": "ハウス食品グループが壱番屋を売却する相手はどこですか。",
+        "options": [
+          "アメリカの投資ファンドKKR",
+          "イギリスの投資ファンド",
+          "中国の投資ファンド",
+          "日本の投資ファンド"
+        ],
+        "answer": 0,
+        "explanation": "アメリカの投資ファンドKKRに売却すると発表されました。",
+        "source": "産経ニュース",
+        "url": "https://www.sankei.com/article/20261130-ISQ2U2BG4BM73EK5RAP2DZYTPE/?obOrigUrl=true"
+      },
+      {
+        "question": "KKRの買い付け価格は1株いくらですか。",
+        "options": [
+          "1250円",
+          "710円",
+          "710億円",
+          "1250億円"
+        ],
+        "answer": 0,
+        "explanation": "買い付け価格は1株1250円です。",
+        "source": "産経ニュース",
+        "url": "https://www.sankei.com/article/20261130-ISQ2U2BG4BM73EK5RAP2DZYTPE/?obOrigUrl=true"
+      },
+      {
+        "question": "グーグルが大幅に広げると発表したのは何ですか。",
+        "options": [
+          "SMS認証を使って自分で復旧できる場合",
+          "Gmailの保存容量",
+          "AI開発環境の利用",
+          "アカウントの新規作成"
+        ],
+        "answer": 0,
+        "explanation": "誤って止められた人がSMS認証で自分で復旧できる場合を広げると発表しました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/"
+      },
+      {
+        "question": "アカウントが止まった原因について、グーグルはどう説明しましたか。",
+        "options": [
+          "利用者が規約に違反したため",
+          "AI開発環境の利用が原因",
+          "システムの更新作業のため",
+          "自社のミスで、AIの利用とは関係ない"
+        ],
+        "answer": 3,
+        "explanation": "グーグルは「自社のミスで、AIの利用とは関係ない」と説明しています。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/"
+      },
+      {
+        "question": "学科試験の1日の上限はどう変わりますか。",
+        "options": [
+          "830人から670人に減る",
+          "670人のまま変わらない",
+          "670人から830人に増える",
+          "830人から1000人に増える"
+        ],
+        "answer": 2,
+        "explanation": "1日の上限を670人から830人にします。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVCZ2K0MVCZUTIL005M.html?ref=rss"
+      },
+      {
+        "question": "予約枠を増やすのはいつまでですか。",
+        "options": [
+          "来年1月末まで",
+          "ずっと",
+          "今年12月末まで",
+          "来年3月末まで"
+        ],
+        "answer": 0,
+        "explanation": "来年1月末までの2か月間、枠を増やします。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVCZ2K0MVCZUTIL005M.html?ref=rss"
+      },
+      {
+        "question": "申請件数は都の想定の何倍になりましたか。",
+        "options": [
+          "3倍",
+          "2倍",
+          "1.2倍",
+          "1.5倍"
+        ],
+        "answer": 3,
+        "explanation": "申請件数が都の想定の1.5倍にのぼりました。",
+        "source": "NHK",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83416"
+      },
+      {
+        "question": "東京の出産のうち、無痛分べんの割合はどうなっていますか。",
+        "options": [
+          "40％を下回っている",
+          "40％を超えている",
+          "10％ほど",
+          "40％ちょうど"
+        ],
+        "answer": 1,
+        "explanation": "東京では無痛分べんの割合が40％を超え、全国で最も高くなっています。",
+        "source": "NHK",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261130de83416"
+      }
+    ]
+  }
+}

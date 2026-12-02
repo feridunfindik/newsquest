@@ -1,0 +1,50 @@
+{
+  "articles": [
+    {
+      "cat": "🏛️ Siyaset",
+      "source": "DW Türkçe",
+      "summary": "ABD Başkanı Donald Trump, Türkiye'nin F-35 savaş uçaklarını alabilmek için Rus yapımı S-400 hava savunma sistemlerinden kurtulmayı kabul ettiğini söyledi. Trump, Beyaz Saray'da Azerbaycan Cumhurbaşkanı İlham Aliyev'i ağırlarken 'F-35'leri vereceğiz' dedi. Milli Savunma Bakanı Yaşar Güler de Ankara'nın S-400'lerden vazgeçme kararını bir süre önce aldığını, sürecin çok olumlu ilerlediğini söyledi.",
+      "time": "1 Aralık 21:09",
+      "title": "Trump'tan F-35 açıklaması: Türkiye S-400'lerden kurtulmayı kabul etti",
+      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "cat": "🌧️ Hava/Afet",
+      "source": "TRT Haber",
+      "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Tekirdağ ve Kırklareli'nin bazı ilçelerinde 2 Aralık'ta eğitime ara verildi. Konya'da Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir'de okullar bir gün tatil edildi. Kırklareli'nin Vize ve Demirköy ilçeleri ile Hakkari'nin Yüksekova ilçesinde de eğitime ara verilirken, Tekirdağ'ın Saray ilçesinde taşımalı eğitime ara verildi.",
+      "time": "1 Aralık 23:46",
+      "title": "4 ilde eğitime kar engeli",
+      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg"
+    },
+    {
+      "cat": "🚨 Gündem",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d29b/live/8b1b7550-4eac-11f1-92a2-156bc6ac560f.jpg",
+      "source": "BBC Türkçe",
+      "summary": "İstanbul Beşiktaş'taki Masquerade gece kulübünde 2 Nisan 2024'te çıkan ve 29 kişinin öldüğü yangınla ilgili davada savcılık mütalaasını açıkladı. Savcı, 4'ü tutuklu 22 sanıktan 5'i için 'olası kastla kasten öldürme' suçundan 28'er kez 20 ila 25 yıl hapis istedi. Yangında ölenler arasında 17 yaşındaki Efe Demir de vardı. Davanın 17. duruşması 2 Aralık Çarşamba günü görülecek.",
+      "time": "2 Aralık 01:16",
+      "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
+      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0f24bce4260a756c079c44.jpg",
+      "source": "Hürriyet",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkiye'nin çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladığını açıkladı. Üçüncü çeyrekte tarım sektörü yüzde 19 büyüdü. Yumaklı, geçen yıl zirai don ve kuraklık nedeniyle ciddi bir küçülme yaşandığını, bu yıl 143 milyon tonun üzerinde bitkisel üretimle rekor kırılacağını ve tarımsal hasılanın 90 milyar doların üzerine çıkacağını söyledi.",
+      "time": "1 Aralık 22:49",
+      "title": "Tarım ve Orman Bakanı Yumaklı: Ülkemiz, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladı",
+      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+    },
+    {
+      "cat": "🚨 Gündem",
+      "source": "Anadolu Ajansı",
+      "summary": "İçişleri Bakanlığı, Ankara merkezli 13 ilde düzenlenen kaçak botoks, ilaç ve tıbbi cihaz operasyonunda 50 şüphelinin gözaltına alındığını bildirdi. Ürünlerin yasa dışı yollarla ülkeye getirildiği ve merdiven altı güzellik merkezleri üzerinden piyasaya sürüldüğü belirlendi. Aramalarda çok sayıda botoks ve türevi ilaç ile tıbbi cihaz ele geçirilirken, 500 milyon lira tutarında vergi kaybının önüne geçildi.",
+      "time": "1 Aralık 20:21",
+      "title": "İçişleri Bakanlığından Ankara merkezli 'kaçak botoks ürünü' operasyonuna ilişkin açıklama",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/01/thumbs_b_c_988d226523759a7298f6508624caa641.jpg"
+    }
+  ],
+  "date": "2026-12-02",
+  "updated": "2026-12-02 02:43 TSİ"
+}

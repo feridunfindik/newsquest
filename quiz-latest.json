@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02 07:43 JST",
+  "questions": [
+    {
+      "question": "サッカーのU-17ワールドカップで、日本が韓国に勝ったスコアはどれですか。",
+      "options": [
+        "2対0",
+        "3対1",
+        "3対0",
+        "1対0"
+      ],
+      "answer": 2,
+      "explanation": "日本は韓国に3対0で勝ちました。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6604737?source=rss"
+    },
+    {
+      "question": "韓国はグループステージでどのような成績でしたか。",
+      "options": [
+        "1勝2敗だった",
+        "全敗した",
+        "引き分けばかりだった",
+        "全勝で勝ち上がった"
+      ],
+      "answer": 3,
+      "explanation": "韓国はグループステージを全勝で勝ち上がってきた相手でした。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6604737?source=rss"
+    },
+    {
+      "question": "「書道」が登録されることになったのは何ですか。",
+      "options": [
+        "ユネスコの世界記憶遺産",
+        "ユネスコの世界遺産",
+        "ユネスコの無形文化遺産",
+        "ユネスコのジオパーク"
+      ],
+      "answer": 2,
+      "explanation": "書道はユネスコの無形文化遺産に登録されることが決まりました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1162949"
+    },
+    {
+      "question": "登録を決めた政府間委員会はどこで開かれましたか。",
+      "options": [
+        "日本・東京",
+        "韓国・ソウル",
+        "フランス・パリ",
+        "中国・アモイ"
+      ],
+      "answer": 3,
+      "explanation": "1日に中国・アモイで開かれた政府間委員会で決定しました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1162949"
+    },
+    {
+      "question": "浜岡原子力発電所をめぐる問題は、どのようなものですか。",
+      "options": [
+        "原発を新しく建てた",
+        "審査でデータを改ざんした",
+        "電気の供給を止めた",
+        "作業員の数を減らした"
+      ],
+      "answer": 1,
+      "explanation": "中部電力が浜岡原子力発電所の審査でデータを改ざんしていた問題です。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84143"
+    },
+    {
+      "question": "原子力規制庁はこの問題をどう評価する方針ですか。",
+      "options": [
+        "保安規定への違反が最も深刻なレベルにあたると評価する",
+        "まだ何も決めていない",
+        "違反はないと評価する",
+        "軽い注意ですませる"
+      ],
+      "answer": 0,
+      "explanation": "原子力規制庁は、保安規定への違反が最も深刻なレベルにあたると評価する方針を決めました。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84143"
+    },
+    {
+      "question": "「日本版DBS」はどのような仕組みですか。",
+      "options": [
+        "子どもと接する仕事に就く人の性犯罪歴を雇用主が確認する仕組み",
+        "教員の給料を決める仕組み",
+        "学校の給食を管理する仕組み",
+        "子どもの成績を記録する仕組み"
+      ],
+      "answer": 0,
+      "explanation": "日本版DBSは、子どもと接する仕事に就く人の性犯罪歴を雇用主が確認する仕組みです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/"
+    },
+    {
+      "question": "犯歴の確認は、いつからを目指すとされていますか。",
+      "options": [
+        "2027年4月から",
+        "2026年12月から",
+        "2029年4月から",
+        "2028年4月から"
+      ],
+      "answer": 3,
+      "explanation": "犯歴の確認は2028年4月からを目指します。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/"
+    },
+    {
+      "question": "事件が起きたのはどこですか。",
+      "options": [
+        "東京・JR馬喰町駅のホーム",
+        "名古屋駅のホーム",
+        "東京・新宿駅のホーム",
+        "大阪・梅田駅のホーム"
+      ],
+      "answer": 0,
+      "explanation": "東京・JR馬喰町駅のホームで事件が起きました。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000551836.html"
+    },
+    {
+      "question": "逮捕された男は、どのような駅を狙ったと話しているということです。",
+      "options": [
+        "新しい駅",
+        "ホームドアのある駅",
+        "ホームドアの設置がない駅",
+        "人が多い大きな駅"
+      ],
+      "answer": 2,
+      "explanation": "男は「ホームドアの設置がない駅を狙った」と話しているということです。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000551836.html"
+    }
+  ]
+}

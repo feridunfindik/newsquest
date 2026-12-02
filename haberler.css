@@ -1,0 +1,17 @@
+/* news.css — 見た目だけをここで管理する（デザイン係） */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif; background:#FFF9F2; color:#2B2B33; line-height:1.8; }
+.wrap { max-width:720px; margin:0 auto; padding:28px 18px 48px; }
+header { text-align:center; margin-bottom:26px; }
+header h1 { font-size:30px; font-weight:800; }
+header p { color:#8A8496; font-size:14px; margin-top:4px; }
+.card { background:#fff; border-radius:20px; padding:22px; margin-bottom:16px; box-shadow:0 6px 20px rgba(80,60,20,.06); }
+.meta { font-size:12.5px; color:#B0562F; font-weight:700; margin-bottom:6px; }
+.card h2 { font-size:20px; line-height:1.5; margin-bottom:8px; }
+.card p { font-size:15.5px; color:#4A4653; }
+.card a { display:inline-block; margin-top:12px; color:#E4572E; font-weight:700; text-decoration:none; }
+.card a:hover { text-decoration:underline; }
+footer { text-align:center; color:#B9B3C2; font-size:12.5px; margin-top:28px; }
+
+/* 記事の写真（img がある記事だけ表示。読み込めなければ JS が要素ごと消す） */
+.thumb { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; display:block; margin-bottom:12px; }
