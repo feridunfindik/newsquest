@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-03",
+  "news": {
+    "date": "2026-12-03",
+    "updated": "2026-12-03 07:47 JST",
+    "articles": [
+      {
+        "cat": "💹 経済",
+        "time": "12月2日 9:02",
+        "title": "「投資の神様」ウォーレン・バフェット氏死去、96歳",
+        "summary": "「投資の神様」と呼ばれたアメリカの投資家、ウォーレン・バフェット氏が1日に亡くなりました。96歳でした。投資会社バークシャー・ハサウェイの名誉会長で、将来性のある企業を見極めて長く持ち続ける投資で巨額の資産を築きました。2020年には日本の5大商社に投資し、2023年には来日して各社のトップと会いました。資産はおよそ25兆円で、99％以上を寄付すると表明していました。",
+        "url": "https://www.fnn.jp/articles/FNN/1163364",
+        "source": "FNNプライムオンライン",
+        "img": "https://fnn.ismcdn.jp/mwimgs/e/d/1200/img_edf4deceac3cf4641a82408eaa1d38b2162617.jpg"
+      },
+      {
+        "cat": "💹 経済",
+        "time": "12月3日 6:39",
+        "title": "日米財務相会談を実施へ 円安焦点",
+        "summary": "片山さつき財務相とアメリカのベセント財務長官が、3日夜にオンラインで会談します。円安ドル高が進む為替相場について話し合う見通しです。2日の円相場は一時1ドル＝161円台まで下がり、およそ4カ月ぶりの円安水準となりました。会談は3日午後11時から30分ほど行われる予定です。",
+        "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss",
+        "source": "Yahoo!ニュース トピックス",
+        "img": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/3/cb0e8e4c80499bf1c14a3e0af57e9ca923e55e8eac5097d4c31e769a1834476f.jpg"
+      },
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月3日 6:35",
+        "title": "ウクライナ首都へのロシア軍攻撃相次ぐ 国立歌劇場の周辺にも",
+        "summary": "ウクライナの首都キーウで、ロシア軍による攻撃が相次いでいます。中心部にある国立歌劇場の近くに無人機の破片が落ち、複数の車が燃えました。少なくとも8人が亡くなったということです。歌劇場の周辺にも被害が出ていて、首都では昼間から攻撃が続いています。",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386",
+        "source": "NHKニュース",
+        "img": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85386/20261203de85386_E0000235899_1_l.jpg"
+      },
+      {
+        "cat": "🔬 科学",
+        "time": "12月3日 1:01",
+        "title": "小惑星の砂から生命に不可欠なリンの化合物を検出",
+        "summary": "NASAの探査機が持ち帰った小惑星ベンヌの砂から、生命に欠かせないリンの化合物が見つかったと、日本を中心とする国際研究グループが発表しました。生物のいない場所でも、こうした化合物が自然に作られることが初めて確かめられました。生命がどう始まったのかを考えるうえで、大切な手がかりになります。",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334",
+        "source": "NHKニュース",
+        "img": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85334/20261202de85334_E0000235831_1_l.jpg"
+      },
+      {
+        "cat": "🛡️ テクノロジー",
+        "time": "12月2日 10:23",
+        "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表　SpaceXと共同設計",
+        "summary": "アメリカの半導体大手NVIDIAが、宇宙でデータセンターを動かすための計算のしくみ「NVIDIA Space Computing」を発表しました。中心となる「Kyber Galaxy」はSpaceXと共同で設計します。太陽光で電気を作り、宇宙の寒さで冷やすしくみで、地上に送る計算や地球の観測データを宇宙で処理することをめざします。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003621/10013452/2048"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-03",
+    "generated": "2026-12-03 07:48 JST",
+    "questions": [
+      {
+        "question": "バフェット氏は何歳で亡くなりましたか。",
+        "options": [
+          "86歳",
+          "76歳",
+          "96歳",
+          "106歳"
+        ],
+        "answer": 2,
+        "explanation": "要約によると、バフェット氏は96歳で亡くなりました。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/FNN/1163364"
+      },
+      {
+        "question": "バフェット氏が2020年に投資したのはどこですか。",
+        "options": [
+          "アメリカの5大銀行",
+          "ヨーロッパの5大商社",
+          "日本の5大商社",
+          "日本の5大鉄道会社"
+        ],
+        "answer": 2,
+        "explanation": "要約によると、2020年に日本の5大商社に投資しました。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/FNN/1163364"
+      },
+      {
+        "question": "3日夜にオンラインで会談するのは誰と誰ですか。",
+        "options": [
+          "片山さつき財務相とトランプ大統領",
+          "片山さつき財務相とベセント米財務長官",
+          "高市首相とベセント米財務長官",
+          "片山さつき財務相と日銀総裁"
+        ],
+        "answer": 1,
+        "explanation": "要約によると、片山財務相とベセント財務長官が会談します。",
+        "source": "Yahoo!ニュース トピックス",
+        "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss"
+      },
+      {
+        "question": "2日の円相場は一時、1ドル＝何円台まで下がりましたか。",
+        "options": [
+          "171円台",
+          "141円台",
+          "161円台",
+          "151円台"
+        ],
+        "answer": 2,
+        "explanation": "要約によると、2日の円相場は一時1ドル＝161円台まで下がりました。",
+        "source": "Yahoo!ニュース トピックス",
+        "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss"
+      },
+      {
+        "question": "無人機の破片が落ちたのは、キーウのどこですか。",
+        "options": [
+          "国立歌劇場の近く",
+          "国会議事堂の近く",
+          "駅の近く",
+          "空港の近く"
+        ],
+        "answer": 0,
+        "explanation": "要約によると、国立歌劇場の近くに無人機の破片が落ちました。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386"
+      },
+      {
+        "question": "この攻撃で亡くなったのは少なくとも何人ですか。",
+        "options": [
+          "3人",
+          "8人",
+          "80人",
+          "18人"
+        ],
+        "answer": 1,
+        "explanation": "要約によると、少なくとも8人が亡くなりました。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386"
+      },
+      {
+        "question": "リンの化合物が見つかったのは、どこの砂からですか。",
+        "options": [
+          "小惑星リュウグウ",
+          "月",
+          "小惑星ベンヌ",
+          "火星"
+        ],
+        "answer": 2,
+        "explanation": "要約によると、小惑星ベンヌの砂からリンの化合物が見つかりました。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334"
+      },
+      {
+        "question": "今回の発見で初めて確かめられたのは何ですか。",
+        "options": [
+          "生物のいない場所でも化合物が自然に作られること",
+          "リンの化合物が地球にしかないこと",
+          "生物がいる場所で化合物が作られること",
+          "小惑星に水があること"
+        ],
+        "answer": 0,
+        "explanation": "要約によると、生物のいない場所でも化合物が自然に作られることが初めて確かめられました。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334"
+      },
+      {
+        "question": "NVIDIAが発表した宇宙向けの計算のしくみは何という名前ですか。",
+        "options": [
+          "NVIDIA Space Station",
+          "NVIDIA Space Computing",
+          "NVIDIA Orbit System",
+          "NVIDIA Cloud Station"
+        ],
+        "answer": 1,
+        "explanation": "要約によると、NVIDIAは「NVIDIA Space Computing」を発表しました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/"
+      },
+      {
+        "question": "「Kyber Galaxy」を一緒に設計するのはどの会社ですか。",
+        "options": [
+          "SpaceX",
+          "Google",
+          "Amazon",
+          "NASA"
+        ],
+        "answer": 0,
+        "explanation": "要約によると、「Kyber Galaxy」はSpaceXと共同で設計します。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/"
+      }
+    ]
+  }
+}
