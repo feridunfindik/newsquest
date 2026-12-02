@@ -1,0 +1,46 @@
+# Mirror the published editions into the Supabase database.
+#
+# Why: the website runs on the JSON files in this repo (GitHub Pages).
+# Supabase holds a copy of every edition for future features (accounts,
+# server-side streaks, a public API). This workflow keeps that copy
+# current WITHOUT any external job: whenever a push changes one of the
+# four *-latest.json files (which is what the daily publish does), the
+# new editions are mirrored within a minute or two.
+#
+# The secret key lives in this repo's Actions secrets as
+# SUPABASE_SECRET_KEY (Settings -> Secrets and variables -> Actions).
+# It is never printed; GitHub masks secret values in logs.
+#
+# Manual use: Actions tab -> "Mirror editions to Supabase" ->
+# Run workflow. Mode "latest" re-mirrors today's two editions;
+# mode "backfill" re-mirrors the whole archive (repair tool).
+
+name: Mirror editions to Supabase
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - news-latest.json
+      - quiz-latest.json
+      - haberler-latest.json
+      - test-latest.json
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: What to mirror
+        type: choice
+        options: [latest, backfill]
+        default: latest
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Mirror to Supabase
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 .github/scripts/mirror_to_supabase.py ${{ inputs.mode || 'latest' }}
