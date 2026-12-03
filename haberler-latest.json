@@ -1,50 +1,50 @@
 {
+  "date": "2026-12-04",
+  "updated": "2026-12-04 02:46 TSİ",
   "articles": [
     {
-      "cat": "💹 Ekonomi",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80b1/live/6763a250-ee60-11f1-b48a-a788ca38e8ae.jpg",
+      "cat": "🌧️ Hava/Afet",
+      "time": "3 Aralık 22:07",
+      "title": "Çorum'da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?",
+      "summary": "AFAD, merkez üssü Çorum'un İskilip ilçesi olan 5,5 büyüklüğünde bir depremin saat 15.01'de, yaklaşık 12 kilometre derinlikte meydana geldiğini duyurdu. Deprem Çorum, Çankırı, Yozgat, Amasya ve Kastamonu'da hissedildi. İçişleri Bakanı Mustafa Çiftçi, can kaybı ve olumsuz bir durum olmadığını söyledi. Jeoloji mühendisi Prof. Okan Tüysüz, depreme Kuzey Anadolu Fayı'nın kollarından Merzifon-Esençay-Laçin Fayı'nın yol açtığını belirtti.",
+      "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Türkçe",
-      "summary": "Türkiye İstatistik Kurumu (TÜİK), kasım ayı enflasyon rakamlarını bugün açıklayacak. AA Finans anketine katılan 20 ekonomist, yıllık enflasyonun yüzde 30,10, aylık enflasyonun yüzde 1,13 olmasını bekliyor. Bloomberg HT anketinde de yıllık beklenti yüzde 30,10 çıktı. Ekim ayında enflasyon aylık yüzde 2,58, yıllık yüzde 29,77 olmuştu.",
-      "time": "2 Aralık 18:11",
-      "title": "Enflasyon rakamları açıklanacak: Yeniden %30'un üzerine çıkması bekleniyor",
-      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c20/live/98218260-ef49-11f1-ac9e-c777e43aa98b.jpg"
     },
     {
-      "cat": "🌧️ Hava/Afet",
+      "cat": "🚨 Gündem",
+      "time": "3 Aralık 22:15",
+      "title": "MİT, organize suç örgütü elebaşı Mehmet Ali Bahçeci'yi Lazkiye'de yakalayarak Türkiye'ye getirdi",
+      "summary": "Milli İstihbarat Teşkilatı (MİT), organize suç örgütü elebaşı Mehmet Ali Bahçeci'nin Suriye'den Türkiye'deki ortakları aracılığıyla suç faaliyetlerini sürdürdüğü bilgisine ulaştı. MİT ve Suriye İstihbarat Teşkilatının ortak operasyonuyla Lazkiye'de yakalanan Bahçeci, Türkiye'ye getirilerek Emniyet Genel Müdürlüğü KOM Başkanlığına teslim edildi. Bahçeci'nin 13 ayrı suçtan aranma kaydı ve 34 yıl kesinleşmiş hapis cezası bulunuyor.",
+      "url": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/03/thumbs_b_c_4ffdfc7817ecff6e0c7cc5aa14028ee0.jpg"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "time": "3 Aralık 20:59",
+      "title": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
+      "summary": "Togg hisselerinin Türkiye Varlık Fonu'na (TVF) devir süreci tamamlandı. TVF'nin açıklamasına göre Anadolu Grubu Holding'in yüzde 12'lik, Vestel Elektronik'in yüzde 23'lük payları TVF'ye devredildi ve TVF, Togg'un en büyük hissedarı oldu. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Togg'un TVF'nin katılımıyla yoluna daha da güçlenerek devam edeceğini belirterek 2027'nin Togg'da yeniliklerin yılı olacağını söyledi.",
+      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html",
       "source": "TRT Haber",
-      "summary": "Yoğun kar yağışı nedeniyle Konya, Karaman, Aksaray, Çanakkale, Kırklareli, Kırşehir, Kırıkkale ve Ordu'nun bazı ilçelerinde bugün eğitime ara verildi. Konya'da 14 ilçede, Karaman'da kent merkezi ve 4 ilçede okullar tatil edildi. Edirne ve Tekirdağ'ın bazı ilçelerinde ise taşımalı eğitime ara verildi.",
-      "time": "2 Aralık 20:00",
-      "title": "Bazı il ve ilçelerde eğitime kar tatili",
-      "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/kar-tatil-aa-2330857.jpg"
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2404000/togg-2405102.jpg"
     },
     {
       "cat": "🏛️ Siyaset",
-      "source": "Anadolu Ajansı",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde DEM Parti heyetini kabul etti. Görüşmeye TBMM Başkanvekili ve DEM Parti Van Milletvekili Pervin Buldan, DEM Parti Eş Genel Başkanı Tuncer Bakırhan ve DEM Parti Sözcüsü Ayşegül Doğan katıldı. AK Parti Genel Başkanvekili Efkan Ala ile AK Parti Bursa Milletvekili Cemalettin Kani Torun da görüşmede hazır bulundu. Kabul, basına kapalı gerçekleştirildi.",
-      "time": "2 Aralık 15:41",
-      "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
-      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/02/thumbs_b_c_fdb3b1bcde9f603566f77a0fff758c6e.jpg"
-    },
-    {
-      "cat": "🌍 Dünya",
-      "source": "DW Türkçe",
-      "summary": "Gazze'de şiddetli yağışlar nedeniyle 20 binden fazla çadırı sel bastı. Hamas, salı akşamı başlayan yağışların ardından çadırlarda yaşayan ailelerin, çocukların ve yaşlıların zor durumda olduğunu açıkladı. Birleşmiş Milletler verilerine göre Gazze'nin 2,1 milyonluk nüfusunun yaklaşık 1,4 milyonu çadırlarda ya da derme çatma barınaklarda yaşıyor.",
-      "time": "2 Aralık 21:41",
-      "title": "Gazze'yi şimdi de sel vurdu: 20 binden fazla çadır sular altında",
-      "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+      "time": "3 Aralık 22:15",
+      "title": "İmamoğlu'nun VUB diploması: Soruşturma nasıl Belçika'ya uzandı?",
+      "summary": "Ankara Cumhuriyet Başsavcılığı, tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den (VUB) aldığı belirtilen diplomayla ilgili 'resmi belgede sahtecilik' soruşturması başlattı. Savcılık, Belçika'ya adli yardımlaşma talebi göndererek 19 soru sordu. Soruşturma, üç yılda toplanacak kredilerin 10 ayda tamamlanması ve 180 kredilik programda verilen 144 kredilik muafiyet konularına odaklanıyor.",
+      "url": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
     },
     {
       "cat": "🏠 Yaşam",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b102549716333c09cfed109.jpg",
+      "time": "3 Aralık 21:49",
+      "title": "Türkiye'nin ilk ulusal MICHELIN seçkisinde 286 restoran, 19'u yıldızlı",
+      "summary": "MICHELIN Rehberi, Türkiye'deki ilk ulusal restoran seçkisini İstanbul'da düzenlenen törende açıkladı. Türkiye'yi ilk kez ülke genelinde kapsayan seçkide 286 restoran yer aldı; 3 restoran iki, 16 restoran bir MICHELIN Yıldızı aldı. 75 restoran Bib Gourmand listesine, 192 restoran da MICHELIN'in Tavsiyesi kategorisine girdi. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, seçkinin yöresel lezzetlere uluslararası tanınırlık sağlayacağını söyledi.",
+      "url": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653",
       "source": "Hürriyet",
-      "summary": "Gaziantep baklavası, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'ne kaydedildi. Türkiye ve Azerbaycan tarafından hazırlanan ortak adaylık dosyası, Çin'in Xiamen kentinde düzenlenen 21. Oturum toplantısında kabul edildi. Aynı oturumda geleneksel keçe yapımı da listeye alındı; Türkiye'nin listedeki unsur sayısı 34'e ulaştı.",
-      "time": "2 Aralık 17:08",
-      "title": "Gaziantep baklavası UNESCO tarafından tescillendi",
-      "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b11b9872e3f29d06ac14d2b.jpg"
     }
-  ],
-  "date": "2026-12-03",
-  "updated": "2026-12-03 02:47 TSİ"
+  ]
 }

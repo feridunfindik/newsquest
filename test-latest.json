@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03 08:46 JST",
+  "date": "2026-12-04",
+  "generated": "2026-12-04 08:47 JST",
   "questions": [
     {
-      "question": "TÜİK, kasım ayı enflasyon rakamlarını ne zaman açıklayacak?",
+      "question": "Çorum'da meydana gelen deprem kaç büyüklüğündeydi?",
       "options": [
-        "Gelecek hafta",
-        "Ekim ayında",
-        "Yarın",
-        "Bugün"
+        "5,5",
+        "3,5",
+        "4,5",
+        "6,5"
+      ],
+      "answer": 0,
+      "explanation": "AFAD, depremin 5,5 büyüklüğünde olduğunu duyurdu.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Depremin merkez üssü hangi ilçeydi?",
+      "options": [
+        "Sungurlu",
+        "Laçin",
+        "Merzifon",
+        "İskilip"
       ],
       "answer": 3,
-      "explanation": "Özet, TÜİK'in kasım ayı enflasyon rakamlarını bugün açıklayacağını belirtiyor.",
+      "explanation": "AFAD, depremin merkez üssünün Çorum'un İskilip ilçesi olduğunu duyurdu.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "AA Finans anketine göre ekonomistler, kasım ayı yıllık enflasyonunun yüzde kaç olmasını bekliyor?",
+      "question": "Mehmet Ali Bahçeci nerede yakalandı?",
       "options": [
-        "Yüzde 30,10",
-        "Yüzde 1,13",
-        "Yüzde 29,77",
-        "Yüzde 2,58"
+        "Lazkiye",
+        "Halep",
+        "Ankara",
+        "Şam"
       ],
       "answer": 0,
-      "explanation": "Özet, AA Finans anketine katılan 20 ekonomistin yıllık enflasyonun yüzde 30,10 olmasını beklediğini belirtiyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Konya'da kaç ilçede eğitime ara verildi?",
-      "options": [
-        "14 ilçede",
-        "4 ilçede",
-        "20 ilçede",
-        "8 ilçede"
-      ],
-      "answer": 0,
-      "explanation": "Özet, Konya'da 14 ilçede okulların tatil edildiğini belirtiyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html"
-    },
-    {
-      "question": "Edirne ve Tekirdağ'ın bazı ilçelerinde eğitime nasıl ara verildi?",
-      "options": [
-        "Sadece anaokulları tatil edildi",
-        "Taşımalı eğitime ara verildi",
-        "Eğitim uzaktan devam etti",
-        "Tüm okullar bir hafta tatil edildi"
-      ],
-      "answer": 1,
-      "explanation": "Özet, Edirne ve Tekirdağ'ın bazı ilçelerinde taşımalı eğitime ara verildiğini belirtiyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html"
-    },
-    {
-      "question": "Cumhurbaşkanı Erdoğan'ın kabul ettiği heyette DEM Parti Eş Genel Başkanı olarak kim yer aldı?",
-      "options": [
-        "Efkan Ala",
-        "Tuncer Bakırhan",
-        "Pervin Buldan",
-        "Ayşegül Doğan"
-      ],
-      "answer": 1,
-      "explanation": "Özet, görüşmeye DEM Parti Eş Genel Başkanı Tuncer Bakırhan'ın katıldığını belirtiyor.",
+      "explanation": "MİT ve Suriye İstihbarat Teşkilatının ortak operasyonuyla Bahçeci Lazkiye'de yakalandı.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477"
+      "url": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226"
     },
     {
-      "question": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini nerede kabul etti?",
+      "question": "Mehmet Ali Bahçeci'nin kesinleşmiş hapis cezası kaç yıldı?",
       "options": [
-        "TBMM'de",
-        "Cumhurbaşkanlığı Külliyesi'nde",
-        "Çankaya Köşkü'nde",
-        "AK Parti Genel Merkezi'nde"
+        "34 yıl",
+        "23 yıl",
+        "43 yıl",
+        "13 yıl"
       ],
-      "answer": 1,
-      "explanation": "Özet, kabulün Cumhurbaşkanlığı Külliyesi'nde ve basına kapalı gerçekleştirildiğini belirtiyor.",
+      "answer": 0,
+      "explanation": "Bahçeci'nin 13 ayrı suçtan aranma kaydı ve 34 yıl kesinleşmiş hapis cezası bulunuyor.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti/4145477"
+      "url": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226"
     },
     {
-      "question": "Gazze'de selden etkilenen çadır sayısı kaçtır?",
+      "question": "Anadolu Grubu Holding'in TVF'ye devredilen payı yüzde kaçtı?",
       "options": [
-        "2,1 milyon",
-        "20 binden fazla",
-        "1,4 milyon",
-        "20 bin tam olarak"
+        "Yüzde 12",
+        "Yüzde 23",
+        "Yüzde 35",
+        "Yüzde 10"
+      ],
+      "answer": 0,
+      "explanation": "Anadolu Grubu Holding'in yüzde 12'lik payı TVF'ye devredildi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html"
+    },
+    {
+      "question": "Devir sürecinin ardından Togg'un en büyük hissedarı kim oldu?",
+      "options": [
+        "Türkiye Varlık Fonu",
+        "Anadolu Grubu Holding",
+        "Sanayi ve Teknoloji Bakanlığı",
+        "Vestel Elektronik"
+      ],
+      "answer": 0,
+      "explanation": "TVF, devir sürecinin ardından Togg'un en büyük hissedarı oldu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html"
+    },
+    {
+      "question": "Ekrem İmamoğlu'nun diplomasıyla ilgili soruşturma hangi suçlamayla açıldı?",
+      "options": [
+        "Resmi belgede sahtecilik",
+        "Görevi kötüye kullanma",
+        "Rüşvet",
+        "Dolandırıcılık"
+      ],
+      "answer": 0,
+      "explanation": "Ankara Cumhuriyet Başsavcılığı, diplomayla ilgili 'resmi belgede sahtecilik' soruşturması başlattı.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Soruşturmanın odaklandığı konulardan biri olan, 180 kredilik programda verilen muafiyet kaç krediydi?",
+      "options": [
+        "180 kredi",
+        "144 kredi",
+        "10 kredi",
+        "19 kredi"
       ],
       "answer": 1,
-      "explanation": "Özet, Gazze'de şiddetli yağışlar nedeniyle 20 binden fazla çadırı sel bastığını belirtiyor.",
+      "explanation": "Soruşturma, 180 kredilik programda verilen 144 kredilik muafiyet konusuna odaklanıyor.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
+      "url": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "Birleşmiş Milletler verilerine göre Gazze nüfusunun ne kadarı çadırlarda ya da derme çatma barınaklarda yaşıyor?",
+      "question": "Türkiye'nin ilk ulusal MICHELIN seçkisinde kaç restoran yer aldı?",
       "options": [
-        "20 binden fazla",
-        "Yaklaşık 2 milyon",
-        "2,1 milyon",
-        "Yaklaşık 1,4 milyon"
-      ],
-      "answer": 3,
-      "explanation": "Özet, Birleşmiş Milletler verilerine göre Gazze'nin 2,1 milyonluk nüfusunun yaklaşık 1,4 milyonunun çadırlarda yaşadığını belirtiyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/gazze-yi-şimdi-de-sel-vurdu-20-binden-fazla-çadır-sular-altında/a-80123428?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Gaziantep baklavası hangi listeye kaydedildi?",
-      "options": [
-        "UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi",
-        "UNESCO Dünya Mirası Listesi",
-        "UNESCO Somut Kültürel Miras Listesi",
-        "Türkiye Coğrafi İşaret Listesi"
+        "286",
+        "19",
+        "75",
+        "192"
       ],
       "answer": 0,
-      "explanation": "Özet, Gaziantep baklavasının UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'ne kaydedildiğini belirtiyor.",
+      "explanation": "Türkiye'yi ilk kez ülke genelinde kapsayan seçkide 286 restoran yer aldı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+      "url": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653"
     },
     {
-      "question": "Baklava adaylık dosyası Türkiye ile birlikte hangi ülkeyle hazırlandı?",
+      "question": "Seçkide kaç restoran iki MICHELIN Yıldızı aldı?",
       "options": [
-        "Azerbaycan",
-        "Yunanistan",
-        "Çin",
-        "Kırgızistan"
+        "75",
+        "3",
+        "19",
+        "16"
       ],
-      "answer": 0,
-      "explanation": "Özet, baklava adaylık dosyasının Türkiye ve Azerbaycan tarafından hazırlandığını belirtiyor.",
+      "answer": 1,
+      "explanation": "Seçkide 3 restoran iki, 16 restoran bir MICHELIN Yıldızı aldı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/lezizz/gaziantep-baklavasi-unesco-tarafindan-tescillendi-43398941"
+      "url": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653"
     }
   ]
 }
