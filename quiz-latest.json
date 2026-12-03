@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03 07:48 JST",
+  "date": "2026-12-04",
+  "generated": "2026-12-04 07:44 JST",
   "questions": [
     {
-      "question": "バフェット氏は何歳で亡くなりましたか。",
+      "question": "日韓首脳会談は、来年1月上旬にどこで開かれる方向で調整していますか。",
       "options": [
-        "86歳",
-        "76歳",
-        "96歳",
-        "106歳"
-      ],
-      "answer": 2,
-      "explanation": "要約によると、バフェット氏は96歳で亡くなりました。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/FNN/1163364"
-    },
-    {
-      "question": "バフェット氏が2020年に投資したのはどこですか。",
-      "options": [
-        "アメリカの5大銀行",
-        "ヨーロッパの5大商社",
-        "日本の5大商社",
-        "日本の5大鉄道会社"
-      ],
-      "answer": 2,
-      "explanation": "要約によると、2020年に日本の5大商社に投資しました。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/FNN/1163364"
-    },
-    {
-      "question": "3日夜にオンラインで会談するのは誰と誰ですか。",
-      "options": [
-        "片山さつき財務相とトランプ大統領",
-        "片山さつき財務相とベセント米財務長官",
-        "高市首相とベセント米財務長官",
-        "片山さつき財務相と日銀総裁"
+        "東京都の迎賓館",
+        "福井県あわら市の「あわら温泉」",
+        "韓国の安東",
+        "奈良県の奈良市"
       ],
       "answer": 1,
-      "explanation": "要約によると、片山財務相とベセント財務長官が会談します。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss"
+      "explanation": "要約によると、会談は来年1月上旬に福井県あわら市の「あわら温泉」で開く方向で調整しています。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/politics/b8f93f9756994efdae03efc4379ace01"
     },
     {
-      "question": "2日の円相場は一時、1ドル＝何円台まで下がりましたか。",
+      "question": "日韓首脳の「シャトル外交」は、今回で何回目になりますか。",
       "options": [
-        "171円台",
-        "141円台",
-        "161円台",
-        "151円台"
+        "4回目",
+        "2回目",
+        "1回目",
+        "3回目"
       ],
-      "answer": 2,
-      "explanation": "要約によると、2日の円相場は一時1ドル＝161円台まで下がりました。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss"
+      "answer": 3,
+      "explanation": "要約によると、今年1月の奈良、5月の韓国・安東に続いて3回目です。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/politics/b8f93f9756994efdae03efc4379ace01"
     },
     {
-      "question": "無人機の破片が落ちたのは、キーウのどこですか。",
+      "question": "神奈川県警の問題を受けて、新たに何府県警でも同じような流用があったことが分かりましたか。",
       "options": [
-        "国立歌劇場の近く",
-        "国会議事堂の近く",
-        "駅の近く",
-        "空港の近く"
+        "8府県警",
+        "15府県警",
+        "5府県警",
+        "10府県警"
+      ],
+      "answer": 3,
+      "explanation": "要約によると、新たに新潟や大阪、福岡など10府県警でも同じような流用があったことが分かりました。",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/article/20261203-FFVVYEOCKJOQ3CEZV7ANHK653M/"
+    },
+    {
+      "question": "神奈川県警では、何の警察署で免許証の流用が確認されましたか。",
+      "options": [
+        "53の警察署",
+        "10の警察署",
+        "3の警察署",
+        "30の警察署"
       ],
       "answer": 0,
-      "explanation": "要約によると、国立歌劇場の近くに無人機の破片が落ちました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386"
+      "explanation": "要約によると、神奈川県警では53の警察署で流用が確認されました。",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/article/20261203-FFVVYEOCKJOQ3CEZV7ANHK653M/"
     },
     {
-      "question": "この攻撃で亡くなったのは少なくとも何人ですか。",
+      "question": "「高度専門職」の経営分野の最低年収の条件は、最大でいくらに引き上げられる方向ですか。",
       "options": [
-        "3人",
-        "8人",
-        "80人",
-        "18人"
+        "最大900万円",
+        "最大1500万円",
+        "最大700万円",
+        "最大1200万円"
       ],
       "answer": 1,
-      "explanation": "要約によると、少なくとも8人が亡くなりました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386"
+      "explanation": "要約によると、経営分野は300万円から最大1500万円に引き上げる方向です。",
+      "source": "毎日新聞",
+      "url": "https://news.yahoo.co.jp/articles/67c94367865b8e3e2e8fc5d5898800167ab44a4a"
     },
     {
-      "question": "リンの化合物が見つかったのは、どこの砂からですか。",
+      "question": "「高度専門職」の条件の見直しは、いつからの実施をめざしていますか。",
       "options": [
-        "小惑星リュウグウ",
-        "月",
-        "小惑星ベンヌ",
-        "火星"
-      ],
-      "answer": 2,
-      "explanation": "要約によると、小惑星ベンヌの砂からリンの化合物が見つかりました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334"
-    },
-    {
-      "question": "今回の発見で初めて確かめられたのは何ですか。",
-      "options": [
-        "生物のいない場所でも化合物が自然に作られること",
-        "リンの化合物が地球にしかないこと",
-        "生物がいる場所で化合物が作られること",
-        "小惑星に水があること"
+        "2027年4月",
+        "2028年4月",
+        "2027年10月",
+        "2026年4月"
       ],
       "answer": 0,
-      "explanation": "要約によると、生物のいない場所でも化合物が自然に作られることが初めて確かめられました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334"
+      "explanation": "要約によると、省令を変え、2027年4月の実施をめざします。",
+      "source": "毎日新聞",
+      "url": "https://news.yahoo.co.jp/articles/67c94367865b8e3e2e8fc5d5898800167ab44a4a"
     },
     {
-      "question": "NVIDIAが発表した宇宙向けの計算のしくみは何という名前ですか。",
+      "question": "米政府の呼びかけに「強く支持する」と共同で声明を出したのは、どこの大手企業ですか。",
       "options": [
-        "NVIDIA Space Station",
-        "NVIDIA Space Computing",
-        "NVIDIA Orbit System",
-        "NVIDIA Cloud Station"
+        "アメリカの大手8社",
+        "日本の大手8社",
+        "中国の大手8社",
+        "ヨーロッパの大手8社"
       ],
-      "answer": 1,
-      "explanation": "要約によると、NVIDIAは「NVIDIA Space Computing」を発表しました。",
+      "answer": 0,
+      "explanation": "要約によると、AmazonやGoogle、OpenAIなどアメリカの大手8社が共同で声明を出しました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
     },
     {
-      "question": "「Kyber Galaxy」を一緒に設計するのはどの会社ですか。",
+      "question": "「耐量子暗号」とは、どんなコンピューターでも解けない暗号のことですか。",
       "options": [
-        "SpaceX",
-        "Google",
-        "Amazon",
-        "NASA"
+        "今のコンピューターでも解けない暗号",
+        "スマートフォンでも解けない暗号",
+        "将来の量子コンピューターでも解けない暗号",
+        "昔のコンピューターでも解けない暗号"
       ],
-      "answer": 0,
-      "explanation": "要約によると、「Kyber Galaxy」はSpaceXと共同で設計します。",
+      "answer": 2,
+      "explanation": "要約によると、「耐量子暗号」は将来の量子コンピューターでも解けない暗号のことです。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
+    },
+    {
+      "question": "小園海斗選手は、どこの球団へ移籍することが分かりましたか。",
+      "options": [
+        "福岡ソフトバンクホークス",
+        "千葉ロッテマリーンズ",
+        "阪神タイガース",
+        "読売ジャイアンツ"
+      ],
+      "answer": 1,
+      "explanation": "要約によると、小園選手は千葉ロッテマリーンズへ移籍することが分かりました。",
+      "source": "テレビ新広島",
+      "url": "https://news.yahoo.co.jp/articles/d55b1eb31213e5375fb4fec91535b436b6a453f1"
+    },
+    {
+      "question": "小園選手は昨シーズン、どんなタイトルを初めて獲得しましたか。",
+      "options": [
+        "本塁打王と打点王",
+        "盗塁王と最多安打",
+        "首位打者と最高出塁率",
+        "最優秀防御率と最多勝利"
+      ],
+      "answer": 2,
+      "explanation": "要約によると、小園選手は昨シーズン、初めて首位打者と最高出塁率の2冠を獲得しました。",
+      "source": "テレビ新広島",
+      "url": "https://news.yahoo.co.jp/articles/d55b1eb31213e5375fb4fec91535b436b6a453f1"
     }
   ]
 }
