@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-04",
-  "generated": "2026-12-04 07:44 JST",
+  "date": "2026-12-05",
+  "generated": "2026-12-05 07:43 JST",
   "questions": [
     {
-      "question": "日韓首脳会談は、来年1月上旬にどこで開かれる方向で調整していますか。",
+      "question": "ニューヨークで初めての再検討会議が開かれたのは、どの条約ですか。",
       "options": [
-        "東京都の迎賓館",
-        "福井県あわら市の「あわら温泉」",
-        "韓国の安東",
-        "奈良県の奈良市"
-      ],
-      "answer": 1,
-      "explanation": "要約によると、会談は来年1月上旬に福井県あわら市の「あわら温泉」で開く方向で調整しています。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/politics/b8f93f9756994efdae03efc4379ace01"
-    },
-    {
-      "question": "日韓首脳の「シャトル外交」は、今回で何回目になりますか。",
-      "options": [
-        "4回目",
-        "2回目",
-        "1回目",
-        "3回目"
-      ],
-      "answer": 3,
-      "explanation": "要約によると、今年1月の奈良、5月の韓国・安東に続いて3回目です。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/politics/b8f93f9756994efdae03efc4379ace01"
-    },
-    {
-      "question": "神奈川県警の問題を受けて、新たに何府県警でも同じような流用があったことが分かりましたか。",
-      "options": [
-        "8府県警",
-        "15府県警",
-        "5府県警",
-        "10府県警"
-      ],
-      "answer": 3,
-      "explanation": "要約によると、新たに新潟や大阪、福岡など10府県警でも同じような流用があったことが分かりました。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261203-FFVVYEOCKJOQ3CEZV7ANHK653M/"
-    },
-    {
-      "question": "神奈川県警では、何の警察署で免許証の流用が確認されましたか。",
-      "options": [
-        "53の警察署",
-        "10の警察署",
-        "3の警察署",
-        "30の警察署"
+        "核兵器禁止条約",
+        "生物兵器禁止条約",
+        "化学兵器禁止条約",
+        "核不拡散条約"
       ],
       "answer": 0,
-      "explanation": "要約によると、神奈川県警では53の警察署で流用が確認されました。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261203-FFVVYEOCKJOQ3CEZV7ANHK653M/"
+      "explanation": "要約にあるとおり、核兵器禁止条約の初めての再検討会議がニューヨークで開かれました。",
+      "source": "朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCW2G3QVCWPITB00DM.html?iref=ogimage_rek"
     },
     {
-      "question": "「高度専門職」の経営分野の最低年収の条件は、最大でいくらに引き上げられる方向ですか。",
+      "question": "再検討会議で採択された「政治宣言」は、どのように決まりましたか。",
       "options": [
-        "最大900万円",
-        "最大1500万円",
-        "最大700万円",
-        "最大1200万円"
-      ],
-      "answer": 1,
-      "explanation": "要約によると、経営分野は300万円から最大1500万円に引き上げる方向です。",
-      "source": "毎日新聞",
-      "url": "https://news.yahoo.co.jp/articles/67c94367865b8e3e2e8fc5d5898800167ab44a4a"
-    },
-    {
-      "question": "「高度専門職」の条件の見直しは、いつからの実施をめざしていますか。",
-      "options": [
-        "2027年4月",
-        "2028年4月",
-        "2027年10月",
-        "2026年4月"
-      ],
-      "answer": 0,
-      "explanation": "要約によると、省令を変え、2027年4月の実施をめざします。",
-      "source": "毎日新聞",
-      "url": "https://news.yahoo.co.jp/articles/67c94367865b8e3e2e8fc5d5898800167ab44a4a"
-    },
-    {
-      "question": "米政府の呼びかけに「強く支持する」と共同で声明を出したのは、どこの大手企業ですか。",
-      "options": [
-        "アメリカの大手8社",
-        "日本の大手8社",
-        "中国の大手8社",
-        "ヨーロッパの大手8社"
-      ],
-      "answer": 0,
-      "explanation": "要約によると、AmazonやGoogle、OpenAIなどアメリカの大手8社が共同で声明を出しました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
-    },
-    {
-      "question": "「耐量子暗号」とは、どんなコンピューターでも解けない暗号のことですか。",
-      "options": [
-        "今のコンピューターでも解けない暗号",
-        "スマートフォンでも解けない暗号",
-        "将来の量子コンピューターでも解けない暗号",
-        "昔のコンピューターでも解けない暗号"
+        "採択されなかった",
+        "来年に先送りされた",
+        "全会一致で採択された",
+        "多数決で採択された"
       ],
       "answer": 2,
-      "explanation": "要約によると、「耐量子暗号」は将来の量子コンピューターでも解けない暗号のことです。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
+      "explanation": "要約にあるとおり、「政治宣言」は全会一致で採択されました。",
+      "source": "朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCW2G3QVCWPITB00DM.html?iref=ogimage_rek"
     },
     {
-      "question": "小園海斗選手は、どこの球団へ移籍することが分かりましたか。",
+      "question": "6日からは、どのような気圧配置になる見込みですか。",
       "options": [
-        "福岡ソフトバンクホークス",
-        "千葉ロッテマリーンズ",
-        "阪神タイガース",
-        "読売ジャイアンツ"
+        "台風のような気圧配置",
+        "梅雨の時期のような気圧配置",
+        "真冬のような気圧配置",
+        "高気圧におおわれた気圧配置"
       ],
       "answer": 1,
-      "explanation": "要約によると、小園選手は千葉ロッテマリーンズへ移籍することが分かりました。",
-      "source": "テレビ新広島",
-      "url": "https://news.yahoo.co.jp/articles/d55b1eb31213e5375fb4fec91535b436b6a453f1"
+      "explanation": "要約にあるとおり、6日からは梅雨の時期のような気圧配置になる見込みです。",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86533"
     },
     {
-      "question": "小園選手は昨シーズン、どんなタイトルを初めて獲得しましたか。",
+      "question": "今回の雨で気をつけるよう呼びかけられているのは、次のうちどれですか。",
       "options": [
-        "本塁打王と打点王",
-        "盗塁王と最多安打",
-        "首位打者と最高出塁率",
-        "最優秀防御率と最多勝利"
+        "乾燥による火の用心",
+        "大雪による交通の乱れ",
+        "土砂災害や低い土地の浸水、川の増水",
+        "強い日ざしによる熱中症"
       ],
       "answer": 2,
-      "explanation": "要約によると、小園選手は昨シーズン、初めて首位打者と最高出塁率の2冠を獲得しました。",
-      "source": "テレビ新広島",
-      "url": "https://news.yahoo.co.jp/articles/d55b1eb31213e5375fb4fec91535b436b6a453f1"
+      "explanation": "要約にあるとおり、土砂災害や低い土地の浸水、川の増水に気をつけるよう呼びかけられています。",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86533"
+    },
+    {
+      "question": "建設現場で働く人の今の退職金の掛け金は、1日いくらですか。",
+      "options": [
+        "800円",
+        "300円",
+        "1000円",
+        "320円"
+      ],
+      "answer": 3,
+      "explanation": "要約にあるとおり、今の掛け金は1日320円です。",
+      "source": "共同通信",
+      "url": "https://news.yahoo.co.jp/articles/c7662dd800186272f62d8a341c9c0f1d0598ed29"
+    },
+    {
+      "question": "今の仕組みでは、37年納めても退職金の総額はいくらにとどまりますか。",
+      "options": [
+        "約320万円",
+        "約388万円",
+        "約37万円",
+        "約1000万円"
+      ],
+      "answer": 1,
+      "explanation": "要約にあるとおり、37年納めても総額は約388万円にとどまります。",
+      "source": "共同通信",
+      "url": "https://news.yahoo.co.jp/articles/c7662dd800186272f62d8a341c9c0f1d0598ed29"
+    },
+    {
+      "question": "政府備蓄米の保管期間は、5年から何年に短縮されますか。",
+      "options": [
+        "1年",
+        "7年",
+        "3年",
+        "10年"
+      ],
+      "answer": 2,
+      "explanation": "要約にあるとおり、保管期間は5年から3年程度に短縮されます。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1165053"
+    },
+    {
+      "question": "備蓄米の1年ごとの買い入れ量は、20万トンから何万トンに増えますか。",
+      "options": [
+        "32万トン",
+        "100万トン",
+        "27万トン",
+        "59万トン"
+      ],
+      "answer": 2,
+      "explanation": "要約にあるとおり、1年ごとの買い入れ量は20万トンから27万トンに増えます。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1165053"
+    },
+    {
+      "question": "ZOZOで振込口座情報が漏れたおそれがあるのは、取引先何社ですか。",
+      "options": [
+        "1506社",
+        "27社",
+        "594社",
+        "320社"
+      ],
+      "answer": 0,
+      "explanation": "要約にあるとおり、取引先1506社の銀行の振込口座情報などが漏れたおそれがあります。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/"
+    },
+    {
+      "question": "11月27日にZOZOが発表したのは、最大何万人分の注文情報が漏れたおそれがあるということですか。",
+      "options": [
+        "27万人分",
+        "1506万人分",
+        "388万人分",
+        "594万人分"
+      ],
+      "answer": 3,
+      "explanation": "要約にあるとおり、11月27日には最大594万人分の注文情報が漏れたおそれがあると発表しました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/"
     }
   ]
 }
