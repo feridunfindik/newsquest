@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-05",
+  "news": {
+    "articles": [
+      {
+        "cat": "🌍 Dünya",
+        "source": "TRT Haber",
+        "summary": "ABD'ye ait bir F-16 savaş uçağı, Hürmüz Boğazı yakınlarında görev yaptığı sırada düştü. Wall Street Journal'ın konuyla ilgili bilgi sahibi kaynaklara dayandırdığı haberinde, pilotun ABD'ye ait Saronic Corsair tipi insansız bir deniz aracıyla kurtarıldığı belirtildi. Haberde uçağın düşme nedenine ve pilotun sağlık durumuna ilişkin bilgi verilmedi.",
+        "time": "5 Aralık 02:18",
+        "title": "Hürmüz Boğazı yakınlarında ABD'ye ait F-16 düştü",
+        "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2178000/abd-f-16-reu-2178677.jpg"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1337132e3f29d06ac151a1.jpg",
+        "source": "Hürriyet",
+        "summary": "Manisa'nın Akhisar ilçesinde dört katlı bir apartmanın bodrum katında çıkan yangının ardından üç kişi ölü bulundu. Hayatını kaybedenlerin İbrahim Kuru (53), Zeki Erkmen (66) ve Ferdi Budak (45) olduğu belirtildi. Yangın sonrası bodrum katta yapılan incelemede üç kişinin cansız bedenine ulaşıldı.",
+        "time": "5 Aralık 00:56",
+        "title": "Akhisar'da binanın bodrum katında yangın sonrası 3 ceset bulundu",
+        "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
+      },
+      {
+        "cat": "🏛️ Siyaset",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c30/live/c95a9c00-f029-11f1-baaf-215dc37ff506.jpg",
+        "source": "BBC Türkçe",
+        "summary": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında, tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi. Soyer, 4 Aralık akşam saatlerinde 4 Temmuz 2025'ten beri tutuklu bulunduğu Buca Kırıklar Cezaevi'nden tahliye edildi.",
+        "time": "5 Aralık 00:31",
+        "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu",
+        "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "cat": "🌍 Dünya",
+        "source": "DW Türkçe",
+        "summary": "Rusya'nın Sarov kentindeki nükleer araştırma merkezinde patlama nedeniyle yangın çıktı; olayda beş kişi hayatını kaybetti. Rusya Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını açıkladı. Rus yetkililer, radyasyon seviyelerinin normal sınırlar içinde olduğunu ve radyasyon riski bulunmadığını duyurdu.",
+        "time": "4 Aralık 15:17",
+        "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
+        "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "source": "Anadolu Ajansı",
+        "summary": "İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi (AKOM), kentte pazar günü akşam saatlerinden salı günü akşam saatlerine kadar karla karışık yağmur ve kar yağışı beklendiğini bildirdi. Sıcaklıkların pazar gecesi itibarıyla 0 ila 4 dereceye kadar gerilemesi bekleniyor. Karın pazartesi ve salı sabah saatlerinde şehir merkezinde de etkili olabileceği, ulaşımda aksamalar, don ve buzlanma yaşanabileceği bildirildi.",
+        "time": "4 Aralık 17:10",
+        "title": "AKOM'dan İstanbul için kar yağışı uyarısı",
+        "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_149c8d0a5949bb370c67c9580990b205.jpg"
+      }
+    ],
+    "date": "2026-12-05",
+    "updated": "2026-12-05 02:42 TSİ"
+  },
+  "quiz": {
+    "date": "2026-12-05",
+    "generated": "2026-12-05 08:44 JST",
+    "questions": [
+      {
+        "question": "ABD'ye ait F-16 savaş uçağı nerede düştü?",
+        "options": [
+          "Riyad yakınlarında",
+          "Sarov yakınlarında",
+          "Hürmüz Boğazı yakınlarında",
+          "Babulmendeb Boğazı yakınlarında"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre F-16, Hürmüz Boğazı yakınlarında görev yaptığı sırada düştü.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html"
+      },
+      {
+        "question": "Uçağın pilotu nasıl kurtarıldı?",
+        "options": [
+          "Saronic Corsair tipi insansız deniz aracıyla",
+          "Helikopterle",
+          "Sahil güvenlik botuyla",
+          "Başka bir savaş uçağıyla"
+        ],
+        "answer": 0,
+        "explanation": "Özette pilotun ABD'ye ait Saronic Corsair tipi insansız deniz aracıyla kurtarıldığı belirtiliyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html"
+      },
+      {
+        "question": "Akhisar'daki yangında kaç kişi hayatını kaybetti?",
+        "options": [
+          "Beş",
+          "İki",
+          "Üç",
+          "Dört"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre yangının ardından üç kişi ölü bulundu.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
+      },
+      {
+        "question": "Yangın apartmanın neresinde çıktı?",
+        "options": [
+          "Bodrum katında",
+          "Çatı katında",
+          "Dördüncü katta",
+          "Giriş katında"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre yangın dört katlı apartmanın bodrum katında çıktı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
+      },
+      {
+        "question": "Tunç Soyer hangi davada tahliye kararı aldı?",
+        "options": [
+          "Halk TV soruşturması",
+          "Gaziemir Konut Yapı Kooperatifi davası",
+          "Antalya Büyükşehir Belediyesi davası",
+          "İzleme Komisyonu davası"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre Soyer hakkında Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Soyer ne zamandan beri tutukluydu?",
+        "options": [
+          "4 Temmuz 2024'ten beri",
+          "4 Aralık 2025'ten beri",
+          "4 Aralık 2024'ten beri",
+          "4 Temmuz 2025'ten beri"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre Soyer 4 Temmuz 2025'ten beri tutuklu bulunduğu cezaevinden tahliye edildi.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Sarov'daki kazada kaç kişi hayatını kaybetti?",
+        "options": [
+          "Üç",
+          "Dört",
+          "Altı",
+          "Beş"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre olayda beş kişi hayatını kaybetti.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Rus yetkililer radyasyon konusunda ne duyurdu?",
+        "options": [
+          "Radyasyon seviyelerinin tehlikeli biçimde yükseldiğini",
+          "Bölgenin tahliye edildiğini",
+          "Radyasyon seviyelerinin normal sınırlar içinde olduğunu",
+          "Ölçüm yapılamadığını"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre yetkililer radyasyon seviyelerinin normal sınırlar içinde olduğunu ve radyasyon riski bulunmadığını duyurdu.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "AKOM'a göre İstanbul'da kar yağışı ne zamana kadar bekleniyor?",
+        "options": [
+          "Salı günü akşam saatlerine kadar",
+          "Cuma gününe kadar",
+          "Pazartesi sabahına kadar",
+          "Pazar günü akşamına kadar"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre pazar günü akşam saatlerinden salı günü akşam saatlerine kadar karla karışık yağmur ve kar yağışı bekleniyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052"
+      },
+      {
+        "question": "Sıcaklıkların kaça kadar gerilemesi bekleniyor?",
+        "options": [
+          "Eksi 5 dereceye",
+          "0 ila 4 dereceye",
+          "5 ila 8 dereceye",
+          "10 dereceye"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre sıcaklıkların 0 ila 4 dereceye kadar gerilemesi bekleniyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052"
+      }
+    ]
+  }
+}

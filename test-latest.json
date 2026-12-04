@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-04",
-  "generated": "2026-12-04 08:47 JST",
+  "date": "2026-12-05",
+  "generated": "2026-12-05 08:44 JST",
   "questions": [
     {
-      "question": "Çorum'da meydana gelen deprem kaç büyüklüğündeydi?",
+      "question": "ABD'ye ait F-16 savaş uçağı nerede düştü?",
       "options": [
-        "5,5",
-        "3,5",
-        "4,5",
-        "6,5"
+        "Riyad yakınlarında",
+        "Sarov yakınlarında",
+        "Hürmüz Boğazı yakınlarında",
+        "Babulmendeb Boğazı yakınlarında"
       ],
-      "answer": 0,
-      "explanation": "AFAD, depremin 5,5 büyüklüğünde olduğunu duyurdu.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss"
+      "answer": 2,
+      "explanation": "Özete göre F-16, Hürmüz Boğazı yakınlarında görev yaptığı sırada düştü.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html"
     },
     {
-      "question": "Depremin merkez üssü hangi ilçeydi?",
+      "question": "Uçağın pilotu nasıl kurtarıldı?",
       "options": [
-        "Sungurlu",
-        "Laçin",
-        "Merzifon",
-        "İskilip"
+        "Saronic Corsair tipi insansız deniz aracıyla",
+        "Helikopterle",
+        "Sahil güvenlik botuyla",
+        "Başka bir savaş uçağıyla"
+      ],
+      "answer": 0,
+      "explanation": "Özette pilotun ABD'ye ait Saronic Corsair tipi insansız deniz aracıyla kurtarıldığı belirtiliyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html"
+    },
+    {
+      "question": "Akhisar'daki yangında kaç kişi hayatını kaybetti?",
+      "options": [
+        "Beş",
+        "İki",
+        "Üç",
+        "Dört"
+      ],
+      "answer": 2,
+      "explanation": "Özete göre yangının ardından üç kişi ölü bulundu.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
+    },
+    {
+      "question": "Yangın apartmanın neresinde çıktı?",
+      "options": [
+        "Bodrum katında",
+        "Çatı katında",
+        "Dördüncü katta",
+        "Giriş katında"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre yangın dört katlı apartmanın bodrum katında çıktı.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
+    },
+    {
+      "question": "Tunç Soyer hangi davada tahliye kararı aldı?",
+      "options": [
+        "Halk TV soruşturması",
+        "Gaziemir Konut Yapı Kooperatifi davası",
+        "Antalya Büyükşehir Belediyesi davası",
+        "İzleme Komisyonu davası"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre Soyer hakkında Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Soyer ne zamandan beri tutukluydu?",
+      "options": [
+        "4 Temmuz 2024'ten beri",
+        "4 Aralık 2025'ten beri",
+        "4 Aralık 2024'ten beri",
+        "4 Temmuz 2025'ten beri"
       ],
       "answer": 3,
-      "explanation": "AFAD, depremin merkez üssünün Çorum'un İskilip ilçesi olduğunu duyurdu.",
+      "explanation": "Özete göre Soyer 4 Temmuz 2025'ten beri tutuklu bulunduğu cezaevinden tahliye edildi.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Mehmet Ali Bahçeci nerede yakalandı?",
+      "question": "Sarov'daki kazada kaç kişi hayatını kaybetti?",
       "options": [
-        "Lazkiye",
-        "Halep",
-        "Ankara",
-        "Şam"
+        "Üç",
+        "Dört",
+        "Altı",
+        "Beş"
       ],
-      "answer": 0,
-      "explanation": "MİT ve Suriye İstihbarat Teşkilatının ortak operasyonuyla Bahçeci Lazkiye'de yakalandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226"
-    },
-    {
-      "question": "Mehmet Ali Bahçeci'nin kesinleşmiş hapis cezası kaç yıldı?",
-      "options": [
-        "34 yıl",
-        "23 yıl",
-        "43 yıl",
-        "13 yıl"
-      ],
-      "answer": 0,
-      "explanation": "Bahçeci'nin 13 ayrı suçtan aranma kaydı ve 34 yıl kesinleşmiş hapis cezası bulunuyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226"
-    },
-    {
-      "question": "Anadolu Grubu Holding'in TVF'ye devredilen payı yüzde kaçtı?",
-      "options": [
-        "Yüzde 12",
-        "Yüzde 23",
-        "Yüzde 35",
-        "Yüzde 10"
-      ],
-      "answer": 0,
-      "explanation": "Anadolu Grubu Holding'in yüzde 12'lik payı TVF'ye devredildi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html"
-    },
-    {
-      "question": "Devir sürecinin ardından Togg'un en büyük hissedarı kim oldu?",
-      "options": [
-        "Türkiye Varlık Fonu",
-        "Anadolu Grubu Holding",
-        "Sanayi ve Teknoloji Bakanlığı",
-        "Vestel Elektronik"
-      ],
-      "answer": 0,
-      "explanation": "TVF, devir sürecinin ardından Togg'un en büyük hissedarı oldu.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html"
-    },
-    {
-      "question": "Ekrem İmamoğlu'nun diplomasıyla ilgili soruşturma hangi suçlamayla açıldı?",
-      "options": [
-        "Resmi belgede sahtecilik",
-        "Görevi kötüye kullanma",
-        "Rüşvet",
-        "Dolandırıcılık"
-      ],
-      "answer": 0,
-      "explanation": "Ankara Cumhuriyet Başsavcılığı, diplomayla ilgili 'resmi belgede sahtecilik' soruşturması başlattı.",
+      "answer": 3,
+      "explanation": "Özete göre olayda beş kişi hayatını kaybetti.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf"
+      "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "Soruşturmanın odaklandığı konulardan biri olan, 180 kredilik programda verilen muafiyet kaç krediydi?",
+      "question": "Rus yetkililer radyasyon konusunda ne duyurdu?",
       "options": [
-        "180 kredi",
-        "144 kredi",
-        "10 kredi",
-        "19 kredi"
+        "Radyasyon seviyelerinin tehlikeli biçimde yükseldiğini",
+        "Bölgenin tahliye edildiğini",
+        "Radyasyon seviyelerinin normal sınırlar içinde olduğunu",
+        "Ölçüm yapılamadığını"
+      ],
+      "answer": 2,
+      "explanation": "Özete göre yetkililer radyasyon seviyelerinin normal sınırlar içinde olduğunu ve radyasyon riski bulunmadığını duyurdu.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "AKOM'a göre İstanbul'da kar yağışı ne zamana kadar bekleniyor?",
+      "options": [
+        "Salı günü akşam saatlerine kadar",
+        "Cuma gününe kadar",
+        "Pazartesi sabahına kadar",
+        "Pazar günü akşamına kadar"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre pazar günü akşam saatlerinden salı günü akşam saatlerine kadar karla karışık yağmur ve kar yağışı bekleniyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052"
+    },
+    {
+      "question": "Sıcaklıkların kaça kadar gerilemesi bekleniyor?",
+      "options": [
+        "Eksi 5 dereceye",
+        "0 ila 4 dereceye",
+        "5 ila 8 dereceye",
+        "10 dereceye"
       ],
       "answer": 1,
-      "explanation": "Soruşturma, 180 kredilik programda verilen 144 kredilik muafiyet konusuna odaklanıyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Türkiye'nin ilk ulusal MICHELIN seçkisinde kaç restoran yer aldı?",
-      "options": [
-        "286",
-        "19",
-        "75",
-        "192"
-      ],
-      "answer": 0,
-      "explanation": "Türkiye'yi ilk kez ülke genelinde kapsayan seçkide 286 restoran yer aldı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653"
-    },
-    {
-      "question": "Seçkide kaç restoran iki MICHELIN Yıldızı aldı?",
-      "options": [
-        "75",
-        "3",
-        "19",
-        "16"
-      ],
-      "answer": 1,
-      "explanation": "Seçkide 3 restoran iki, 16 restoran bir MICHELIN Yıldızı aldı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653"
+      "explanation": "Özete göre sıcaklıkların 0 ila 4 dereceye kadar gerilemesi bekleniyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052"
     }
   ]
 }

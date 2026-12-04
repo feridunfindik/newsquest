@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04 02:46 TSİ",
   "articles": [
     {
-      "cat": "🌧️ Hava/Afet",
-      "time": "3 Aralık 22:07",
-      "title": "Çorum'da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?",
-      "summary": "AFAD, merkez üssü Çorum'un İskilip ilçesi olan 5,5 büyüklüğünde bir depremin saat 15.01'de, yaklaşık 12 kilometre derinlikte meydana geldiğini duyurdu. Deprem Çorum, Çankırı, Yozgat, Amasya ve Kastamonu'da hissedildi. İçişleri Bakanı Mustafa Çiftçi, can kaybı ve olumsuz bir durum olmadığını söyledi. Jeoloji mühendisi Prof. Okan Tüysüz, depreme Kuzey Anadolu Fayı'nın kollarından Merzifon-Esençay-Laçin Fayı'nın yol açtığını belirtti.",
-      "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c20/live/98218260-ef49-11f1-ac9e-c777e43aa98b.jpg"
+      "cat": "🌍 Dünya",
+      "source": "TRT Haber",
+      "summary": "ABD'ye ait bir F-16 savaş uçağı, Hürmüz Boğazı yakınlarında görev yaptığı sırada düştü. Wall Street Journal'ın konuyla ilgili bilgi sahibi kaynaklara dayandırdığı haberinde, pilotun ABD'ye ait Saronic Corsair tipi insansız bir deniz aracıyla kurtarıldığı belirtildi. Haberde uçağın düşme nedenine ve pilotun sağlık durumuna ilişkin bilgi verilmedi.",
+      "time": "5 Aralık 02:18",
+      "title": "Hürmüz Boğazı yakınlarında ABD'ye ait F-16 düştü",
+      "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2178000/abd-f-16-reu-2178677.jpg"
     },
     {
       "cat": "🚨 Gündem",
-      "time": "3 Aralık 22:15",
-      "title": "MİT, organize suç örgütü elebaşı Mehmet Ali Bahçeci'yi Lazkiye'de yakalayarak Türkiye'ye getirdi",
-      "summary": "Milli İstihbarat Teşkilatı (MİT), organize suç örgütü elebaşı Mehmet Ali Bahçeci'nin Suriye'den Türkiye'deki ortakları aracılığıyla suç faaliyetlerini sürdürdüğü bilgisine ulaştı. MİT ve Suriye İstihbarat Teşkilatının ortak operasyonuyla Lazkiye'de yakalanan Bahçeci, Türkiye'ye getirilerek Emniyet Genel Müdürlüğü KOM Başkanlığına teslim edildi. Bahçeci'nin 13 ayrı suçtan aranma kaydı ve 34 yıl kesinleşmiş hapis cezası bulunuyor.",
-      "url": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/03/thumbs_b_c_4ffdfc7817ecff6e0c7cc5aa14028ee0.jpg"
-    },
-    {
-      "cat": "💹 Ekonomi",
-      "time": "3 Aralık 20:59",
-      "title": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
-      "summary": "Togg hisselerinin Türkiye Varlık Fonu'na (TVF) devir süreci tamamlandı. TVF'nin açıklamasına göre Anadolu Grubu Holding'in yüzde 12'lik, Vestel Elektronik'in yüzde 23'lük payları TVF'ye devredildi ve TVF, Togg'un en büyük hissedarı oldu. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Togg'un TVF'nin katılımıyla yoluna daha da güçlenerek devam edeceğini belirterek 2027'nin Togg'da yeniliklerin yılı olacağını söyledi.",
-      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2404000/togg-2405102.jpg"
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1337132e3f29d06ac151a1.jpg",
+      "source": "Hürriyet",
+      "summary": "Manisa'nın Akhisar ilçesinde dört katlı bir apartmanın bodrum katında çıkan yangının ardından üç kişi ölü bulundu. Hayatını kaybedenlerin İbrahim Kuru (53), Zeki Erkmen (66) ve Ferdi Budak (45) olduğu belirtildi. Yangın sonrası bodrum katta yapılan incelemede üç kişinin cansız bedenine ulaşıldı.",
+      "time": "5 Aralık 00:56",
+      "title": "Akhisar'da binanın bodrum katında yangın sonrası 3 ceset bulundu",
+      "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
     },
     {
       "cat": "🏛️ Siyaset",
-      "time": "3 Aralık 22:15",
-      "title": "İmamoğlu'nun VUB diploması: Soruşturma nasıl Belçika'ya uzandı?",
-      "summary": "Ankara Cumhuriyet Başsavcılığı, tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den (VUB) aldığı belirtilen diplomayla ilgili 'resmi belgede sahtecilik' soruşturması başlattı. Savcılık, Belçika'ya adli yardımlaşma talebi göndererek 19 soru sordu. Soruşturma, üç yılda toplanacak kredilerin 10 ayda tamamlanması ve 180 kredilik programda verilen 144 kredilik muafiyet konularına odaklanıyor.",
-      "url": "https://www.dw.com/tr/i̇mamoğlu-nun-vub-diploması-soruşturma-nasıl-belçika-ya-uzandı/a-80132940?maca=tur-rss-tur-all-1495-rdf",
-      "source": "DW Türkçe"
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c30/live/c95a9c00-f029-11f1-baaf-215dc37ff506.jpg",
+      "source": "BBC Türkçe",
+      "summary": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında, tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi. Soyer, 4 Aralık akşam saatlerinde 4 Temmuz 2025'ten beri tutuklu bulunduğu Buca Kırıklar Cezaevi'nden tahliye edildi.",
+      "time": "5 Aralık 00:31",
+      "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu",
+      "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "cat": "🏠 Yaşam",
-      "time": "3 Aralık 21:49",
-      "title": "Türkiye'nin ilk ulusal MICHELIN seçkisinde 286 restoran, 19'u yıldızlı",
-      "summary": "MICHELIN Rehberi, Türkiye'deki ilk ulusal restoran seçkisini İstanbul'da düzenlenen törende açıkladı. Türkiye'yi ilk kez ülke genelinde kapsayan seçkide 286 restoran yer aldı; 3 restoran iki, 16 restoran bir MICHELIN Yıldızı aldı. 75 restoran Bib Gourmand listesine, 192 restoran da MICHELIN'in Tavsiyesi kategorisine girdi. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, seçkinin yöresel lezzetlere uluslararası tanınırlık sağlayacağını söyledi.",
-      "url": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b11b9872e3f29d06ac14d2b.jpg"
+      "cat": "🌍 Dünya",
+      "source": "DW Türkçe",
+      "summary": "Rusya'nın Sarov kentindeki nükleer araştırma merkezinde patlama nedeniyle yangın çıktı; olayda beş kişi hayatını kaybetti. Rusya Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını açıkladı. Rus yetkililer, radyasyon seviyelerinin normal sınırlar içinde olduğunu ve radyasyon riski bulunmadığını duyurdu.",
+      "time": "4 Aralık 15:17",
+      "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
+      "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "cat": "🌧️ Hava/Afet",
+      "source": "Anadolu Ajansı",
+      "summary": "İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi (AKOM), kentte pazar günü akşam saatlerinden salı günü akşam saatlerine kadar karla karışık yağmur ve kar yağışı beklendiğini bildirdi. Sıcaklıkların pazar gecesi itibarıyla 0 ila 4 dereceye kadar gerilemesi bekleniyor. Karın pazartesi ve salı sabah saatlerinde şehir merkezinde de etkili olabileceği, ulaşımda aksamalar, don ve buzlanma yaşanabileceği bildirildi.",
+      "time": "4 Aralık 17:10",
+      "title": "AKOM'dan İstanbul için kar yağışı uyarısı",
+      "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_149c8d0a5949bb370c67c9580990b205.jpg"
     }
-  ]
+  ],
+  "date": "2026-12-05",
+  "updated": "2026-12-05 02:42 TSİ"
 }
