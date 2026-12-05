@@ -149,6 +149,9 @@ def ga_tag():
 def page_shell(lang, title, description, canonical, body):
     """Wrap body HTML in a complete, self-contained page."""
     t = TEXT[lang]
+    # The footer's "today's edition" link must land on the reader's own
+    # language edition, not the site root (which redirects to Japanese).
+    live_url = f"{SITE}/{'news.html' if lang == 'jp' else 'haberler.html'}"
     return f"""<!DOCTYPE html>
 <html lang="{t['lang_attr']}">
 <head>
@@ -170,7 +173,7 @@ def page_shell(lang, title, description, canonical, body):
 <body>
 <div class="wrap">
 {body}
-<footer>NewsQuest — {esc(t['today'])}: <a href="{SITE}/">{SITE}</a></footer>
+<footer>NewsQuest — {esc(t['today'])}: <a href="{live_url}">{live_url}</a></footer>
 </div>
 </body>
 </html>
