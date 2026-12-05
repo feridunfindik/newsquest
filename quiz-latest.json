@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-05",
-  "generated": "2026-12-05 07:43 JST",
+  "date": "2026-12-06",
+  "generated": "2026-12-06 07:44 JST",
   "questions": [
     {
-      "question": "ニューヨークで初めての再検討会議が開かれたのは、どの条約ですか。",
+      "question": "あす6日、西日本で心配されているのは何でしょう。",
       "options": [
-        "核兵器禁止条約",
-        "生物兵器禁止条約",
-        "化学兵器禁止条約",
-        "核不拡散条約"
-      ],
-      "answer": 0,
-      "explanation": "要約にあるとおり、核兵器禁止条約の初めての再検討会議がニューヨークで開かれました。",
-      "source": "朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVCW2G3QVCWPITB00DM.html?iref=ogimage_rek"
-    },
-    {
-      "question": "再検討会議で採択された「政治宣言」は、どのように決まりましたか。",
-      "options": [
-        "採択されなかった",
-        "来年に先送りされた",
-        "全会一致で採択された",
-        "多数決で採択された"
-      ],
-      "answer": 2,
-      "explanation": "要約にあるとおり、「政治宣言」は全会一致で採択されました。",
-      "source": "朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVCW2G3QVCWPITB00DM.html?iref=ogimage_rek"
-    },
-    {
-      "question": "6日からは、どのような気圧配置になる見込みですか。",
-      "options": [
-        "台風のような気圧配置",
-        "梅雨の時期のような気圧配置",
-        "真冬のような気圧配置",
-        "高気圧におおわれた気圧配置"
+        "季節外れの大雪",
+        "季節外れの大雨",
+        "強い台風",
+        "大きな地震"
       ],
       "answer": 1,
-      "explanation": "要約にあるとおり、6日からは梅雨の時期のような気圧配置になる見込みです。",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86533"
+      "explanation": "要約では、6日に西日本で季節外れの大雨になるおそれがあると伝えています。",
+      "source": "ウェザーニュース",
+      "url": "https://weathernews.jp/news/202612/050161/"
     },
     {
-      "question": "今回の雨で気をつけるよう呼びかけられているのは、次のうちどれですか。",
+      "question": "荒れた天気のとき、どうすればよいと伝えられていますか。",
       "options": [
-        "乾燥による火の用心",
-        "大雪による交通の乱れ",
-        "土砂災害や低い土地の浸水、川の増水",
-        "強い日ざしによる熱中症"
-      ],
-      "answer": 2,
-      "explanation": "要約にあるとおり、土砂災害や低い土地の浸水、川の増水に気をつけるよう呼びかけられています。",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86533"
-    },
-    {
-      "question": "建設現場で働く人の今の退職金の掛け金は、1日いくらですか。",
-      "options": [
-        "800円",
-        "300円",
-        "1000円",
-        "320円"
-      ],
-      "answer": 3,
-      "explanation": "要約にあるとおり、今の掛け金は1日320円です。",
-      "source": "共同通信",
-      "url": "https://news.yahoo.co.jp/articles/c7662dd800186272f62d8a341c9c0f1d0598ed29"
-    },
-    {
-      "question": "今の仕組みでは、37年納めても退職金の総額はいくらにとどまりますか。",
-      "options": [
-        "約320万円",
-        "約388万円",
-        "約37万円",
-        "約1000万円"
+        "川の近くへ見に行く",
+        "不要な外出をひかえる",
+        "海へ出かける",
+        "山へ登りに行く"
       ],
       "answer": 1,
-      "explanation": "要約にあるとおり、37年納めても総額は約388万円にとどまります。",
-      "source": "共同通信",
-      "url": "https://news.yahoo.co.jp/articles/c7662dd800186272f62d8a341c9c0f1d0598ed29"
+      "explanation": "要約では、荒れた天気のときは不要な外出をひかえるよう呼びかけています。",
+      "source": "ウェザーニュース",
+      "url": "https://weathernews.jp/news/202612/050161/"
     },
     {
-      "question": "政府備蓄米の保管期間は、5年から何年に短縮されますか。",
+      "question": "ホンダの次の社長に起用される方向なのは誰でしょう。",
       "options": [
-        "1年",
-        "7年",
-        "3年",
-        "10年"
-      ],
-      "answer": 2,
-      "explanation": "要約にあるとおり、保管期間は5年から3年程度に短縮されます。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1165053"
-    },
-    {
-      "question": "備蓄米の1年ごとの買い入れ量は、20万トンから何万トンに増えますか。",
-      "options": [
-        "32万トン",
-        "100万トン",
-        "27万トン",
-        "59万トン"
-      ],
-      "answer": 2,
-      "explanation": "要約にあるとおり、1年ごとの買い入れ量は20万トンから27万トンに増えます。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1165053"
-    },
-    {
-      "question": "ZOZOで振込口座情報が漏れたおそれがあるのは、取引先何社ですか。",
-      "options": [
-        "1506社",
-        "27社",
-        "594社",
-        "320社"
+        "四竈真人取締役",
+        "三部敏宏社長",
+        "日産自動車の社長",
+        "トヨタ自動車の社長"
       ],
       "answer": 0,
-      "explanation": "要約にあるとおり、取引先1506社の銀行の振込口座情報などが漏れたおそれがあります。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/"
+      "explanation": "ホンダは三部敏宏社長の後任に、49歳の四竈真人取締役を起用する方向で調整を進めています。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86774"
     },
     {
-      "question": "11月27日にZOZOが発表したのは、最大何万人分の注文情報が漏れたおそれがあるということですか。",
+      "question": "ホンダのトップの交代は、いつごろの見通しでしょう。",
       "options": [
-        "27万人分",
-        "1506万人分",
-        "388万人分",
-        "594万人分"
+        "来年1月",
+        "来年4月",
+        "今年12月",
+        "再来年4月"
+      ],
+      "answer": 1,
+      "explanation": "来年4月にトップが交代する見通しです。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86774"
+    },
+    {
+      "question": "ウクライナ侵攻が始まってから、ロシア兵の死傷者は何人以上と推計されていますか。",
+      "options": [
+        "16万人以上",
+        "60万人以上",
+        "160万人以上",
+        "600万人以上"
+      ],
+      "answer": 2,
+      "explanation": "侵攻が始まってから、ロシア兵の死傷者は160万人以上にのぼると推計されています。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss"
+    },
+    {
+      "question": "この推計を明らかにしたのは誰でしょう。",
+      "options": [
+        "ロシアの国防大臣",
+        "イギリスの情報機関MI6のメトレウェリ長官",
+        "AP通信の記者",
+        "ウクライナの大統領"
+      ],
+      "answer": 1,
+      "explanation": "イギリスの情報機関MI6のメトレウェリ長官が、カタール・ドーハでの会合で推計を明らかにしました。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss"
+    },
+    {
+      "question": "スノーボードの男子で、15歳で初優勝した選手は誰でしょう。",
+      "options": [
+        "渡辺大睦選手",
+        "荻原大翔選手",
+        "村瀬心椛選手",
+        "宮村結斗選手"
+      ],
+      "answer": 0,
+      "explanation": "15歳の渡辺大睦選手が合計183.75点で初優勝を果たしました。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261205-DGBNS2NCHFOWHOKZVQSSPEBAQ4/"
+    },
+    {
+      "question": "渡辺大睦選手の合計得点は何点でしょう。",
+      "options": [
+        "18.375点",
+        "138.75点",
+        "183.57点",
+        "183.75点"
       ],
       "answer": 3,
-      "explanation": "要約にあるとおり、11月27日には最大594万人分の注文情報が漏れたおそれがあると発表しました。",
+      "explanation": "渡辺大睦選手は合計183.75点で初優勝しました。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261205-DGBNS2NCHFOWHOKZVQSSPEBAQ4/"
+    },
+    {
+      "question": "YouTubeが音楽サブスクリプションの収益分配の対象から外すのは何でしょう。",
+      "options": [
+        "昔の名曲",
+        "人間のアーティストの楽曲",
+        "ライブ配信の動画",
+        "完全にAIで作られた楽曲"
+      ],
+      "answer": 3,
+      "explanation": "YouTubeは、完全にAIで作られた楽曲を音楽サブスクリプションの収益分配の対象から外すと発表しました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/"
+    },
+    {
+      "question": "YouTubeが新しく用意するツールは、何を見つけるものでしょう。",
+      "options": [
+        "長すぎる動画",
+        "歌詞をまちがえた動画",
+        "音が小さい動画",
+        "歌声をAIでまねた動画"
+      ],
+      "answer": 3,
+      "explanation": "歌声をAIでまねた動画を見つける新しいツールを用意します。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/"
     }
   ]
 }
