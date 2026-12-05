@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-05",
-  "generated": "2026-12-05 08:44 JST",
+  "date": "2026-12-06",
+  "generated": "2026-12-06 08:44 JST",
   "questions": [
     {
-      "question": "ABD'ye ait F-16 savaş uçağı nerede düştü?",
+      "question": "İstanbul'da pazar gününden itibaren nasıl bir hava bekleniyor?",
       "options": [
-        "Riyad yakınlarında",
-        "Sarov yakınlarında",
-        "Hürmüz Boğazı yakınlarında",
-        "Babulmendeb Boğazı yakınlarında"
-      ],
-      "answer": 2,
-      "explanation": "Özete göre F-16, Hürmüz Boğazı yakınlarında görev yaptığı sırada düştü.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html"
-    },
-    {
-      "question": "Uçağın pilotu nasıl kurtarıldı?",
-      "options": [
-        "Saronic Corsair tipi insansız deniz aracıyla",
-        "Helikopterle",
-        "Sahil güvenlik botuyla",
-        "Başka bir savaş uçağıyla"
-      ],
-      "answer": 0,
-      "explanation": "Özette pilotun ABD'ye ait Saronic Corsair tipi insansız deniz aracıyla kurtarıldığı belirtiliyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html"
-    },
-    {
-      "question": "Akhisar'daki yangında kaç kişi hayatını kaybetti?",
-      "options": [
-        "Beş",
-        "İki",
-        "Üç",
-        "Dört"
-      ],
-      "answer": 2,
-      "explanation": "Özete göre yangının ardından üç kişi ölü bulundu.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
-    },
-    {
-      "question": "Yangın apartmanın neresinde çıktı?",
-      "options": [
-        "Bodrum katında",
-        "Çatı katında",
-        "Dördüncü katta",
-        "Giriş katında"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre yangın dört katlı apartmanın bodrum katında çıktı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
-    },
-    {
-      "question": "Tunç Soyer hangi davada tahliye kararı aldı?",
-      "options": [
-        "Halk TV soruşturması",
-        "Gaziemir Konut Yapı Kooperatifi davası",
-        "Antalya Büyükşehir Belediyesi davası",
-        "İzleme Komisyonu davası"
-      ],
-      "answer": 1,
-      "explanation": "Özete göre Soyer hakkında Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Soyer ne zamandan beri tutukluydu?",
-      "options": [
-        "4 Temmuz 2024'ten beri",
-        "4 Aralık 2025'ten beri",
-        "4 Aralık 2024'ten beri",
-        "4 Temmuz 2025'ten beri"
+        "Sıcak ve güneşli hava",
+        "Sisli ve puslu hava",
+        "Ilık ve rüzgârsız hava",
+        "Soğuk ve yağışlı hava"
       ],
       "answer": 3,
-      "explanation": "Özete göre Soyer 4 Temmuz 2025'ten beri tutuklu bulunduğu cezaevinden tahliye edildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+      "explanation": "Özette, pazar gününden itibaren kentin soğuk ve yağışlı havanın etkisi altına gireceği bildiriliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114"
     },
     {
-      "question": "Sarov'daki kazada kaç kişi hayatını kaybetti?",
+      "question": "İstanbul'da beklenen yağış miktarının metrekareye kaç kilogram arasında olacağı tahmin ediliyor?",
       "options": [
-        "Üç",
-        "Dört",
-        "Altı",
-        "Beş"
+        "30 ila 45 kilogram",
+        "5 ila 10 kilogram",
+        "50 ila 60 kilogram",
+        "15 ila 30 kilogram"
       ],
       "answer": 3,
-      "explanation": "Özete göre olayda beş kişi hayatını kaybetti.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+      "explanation": "Özette yağış miktarının metrekareye 15 ila 30 kilogram arasında olacağı tahmin ediliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114"
     },
     {
-      "question": "Rus yetkililer radyasyon konusunda ne duyurdu?",
+      "question": "Hürmüz Boğazı'nın doğusunda kaç petrol tankerinde patlama meydana geldi?",
       "options": [
-        "Radyasyon seviyelerinin tehlikeli biçimde yükseldiğini",
-        "Bölgenin tahliye edildiğini",
-        "Radyasyon seviyelerinin normal sınırlar içinde olduğunu",
-        "Ölçüm yapılamadığını"
-      ],
-      "answer": 2,
-      "explanation": "Özete göre yetkililer radyasyon seviyelerinin normal sınırlar içinde olduğunu ve radyasyon riski bulunmadığını duyurdu.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "AKOM'a göre İstanbul'da kar yağışı ne zamana kadar bekleniyor?",
-      "options": [
-        "Salı günü akşam saatlerine kadar",
-        "Cuma gününe kadar",
-        "Pazartesi sabahına kadar",
-        "Pazar günü akşamına kadar"
+        "5",
+        "10",
+        "7",
+        "3"
       ],
       "answer": 0,
-      "explanation": "Özete göre pazar günü akşam saatlerinden salı günü akşam saatlerine kadar karla karışık yağmur ve kar yağışı bekleniyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052"
+      "explanation": "Özette Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama ve yangın meydana geldiği duyuruluyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html"
     },
     {
-      "question": "Sıcaklıkların kaça kadar gerilemesi bekleniyor?",
+      "question": "Açıklamaya göre tankerlerin ne yaptığı öne sürüldü?",
       "options": [
-        "Eksi 5 dereceye",
-        "0 ila 4 dereceye",
-        "5 ila 8 dereceye",
-        "10 dereceye"
+        "Boğazdan geçiş için izin başvurusu yaptıkları",
+        "Konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştıkları",
+        "Yüklerini başka bir limana boşalttıkları",
+        "Boğazda demirleyerek yardım bekledikleri"
       ],
       "answer": 1,
-      "explanation": "Özete göre sıcaklıkların 0 ila 4 dereceye kadar gerilemesi bekleniyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052"
+      "explanation": "Özette tankerlerin konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştıkları öne sürülüyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html"
+    },
+    {
+      "question": "Kıbrıs'ın kuzeyindeki Türk yönetiminde seçimler ne zaman yapılacak?",
+      "options": [
+        "7 Aralık Pazartesi",
+        "5 Aralık Cumartesi",
+        "6 Aralık Pazar",
+        "8 Aralık Salı"
+      ],
+      "answer": 2,
+      "explanation": "Özette seçimlerin 6 Aralık Pazar günü yapılacağı belirtiliyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "6 Aralık'ta Kıbrıs'ın kuzeyinde hangi seçimler yapılacak?",
+      "options": [
+        "Cumhurbaşkanlığı seçimi",
+        "Milletvekilliği ve belediye seçimleri",
+        "Referandum",
+        "Muhtarlık seçimi"
+      ],
+      "answer": 1,
+      "explanation": "Özette 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacağı belirtiliyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Tünel yangını nerede çıktı?",
+      "options": [
+        "Çin'in Şanghay kentinde bir demir yolu tünelinde",
+        "Çin'in Fujian eyaletinde bir otoyol tünelinde",
+        "Çin'in Guangdong eyaletinde bir otoyol tünelinde",
+        "Çin'in Pekin kentinde bir metro tünelinde"
+      ],
+      "answer": 1,
+      "explanation": "Özette yangının Çin'in Fujian eyaletinde bir otoyol tünelinde çıktığı belirtiliyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/tır-şoförü-bırakıp-kaçtı-tünel-yangınında-26-ölü/a-80147943?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Tünel yangınında kaç kişi hayatını kaybetti?",
+      "options": [
+        "36",
+        "6",
+        "16",
+        "26"
+      ],
+      "answer": 3,
+      "explanation": "Özette yangında 26 kişinin hayatını kaybettiği belirtiliyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/tır-şoförü-bırakıp-kaçtı-tünel-yangınında-26-ölü/a-80147943?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "SİPER 1-D füzesinin test atışı nerede gerçekleştirildi?",
+      "options": [
+        "İzmir açıklarında",
+        "Antalya açıklarında",
+        "Sinop açıklarında",
+        "Mersin açıklarında"
+      ],
+      "answer": 2,
+      "explanation": "Özette test atışının Sinop açıklarında başarıyla yapıldığı belirtiliyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-uzun-menzilli-gucu-siper-1-d-ilk-kez-ateslendi-43402125"
+    },
+    {
+      "question": "SİPER 1-D füzesi hangi gemiden ateşlendi?",
+      "options": [
+        "TCG Heybeliada",
+        "TCG Anadolu",
+        "TCG Burgazada",
+        "TCG İstanbul"
+      ],
+      "answer": 3,
+      "explanation": "Özette TCG İstanbul'dan ateşlenen füzenin hedefini başarıyla imha ettiği belirtiliyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-uzun-menzilli-gucu-siper-1-d-ilk-kez-ateslendi-43402125"
     }
   ]
 }

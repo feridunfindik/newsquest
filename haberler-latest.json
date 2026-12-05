@@ -1,50 +1,50 @@
 {
   "articles": [
     {
-      "cat": "🌍 Dünya",
-      "source": "TRT Haber",
-      "summary": "ABD'ye ait bir F-16 savaş uçağı, Hürmüz Boğazı yakınlarında görev yaptığı sırada düştü. Wall Street Journal'ın konuyla ilgili bilgi sahibi kaynaklara dayandırdığı haberinde, pilotun ABD'ye ait Saronic Corsair tipi insansız bir deniz aracıyla kurtarıldığı belirtildi. Haberde uçağın düşme nedenine ve pilotun sağlık durumuna ilişkin bilgi verilmedi.",
-      "time": "5 Aralık 02:18",
-      "title": "Hürmüz Boğazı yakınlarında ABD'ye ait F-16 düştü",
-      "url": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2178000/abd-f-16-reu-2178677.jpg"
+      "cat": "🌧️ Hava/Afet",
+      "source": "Anadolu Ajansı",
+      "summary": "İstanbul Valiliği, Meteoroloji Genel Müdürlüğünün değerlendirmelerine göre pazar gününden itibaren kentin soğuk ve yağışlı havanın etkisi altına gireceğini bildirdi. Pazar sabahından itibaren yer yer kuvvetli yağmur ve sağanak beklenirken yağış miktarının metrekareye 15 ila 30 kilogram arasında olacağı tahmin ediliyor. Sıcaklıkların düşmesiyle yüksek kesimler başta olmak üzere kentin kuzeyinde karla karışık yağmur ve yer yer kar bekleniyor.",
+      "time": "5 Aralık 20:47",
+      "title": "İstanbul'da pazar gününden itibaren soğuk hava ve kar yağışı etkili olacak",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_afd48e4e2abfc8a7dad4f958c33960b5.jpg"
     },
     {
-      "cat": "🚨 Gündem",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1337132e3f29d06ac151a1.jpg",
-      "source": "Hürriyet",
-      "summary": "Manisa'nın Akhisar ilçesinde dört katlı bir apartmanın bodrum katında çıkan yangının ardından üç kişi ölü bulundu. Hayatını kaybedenlerin İbrahim Kuru (53), Zeki Erkmen (66) ve Ferdi Budak (45) olduğu belirtildi. Yangın sonrası bodrum katta yapılan incelemede üç kişinin cansız bedenine ulaşıldı.",
-      "time": "5 Aralık 00:56",
-      "title": "Akhisar'da binanın bodrum katında yangın sonrası 3 ceset bulundu",
-      "url": "https://www.hurriyet.com.tr/gundem/akhisarda-binanin-bodrum-katinda-yangin-sonrasi-3-ceset-bulundu-43402141"
+      "cat": "🌍 Dünya",
+      "source": "TRT Haber",
+      "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda izinsiz güzergâhı kullanan 5 petrol tankerinde, gemiden gemiye petrol transferi sırasında patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştıkları öne sürüldü. Tanker sahipleri ve gemi kaptanlarına uyarıda bulunulurken izinsiz güzergâh kullanılırsa güvenli geçişin sağlanamayacağı belirtildi.",
+      "time": "5 Aralık 22:20",
+      "title": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
+      "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2442000/hurmuz-a-2443244.jpg"
     },
     {
       "cat": "🏛️ Siyaset",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c30/live/c95a9c00-f029-11f1-baaf-215dc37ff506.jpg",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5a6/live/0b104ea0-f03f-11f1-a9ad-2958cc9e1ac3.jpg",
       "source": "BBC Türkçe",
-      "summary": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında, tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi. Soyer, 4 Aralık akşam saatlerinde 4 Temmuz 2025'ten beri tutuklu bulunduğu Buca Kırıklar Cezaevi'nden tahliye edildi.",
-      "time": "5 Aralık 00:31",
-      "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu",
-      "url": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss"
+      "summary": "Kıbrıs'ın kuzeyindeki Türk yönetiminde 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacak. Seçmenler pazar günü sandık başına gidecek. Seçmenin gündeminde ne olduğu, hangi partilerin yarışa gireceği ve seçimlere dair merak edilenler uzmanlar ve siyasetçiler tarafından BBC Türkçe'ye anlatıldı.",
+      "time": "5 Aralık 14:26",
+      "title": "Kıbrıslı Türkler milletvekili ve belediye seçimleri için sandık başına gidiyor",
+      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "cat": "🌍 Dünya",
       "source": "DW Türkçe",
-      "summary": "Rusya'nın Sarov kentindeki nükleer araştırma merkezinde patlama nedeniyle yangın çıktı; olayda beş kişi hayatını kaybetti. Rusya Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını açıkladı. Rus yetkililer, radyasyon seviyelerinin normal sınırlar içinde olduğunu ve radyasyon riski bulunmadığını duyurdu.",
-      "time": "4 Aralık 15:17",
-      "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
-      "url": "https://www.dw.com/tr/rusya-da-nükleer-araştırma-merkezinde-patlama-5-ölü/a-80139114?maca=tur-rss-tur-all-1495-rdf"
+      "summary": "Çin'in Fujian eyaletinde bir otoyol tünelinde çıkan yangında 26 kişi hayatını kaybetti. Yangına, alev alan dorsesini çekiciden ayırarak tünelin içinde bırakan tır sürücüsünün neden olduğu bildirildi. Sürücünün dorseyi tünelde bırakıp kaçtığı aktarıldı.",
+      "time": "5 Aralık 11:29",
+      "title": "Tır şoförü bırakıp kaçtı: Tünel yangınında 26 ölü",
+      "url": "https://www.dw.com/tr/tır-şoförü-bırakıp-kaçtı-tünel-yangınında-26-ölü/a-80147943?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "cat": "🌧️ Hava/Afet",
-      "source": "Anadolu Ajansı",
-      "summary": "İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi (AKOM), kentte pazar günü akşam saatlerinden salı günü akşam saatlerine kadar karla karışık yağmur ve kar yağışı beklendiğini bildirdi. Sıcaklıkların pazar gecesi itibarıyla 0 ila 4 dereceye kadar gerilemesi bekleniyor. Karın pazartesi ve salı sabah saatlerinde şehir merkezinde de etkili olabileceği, ulaşımda aksamalar, don ve buzlanma yaşanabileceği bildirildi.",
-      "time": "4 Aralık 17:10",
-      "title": "AKOM'dan İstanbul için kar yağışı uyarısı",
-      "url": "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_149c8d0a5949bb370c67c9580990b205.jpg"
+      "cat": "🛡️ Teknoloji",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b132f812e3f29d06ac15136.jpg",
+      "source": "Hürriyet",
+      "summary": "ROKETSAN, ASELSAN ve TÜBİTAK SAGE ortaklığıyla geliştirilen SİPER 1-D uzun menzilli hava savunma füzesinin test atışı, TCG İstanbul'a entegre edilen Milli Dikey Atım Lançer Sistemi (MİDLAS) ile Sinop açıklarında başarıyla yapıldı. ROKETSAN Genel Müdürü Murat İkinci, TCG İstanbul'dan ateşlenen füzenin hedefini başarıyla imha ettiğini duyurdu. ASELSAN, bunun Deniz Kuvvetlerinin en uzun menzilli hava savunma füze atışı olduğunu bildirdi.",
+      "time": "5 Aralık 07:00",
+      "title": "Mavi Vatan'ın uzun menzilli gücü: SİPER 1-D ilk kez ateşlendi",
+      "url": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-uzun-menzilli-gucu-siper-1-d-ilk-kez-ateslendi-43402125"
     }
   ],
-  "date": "2026-12-05",
-  "updated": "2026-12-05 02:42 TSİ"
+  "date": "2026-12-06",
+  "updated": "2026-12-06 02:43 TSİ"
 }
