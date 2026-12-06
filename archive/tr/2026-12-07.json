@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-07",
+  "news": {
+    "date": "2026-12-07",
+    "updated": "2026-12-07 02:42 TSİ",
+    "articles": [
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "7 Aralık 01:52",
+        "title": "Kıbrıs'ın kuzeyinde seçim: Muhalefetteki CTP zafer ilan etti",
+        "summary": "Kıbrıs'ın kuzeyinde yapılan seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin (CTP) Genel Başkanı Sıla Usar İncirli zafer ilan etti. İncirli, Kıbrıs Türk halkının hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdiğini söyledi. Böylece seçim sonrası yeni hükümeti kurma sürecinin merkezine CTP yerleşti.",
+        "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Türkçe",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe49/live/85e0e7c0-f1c0-11f1-bf1d-95ba012a927c.jpg"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "time": "6 Aralık 16:45",
+        "title": "Meteorolojiden 49 ile fırtına, sağanak ve yoğun kar alarmı",
+        "summary": "Meteoroloji Genel Müdürlüğü, kuvvetli yağış nedeniyle 6 il için turuncu, 43 il için sarı kodlu uyarı verdi. Ordu, Giresun, Erzincan, Malatya ve Bingöl çevrelerinde, salı sabahına kadar ise Düzce çevrelerinde yoğun kar bekleniyor. İçişleri Bakanı Mustafa Çiftçi, sel, su baskını, tipi, buzlanma ve don riskine karşı tedbirli olunması çağrısı yaptı.",
+        "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/kar-yagisi-2502159.jpg"
+      },
+      {
+        "cat": "🌍 Dünya",
+        "time": "6 Aralık 22:31",
+        "title": "'Başardım' diyerek duyurdu: İsrail'de hükümet kuruldu",
+        "summary": "İsrail'de Yashar Partisi lideri Gadi Eisenkot, Cumhurbaşkanı Isaac Herzog'a yeni hükümeti kurduğunu bildirerek gelecek günlerde parlamentodan güvenoyu isteyeceğini açıkladı. Eisenkot, 47 sandalye ile azınlık hükümeti kurabileceğine inanıyor; koalisyona kimlerin katılacağı henüz netleşmedi. Hükümet güvenoyu alırsa Başbakan Binyamin Netanyahu dönemi sona erecek.",
+        "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574",
+        "source": "Cumhuriyet",
+        "img": "https://media.cumhuriyet.com.tr/Archive//edf9c542-794c-42a2-9d0d-87e00524e65c.jpg"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "time": "6 Aralık 22:40",
+        "title": "Adana'da dağda mahsur kalan 36 kişi bulundu",
+        "summary": "Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibi sağ salim bulundu ve güvenli bir bölgeye alındı. İçişleri Bakanı Mustafa Çiftçi, ilk tespitlere göre grubun sağlık durumunun iyi olduğunu bildirdi. Adana Valiliği, saat 19.15 sıralarında 112 Acil Çağrı Merkezi'ne grubun yardım talebinin ulaştığını açıkladı.",
+        "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_7d07c101bd6f8e0dd7feda03805ae92b.jpg"
+      },
+      {
+        "cat": "⚽ Spor",
+        "time": "6 Aralık 19:49",
+        "title": "A Milli Takım'ın EURO 2028 elemelerindeki rakipleri belli oldu",
+        "summary": "2028 Avrupa Şampiyonası elemeleri kura çekiminde A Milli Futbol Takımı I Grubu'na yerleşti. Türkiye'nin rakipleri Belçika-Almanya Uluslar Ligi eşleşmesinin kaybedeni, Slovakya, San Marino ve Azerbaycan oldu. Elemelerde maçlar Mart-Kasım 2027 döneminde oynanacak; 12 grup birincisi ve en iyi 8 grup ikincisi doğrudan finallere gidecek.",
+        "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1591f49a7be0d9c9fa7a0f.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-07",
+    "generated": "2026-12-07 08:42 JST",
+    "questions": [
+      {
+        "question": "Kıbrıs'ın kuzeyindeki seçimlerin ardından zafer ilan eden parti hangisidir?",
+        "options": [
+          "Demokrat Parti",
+          "Halkın Partisi",
+          "Cumhuriyetçi Türk Partisi (CTP)",
+          "Ulusal Birlik Partisi"
+        ],
+        "answer": 2,
+        "explanation": "Seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin Genel Başkanı Sıla Usar İncirli zafer ilan etti.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Sıla Usar İncirli'ye göre Kıbrıs Türk halkı CTP'ye hangi görevi verdi?",
+        "options": [
+          "Seçimleri yenileme görevi",
+          "Anayasayı değiştirme görevi",
+          "Belediyeleri yönetme görevi",
+          "Hükümeti kurma ve toplumsal bütünlüğü sağlama görevi"
+        ],
+        "answer": 3,
+        "explanation": "İncirli, Kıbrıs Türk halkının hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdiğini söyledi.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Meteoroloji Genel Müdürlüğü kaç il için turuncu kodlu uyarı verdi?",
+        "options": [
+          "43",
+          "6",
+          "49",
+          "12"
+        ],
+        "answer": 1,
+        "explanation": "Meteoroloji Genel Müdürlüğü 6 il için turuncu, 43 il için sarı kodlu uyarı verdi.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html"
+      },
+      {
+        "question": "Salı sabahına kadar yoğun kar beklenen il hangisidir?",
+        "options": [
+          "İzmir",
+          "Düzce",
+          "Adana",
+          "Antalya"
+        ],
+        "answer": 1,
+        "explanation": "Salı sabahına kadar Düzce çevrelerinde yoğun kar bekleniyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html"
+      },
+      {
+        "question": "İsrail'de yeni hükümeti kurduğunu Cumhurbaşkanı Isaac Herzog'a bildiren lider kimdir?",
+        "options": [
+          "Gadi Eisenkot",
+          "Binyamin Netanyahu",
+          "Yair Lapid",
+          "Avigdor Liberman"
+        ],
+        "answer": 0,
+        "explanation": "Yashar Partisi lideri Gadi Eisenkot, Cumhurbaşkanı Isaac Herzog'a yeni hükümeti kurduğunu bildirdi.",
+        "source": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574"
+      },
+      {
+        "question": "Eisenkot kaç sandalye ile azınlık hükümeti kurabileceğine inanıyor?",
+        "options": [
+          "47",
+          "61",
+          "53",
+          "120"
+        ],
+        "answer": 0,
+        "explanation": "Eisenkot, 47 sandalye ile azınlık hükümeti kurabileceğine inanıyor.",
+        "source": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574"
+      },
+      {
+        "question": "Adana'da sağ salim bulunan dağcı ekibi kaç kişilikti?",
+        "options": [
+          "16",
+          "26",
+          "46",
+          "36"
+        ],
+        "answer": 3,
+        "explanation": "Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibi sağ salim bulundu.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
+      },
+      {
+        "question": "Dağcı grubu hangi ilçeler arasında yollarını kaybetti?",
+        "options": [
+          "Aladağ ve Feke",
+          "Pozantı ve Karaisalı",
+          "Seyhan ve Yüreğir",
+          "Ceyhan ve Yumurtalık"
+        ],
+        "answer": 1,
+        "explanation": "Grup, Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybetti.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
+      },
+      {
+        "question": "A Milli Futbol Takımı EURO 2028 elemelerinde hangi gruba yerleşti?",
+        "options": [
+          "F Grubu",
+          "A Grubu",
+          "I Grubu",
+          "L Grubu"
+        ],
+        "answer": 2,
+        "explanation": "A Milli Futbol Takımı kura çekiminde I Grubu'na yerleşti.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
+      },
+      {
+        "question": "Türkiye'nin I Grubu'ndaki rakiplerinden biri hangisidir?",
+        "options": [
+          "Hollanda",
+          "Slovakya",
+          "Danimarka",
+          "İtalya"
+        ],
+        "answer": 1,
+        "explanation": "Türkiye'nin rakipleri arasında Slovakya, San Marino ve Azerbaycan bulunuyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
+      }
+    ]
+  }
+}

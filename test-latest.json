@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06 08:44 JST",
+  "date": "2026-12-07",
+  "generated": "2026-12-07 08:42 JST",
   "questions": [
     {
-      "question": "İstanbul'da pazar gününden itibaren nasıl bir hava bekleniyor?",
+      "question": "Kıbrıs'ın kuzeyindeki seçimlerin ardından zafer ilan eden parti hangisidir?",
       "options": [
-        "Sıcak ve güneşli hava",
-        "Sisli ve puslu hava",
-        "Ilık ve rüzgârsız hava",
-        "Soğuk ve yağışlı hava"
+        "Demokrat Parti",
+        "Halkın Partisi",
+        "Cumhuriyetçi Türk Partisi (CTP)",
+        "Ulusal Birlik Partisi"
       ],
-      "answer": 3,
-      "explanation": "Özette, pazar gününden itibaren kentin soğuk ve yağışlı havanın etkisi altına gireceği bildiriliyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114"
+      "answer": 2,
+      "explanation": "Seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin Genel Başkanı Sıla Usar İncirli zafer ilan etti.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "İstanbul'da beklenen yağış miktarının metrekareye kaç kilogram arasında olacağı tahmin ediliyor?",
+      "question": "Sıla Usar İncirli'ye göre Kıbrıs Türk halkı CTP'ye hangi görevi verdi?",
       "options": [
-        "30 ila 45 kilogram",
-        "5 ila 10 kilogram",
-        "50 ila 60 kilogram",
-        "15 ila 30 kilogram"
+        "Seçimleri yenileme görevi",
+        "Anayasayı değiştirme görevi",
+        "Belediyeleri yönetme görevi",
+        "Hükümeti kurma ve toplumsal bütünlüğü sağlama görevi"
       ],
       "answer": 3,
-      "explanation": "Özette yağış miktarının metrekareye 15 ila 30 kilogram arasında olacağı tahmin ediliyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114"
+      "explanation": "İncirli, Kıbrıs Türk halkının hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdiğini söyledi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Hürmüz Boğazı'nın doğusunda kaç petrol tankerinde patlama meydana geldi?",
+      "question": "Meteoroloji Genel Müdürlüğü kaç il için turuncu kodlu uyarı verdi?",
       "options": [
-        "5",
-        "10",
-        "7",
-        "3"
+        "43",
+        "6",
+        "49",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Meteoroloji Genel Müdürlüğü 6 il için turuncu, 43 il için sarı kodlu uyarı verdi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html"
+    },
+    {
+      "question": "Salı sabahına kadar yoğun kar beklenen il hangisidir?",
+      "options": [
+        "İzmir",
+        "Düzce",
+        "Adana",
+        "Antalya"
+      ],
+      "answer": 1,
+      "explanation": "Salı sabahına kadar Düzce çevrelerinde yoğun kar bekleniyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html"
+    },
+    {
+      "question": "İsrail'de yeni hükümeti kurduğunu Cumhurbaşkanı Isaac Herzog'a bildiren lider kimdir?",
+      "options": [
+        "Gadi Eisenkot",
+        "Binyamin Netanyahu",
+        "Yair Lapid",
+        "Avigdor Liberman"
       ],
       "answer": 0,
-      "explanation": "Özette Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama ve yangın meydana geldiği duyuruluyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html"
+      "explanation": "Yashar Partisi lideri Gadi Eisenkot, Cumhurbaşkanı Isaac Herzog'a yeni hükümeti kurduğunu bildirdi.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574"
     },
     {
-      "question": "Açıklamaya göre tankerlerin ne yaptığı öne sürüldü?",
+      "question": "Eisenkot kaç sandalye ile azınlık hükümeti kurabileceğine inanıyor?",
       "options": [
-        "Boğazdan geçiş için izin başvurusu yaptıkları",
-        "Konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştıkları",
-        "Yüklerini başka bir limana boşalttıkları",
-        "Boğazda demirleyerek yardım bekledikleri"
+        "47",
+        "61",
+        "53",
+        "120"
       ],
-      "answer": 1,
-      "explanation": "Özette tankerlerin konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştıkları öne sürülüyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html"
+      "answer": 0,
+      "explanation": "Eisenkot, 47 sandalye ile azınlık hükümeti kurabileceğine inanıyor.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574"
     },
     {
-      "question": "Kıbrıs'ın kuzeyindeki Türk yönetiminde seçimler ne zaman yapılacak?",
+      "question": "Adana'da sağ salim bulunan dağcı ekibi kaç kişilikti?",
       "options": [
-        "7 Aralık Pazartesi",
-        "5 Aralık Cumartesi",
-        "6 Aralık Pazar",
-        "8 Aralık Salı"
-      ],
-      "answer": 2,
-      "explanation": "Özette seçimlerin 6 Aralık Pazar günü yapılacağı belirtiliyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "6 Aralık'ta Kıbrıs'ın kuzeyinde hangi seçimler yapılacak?",
-      "options": [
-        "Cumhurbaşkanlığı seçimi",
-        "Milletvekilliği ve belediye seçimleri",
-        "Referandum",
-        "Muhtarlık seçimi"
-      ],
-      "answer": 1,
-      "explanation": "Özette 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacağı belirtiliyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Tünel yangını nerede çıktı?",
-      "options": [
-        "Çin'in Şanghay kentinde bir demir yolu tünelinde",
-        "Çin'in Fujian eyaletinde bir otoyol tünelinde",
-        "Çin'in Guangdong eyaletinde bir otoyol tünelinde",
-        "Çin'in Pekin kentinde bir metro tünelinde"
-      ],
-      "answer": 1,
-      "explanation": "Özette yangının Çin'in Fujian eyaletinde bir otoyol tünelinde çıktığı belirtiliyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/tır-şoförü-bırakıp-kaçtı-tünel-yangınında-26-ölü/a-80147943?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Tünel yangınında kaç kişi hayatını kaybetti?",
-      "options": [
-        "36",
-        "6",
         "16",
-        "26"
+        "26",
+        "46",
+        "36"
       ],
       "answer": 3,
-      "explanation": "Özette yangında 26 kişinin hayatını kaybettiği belirtiliyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/tır-şoförü-bırakıp-kaçtı-tünel-yangınında-26-ölü/a-80147943?maca=tur-rss-tur-all-1495-rdf"
+      "explanation": "Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibi sağ salim bulundu.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
     },
     {
-      "question": "SİPER 1-D füzesinin test atışı nerede gerçekleştirildi?",
+      "question": "Dağcı grubu hangi ilçeler arasında yollarını kaybetti?",
       "options": [
-        "İzmir açıklarında",
-        "Antalya açıklarında",
-        "Sinop açıklarında",
-        "Mersin açıklarında"
+        "Aladağ ve Feke",
+        "Pozantı ve Karaisalı",
+        "Seyhan ve Yüreğir",
+        "Ceyhan ve Yumurtalık"
+      ],
+      "answer": 1,
+      "explanation": "Grup, Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybetti.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
+    },
+    {
+      "question": "A Milli Futbol Takımı EURO 2028 elemelerinde hangi gruba yerleşti?",
+      "options": [
+        "F Grubu",
+        "A Grubu",
+        "I Grubu",
+        "L Grubu"
       ],
       "answer": 2,
-      "explanation": "Özette test atışının Sinop açıklarında başarıyla yapıldığı belirtiliyor.",
+      "explanation": "A Milli Futbol Takımı kura çekiminde I Grubu'na yerleşti.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-uzun-menzilli-gucu-siper-1-d-ilk-kez-ateslendi-43402125"
+      "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
     },
     {
-      "question": "SİPER 1-D füzesi hangi gemiden ateşlendi?",
+      "question": "Türkiye'nin I Grubu'ndaki rakiplerinden biri hangisidir?",
       "options": [
-        "TCG Heybeliada",
-        "TCG Anadolu",
-        "TCG Burgazada",
-        "TCG İstanbul"
+        "Hollanda",
+        "Slovakya",
+        "Danimarka",
+        "İtalya"
       ],
-      "answer": 3,
-      "explanation": "Özette TCG İstanbul'dan ateşlenen füzenin hedefini başarıyla imha ettiği belirtiliyor.",
+      "answer": 1,
+      "explanation": "Türkiye'nin rakipleri arasında Slovakya, San Marino ve Azerbaycan bulunuyor.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-uzun-menzilli-gucu-siper-1-d-ilk-kez-ateslendi-43402125"
+      "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
     }
   ]
 }

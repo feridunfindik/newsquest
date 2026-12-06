@@ -1,50 +1,51 @@
 {
+  "date": "2026-12-07",
+  "updated": "2026-12-07 02:42 TSİ",
   "articles": [
     {
-      "cat": "🌧️ Hava/Afet",
-      "source": "Anadolu Ajansı",
-      "summary": "İstanbul Valiliği, Meteoroloji Genel Müdürlüğünün değerlendirmelerine göre pazar gününden itibaren kentin soğuk ve yağışlı havanın etkisi altına gireceğini bildirdi. Pazar sabahından itibaren yer yer kuvvetli yağmur ve sağanak beklenirken yağış miktarının metrekareye 15 ila 30 kilogram arasında olacağı tahmin ediliyor. Sıcaklıkların düşmesiyle yüksek kesimler başta olmak üzere kentin kuzeyinde karla karışık yağmur ve yer yer kar bekleniyor.",
-      "time": "5 Aralık 20:47",
-      "title": "İstanbul'da pazar gününden itibaren soğuk hava ve kar yağışı etkili olacak",
-      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_afd48e4e2abfc8a7dad4f958c33960b5.jpg"
-    },
-    {
-      "cat": "🌍 Dünya",
-      "source": "TRT Haber",
-      "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda izinsiz güzergâhı kullanan 5 petrol tankerinde, gemiden gemiye petrol transferi sırasında patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştıkları öne sürüldü. Tanker sahipleri ve gemi kaptanlarına uyarıda bulunulurken izinsiz güzergâh kullanılırsa güvenli geçişin sağlanamayacağı belirtildi.",
-      "time": "5 Aralık 22:20",
-      "title": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
-      "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2442000/hurmuz-a-2443244.jpg"
-    },
-    {
       "cat": "🏛️ Siyaset",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5a6/live/0b104ea0-f03f-11f1-a9ad-2958cc9e1ac3.jpg",
+      "time": "7 Aralık 01:52",
+      "title": "Kıbrıs'ın kuzeyinde seçim: Muhalefetteki CTP zafer ilan etti",
+      "summary": "Kıbrıs'ın kuzeyinde yapılan seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin (CTP) Genel Başkanı Sıla Usar İncirli zafer ilan etti. İncirli, Kıbrıs Türk halkının hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdiğini söyledi. Böylece seçim sonrası yeni hükümeti kurma sürecinin merkezine CTP yerleşti.",
+      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Türkçe",
-      "summary": "Kıbrıs'ın kuzeyindeki Türk yönetiminde 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacak. Seçmenler pazar günü sandık başına gidecek. Seçmenin gündeminde ne olduğu, hangi partilerin yarışa gireceği ve seçimlere dair merak edilenler uzmanlar ve siyasetçiler tarafından BBC Türkçe'ye anlatıldı.",
-      "time": "5 Aralık 14:26",
-      "title": "Kıbrıslı Türkler milletvekili ve belediye seçimleri için sandık başına gidiyor",
-      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe49/live/85e0e7c0-f1c0-11f1-bf1d-95ba012a927c.jpg"
+    },
+    {
+      "cat": "🌧️ Hava/Afet",
+      "time": "6 Aralık 16:45",
+      "title": "Meteorolojiden 49 ile fırtına, sağanak ve yoğun kar alarmı",
+      "summary": "Meteoroloji Genel Müdürlüğü, kuvvetli yağış nedeniyle 6 il için turuncu, 43 il için sarı kodlu uyarı verdi. Ordu, Giresun, Erzincan, Malatya ve Bingöl çevrelerinde, salı sabahına kadar ise Düzce çevrelerinde yoğun kar bekleniyor. İçişleri Bakanı Mustafa Çiftçi, sel, su baskını, tipi, buzlanma ve don riskine karşı tedbirli olunması çağrısı yaptı.",
+      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/kar-yagisi-2502159.jpg"
     },
     {
       "cat": "🌍 Dünya",
-      "source": "DW Türkçe",
-      "summary": "Çin'in Fujian eyaletinde bir otoyol tünelinde çıkan yangında 26 kişi hayatını kaybetti. Yangına, alev alan dorsesini çekiciden ayırarak tünelin içinde bırakan tır sürücüsünün neden olduğu bildirildi. Sürücünün dorseyi tünelde bırakıp kaçtığı aktarıldı.",
-      "time": "5 Aralık 11:29",
-      "title": "Tır şoförü bırakıp kaçtı: Tünel yangınında 26 ölü",
-      "url": "https://www.dw.com/tr/tır-şoförü-bırakıp-kaçtı-tünel-yangınında-26-ölü/a-80147943?maca=tur-rss-tur-all-1495-rdf"
+      "time": "6 Aralık 22:31",
+      "title": "'Başardım' diyerek duyurdu: İsrail'de hükümet kuruldu",
+      "summary": "İsrail'de Yashar Partisi lideri Gadi Eisenkot, Cumhurbaşkanı Isaac Herzog'a yeni hükümeti kurduğunu bildirerek gelecek günlerde parlamentodan güvenoyu isteyeceğini açıkladı. Eisenkot, 47 sandalye ile azınlık hükümeti kurabileceğine inanıyor; koalisyona kimlerin katılacağı henüz netleşmedi. Hükümet güvenoyu alırsa Başbakan Binyamin Netanyahu dönemi sona erecek.",
+      "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574",
+      "source": "Cumhuriyet",
+      "img": "https://media.cumhuriyet.com.tr/Archive//edf9c542-794c-42a2-9d0d-87e00524e65c.jpg"
     },
     {
-      "cat": "🛡️ Teknoloji",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b132f812e3f29d06ac15136.jpg",
+      "cat": "🚨 Gündem",
+      "time": "6 Aralık 22:40",
+      "title": "Adana'da dağda mahsur kalan 36 kişi bulundu",
+      "summary": "Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibi sağ salim bulundu ve güvenli bir bölgeye alındı. İçişleri Bakanı Mustafa Çiftçi, ilk tespitlere göre grubun sağlık durumunun iyi olduğunu bildirdi. Adana Valiliği, saat 19.15 sıralarında 112 Acil Çağrı Merkezi'ne grubun yardım talebinin ulaştığını açıkladı.",
+      "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_7d07c101bd6f8e0dd7feda03805ae92b.jpg"
+    },
+    {
+      "cat": "⚽ Spor",
+      "time": "6 Aralık 19:49",
+      "title": "A Milli Takım'ın EURO 2028 elemelerindeki rakipleri belli oldu",
+      "summary": "2028 Avrupa Şampiyonası elemeleri kura çekiminde A Milli Futbol Takımı I Grubu'na yerleşti. Türkiye'nin rakipleri Belçika-Almanya Uluslar Ligi eşleşmesinin kaybedeni, Slovakya, San Marino ve Azerbaycan oldu. Elemelerde maçlar Mart-Kasım 2027 döneminde oynanacak; 12 grup birincisi ve en iyi 8 grup ikincisi doğrudan finallere gidecek.",
+      "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922",
       "source": "Hürriyet",
-      "summary": "ROKETSAN, ASELSAN ve TÜBİTAK SAGE ortaklığıyla geliştirilen SİPER 1-D uzun menzilli hava savunma füzesinin test atışı, TCG İstanbul'a entegre edilen Milli Dikey Atım Lançer Sistemi (MİDLAS) ile Sinop açıklarında başarıyla yapıldı. ROKETSAN Genel Müdürü Murat İkinci, TCG İstanbul'dan ateşlenen füzenin hedefini başarıyla imha ettiğini duyurdu. ASELSAN, bunun Deniz Kuvvetlerinin en uzun menzilli hava savunma füze atışı olduğunu bildirdi.",
-      "time": "5 Aralık 07:00",
-      "title": "Mavi Vatan'ın uzun menzilli gücü: SİPER 1-D ilk kez ateşlendi",
-      "url": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-uzun-menzilli-gucu-siper-1-d-ilk-kez-ateslendi-43402125"
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1591f49a7be0d9c9fa7a0f.jpg"
     }
-  ],
-  "date": "2026-12-06",
-  "updated": "2026-12-06 02:43 TSİ"
+  ]
 }
