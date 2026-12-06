@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06 07:44 JST",
+  "date": "2026-12-07",
+  "generated": "2026-12-07 07:43 JST",
   "questions": [
     {
-      "question": "あす6日、西日本で心配されているのは何でしょう。",
+      "question": "6日に大雨となったのは、主にどの地域ですか。",
       "options": [
-        "季節外れの大雪",
-        "季節外れの大雨",
-        "強い台風",
-        "大きな地震"
+        "近畿南部",
+        "北海道",
+        "東北北部",
+        "九州北部"
       ],
-      "answer": 1,
-      "explanation": "要約では、6日に西日本で季節外れの大雨になるおそれがあると伝えています。",
-      "source": "ウェザーニュース",
-      "url": "https://weathernews.jp/news/202612/050161/"
+      "answer": 3,
+      "explanation": "6日は前線の影響で、九州北部を中心に大雨となりました。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
     },
     {
-      "question": "荒れた天気のとき、どうすればよいと伝えられていますか。",
+      "question": "前線はいつにかけて停滞する見込みですか。",
       "options": [
-        "川の近くへ見に行く",
-        "不要な外出をひかえる",
-        "海へ出かける",
-        "山へ登りに行く"
+        "7日の朝まで",
+        "8日にかけて",
+        "10日にかけて",
+        "6日まで"
       ],
       "answer": 1,
-      "explanation": "要約では、荒れた天気のときは不要な外出をひかえるよう呼びかけています。",
-      "source": "ウェザーニュース",
-      "url": "https://weathernews.jp/news/202612/050161/"
+      "explanation": "前線は8日にかけて停滞する見込みです。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
     },
     {
-      "question": "ホンダの次の社長に起用される方向なのは誰でしょう。",
+      "question": "JNNの世論調査で、高市内閣を支持する人は何％でしたか。",
       "options": [
-        "四竈真人取締役",
-        "三部敏宏社長",
-        "日産自動車の社長",
-        "トヨタ自動車の社長"
+        "55.5％",
+        "40.8％",
+        "64.9％",
+        "32.5％"
       ],
       "answer": 0,
-      "explanation": "ホンダは三部敏宏社長の後任に、49歳の四竈真人取締役を起用する方向で調整を進めています。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86774"
+      "explanation": "高市内閣を支持する人は55.5％でした。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3137866"
     },
     {
-      "question": "ホンダのトップの交代は、いつごろの見通しでしょう。",
+      "question": "高市内閣を支持しない人は何％でしたか。",
       "options": [
-        "来年1月",
-        "来年4月",
-        "今年12月",
-        "再来年4月"
-      ],
-      "answer": 1,
-      "explanation": "来年4月にトップが交代する見通しです。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86774"
-    },
-    {
-      "question": "ウクライナ侵攻が始まってから、ロシア兵の死傷者は何人以上と推計されていますか。",
-      "options": [
-        "16万人以上",
-        "60万人以上",
-        "160万人以上",
-        "600万人以上"
+        "8.3％",
+        "55.5％",
+        "40.8％",
+        "9.4％"
       ],
       "answer": 2,
-      "explanation": "侵攻が始まってから、ロシア兵の死傷者は160万人以上にのぼると推計されています。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss"
+      "explanation": "支持しない人は40.8％でした。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3137866"
     },
     {
-      "question": "この推計を明らかにしたのは誰でしょう。",
+      "question": "新しい政権を作る準備が整ったと大統領に報告したのは誰ですか。",
       "options": [
-        "ロシアの国防大臣",
-        "イギリスの情報機関MI6のメトレウェリ長官",
-        "AP通信の記者",
-        "ウクライナの大統領"
+        "ネタニヤフ首相",
+        "ヘルツォグ大統領",
+        "国会議長",
+        "アイゼンコット元軍参謀総長"
       ],
-      "answer": 1,
-      "explanation": "イギリスの情報機関MI6のメトレウェリ長官が、カタール・ドーハでの会合で推計を明らかにしました。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss"
+      "answer": 3,
+      "explanation": "アイゼンコット元軍参謀総長がヘルツォグ大統領に報告しました。",
+      "source": "共同通信",
+      "url": "https://news.jp/i/1502406621878354173"
     },
     {
-      "question": "スノーボードの男子で、15歳で初優勝した選手は誰でしょう。",
+      "question": "国会で信任されれば、退陣する可能性が大きくなるのは誰ですか。",
       "options": [
-        "渡辺大睦選手",
-        "荻原大翔選手",
-        "村瀬心椛選手",
-        "宮村結斗選手"
+        "右派政党の代表",
+        "アイゼンコット氏",
+        "ネタニヤフ首相",
+        "ヘルツォグ大統領"
+      ],
+      "answer": 2,
+      "explanation": "信任されれば、ネタニヤフ首相が退陣する可能性が大きくなります。",
+      "source": "共同通信",
+      "url": "https://news.jp/i/1502406621878354173"
+    },
+    {
+      "question": "漏れた可能性がある会員情報は約何件ですか。",
+      "options": [
+        "約170万件",
+        "約17万件",
+        "約7万件",
+        "約1700万件"
       ],
       "answer": 0,
-      "explanation": "15歳の渡辺大睦選手が合計183.75点で初優勝を果たしました。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261205-DGBNS2NCHFOWHOKZVQSSPEBAQ4/"
-    },
-    {
-      "question": "渡辺大睦選手の合計得点は何点でしょう。",
-      "options": [
-        "18.375点",
-        "138.75点",
-        "183.57点",
-        "183.75点"
-      ],
-      "answer": 3,
-      "explanation": "渡辺大睦選手は合計183.75点で初優勝しました。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261205-DGBNS2NCHFOWHOKZVQSSPEBAQ4/"
-    },
-    {
-      "question": "YouTubeが音楽サブスクリプションの収益分配の対象から外すのは何でしょう。",
-      "options": [
-        "昔の名曲",
-        "人間のアーティストの楽曲",
-        "ライブ配信の動画",
-        "完全にAIで作られた楽曲"
-      ],
-      "answer": 3,
-      "explanation": "YouTubeは、完全にAIで作られた楽曲を音楽サブスクリプションの収益分配の対象から外すと発表しました。",
+      "explanation": "会員情報約170万件が漏れた可能性が高いと発表されました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/"
     },
     {
-      "question": "YouTubeが新しく用意するツールは、何を見つけるものでしょう。",
+      "question": "109シネマズが全劇場を休館するのはいつですか。",
       "options": [
-        "長すぎる動画",
-        "歌詞をまちがえた動画",
-        "音が小さい動画",
-        "歌声をAIでまねた動画"
+        "12月9日と10日",
+        "12月8日と9日",
+        "12月6日と7日",
+        "12月7日と8日"
+      ],
+      "answer": 1,
+      "explanation": "12月8日と9日は全劇場を休館します。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/"
+    },
+    {
+      "question": "クマに襲われて軽いけがをしたのは、どんな人たちですか。",
+      "options": [
+        "40代の女性と60代の男性",
+        "60代の女性と40代の男性",
+        "60代の女性2人",
+        "40代の男性2人"
+      ],
+      "answer": 1,
+      "explanation": "60代の女性と40代の男性が軽いけがをしました。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261206-HEX3LWXHFFJTRD2DL4GZN5Z5JA/"
+    },
+    {
+      "question": "クマはどこに入っていたとみられていますか。",
+      "options": [
+        "駅のホーム",
+        "学校の体育館",
+        "山の洞窟",
+        "市街地の地下水路"
       ],
       "answer": 3,
-      "explanation": "歌声をAIでまねた動画を見つける新しいツールを用意します。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/"
+      "explanation": "クマは市街地の地下水路に入っていたとみられています。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261206-HEX3LWXHFFJTRD2DL4GZN5Z5JA/"
     }
   ]
 }
