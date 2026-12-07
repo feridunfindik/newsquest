@@ -1,51 +1,50 @@
 {
-  "date": "2026-12-07",
-  "updated": "2026-12-07 02:42 TSİ",
+  "date": "2026-12-08",
+  "updated": "2026-12-08 02:42 TSİ",
   "articles": [
     {
-      "cat": "🏛️ Siyaset",
-      "time": "7 Aralık 01:52",
-      "title": "Kıbrıs'ın kuzeyinde seçim: Muhalefetteki CTP zafer ilan etti",
-      "summary": "Kıbrıs'ın kuzeyinde yapılan seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin (CTP) Genel Başkanı Sıla Usar İncirli zafer ilan etti. İncirli, Kıbrıs Türk halkının hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdiğini söyledi. Böylece seçim sonrası yeni hükümeti kurma sürecinin merkezine CTP yerleşti.",
-      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe49/live/85e0e7c0-f1c0-11f1-bf1d-95ba012a927c.jpg"
+      "cat": "🚨 Gündem",
+      "time": "7 Aralık 19:59",
+      "title": "Bartın'da maden ocağında patlama",
+      "summary": "Bartın'ın Amasra ilçesinde özel bir kömür madeninde metan parlaması sonucu patlama meydana geldi. İçişleri Bakanı Mustafa Çiftçi, yer altında mahsur kalan 46 madenciye ulaşıldığını ve tahliyelerinin gerçekleştirildiğini açıkladı. Sağlık Bakanı Kemal Memişoğlu, yaralanan 16 madencinin tedavilerinin hastanelerde sürdüğünü bildirdi. Kazanın tüm yönleriyle araştırılması için Maden ve Petrol İşleri Genel Müdürlüğünce uzman bir heyet görevlendirildi.",
+      "url": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/bartin-maden-patlamaaa-2509304.jpg"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "6 Aralık 16:45",
-      "title": "Meteorolojiden 49 ile fırtına, sağanak ve yoğun kar alarmı",
-      "summary": "Meteoroloji Genel Müdürlüğü, kuvvetli yağış nedeniyle 6 il için turuncu, 43 il için sarı kodlu uyarı verdi. Ordu, Giresun, Erzincan, Malatya ve Bingöl çevrelerinde, salı sabahına kadar ise Düzce çevrelerinde yoğun kar bekleniyor. İçişleri Bakanı Mustafa Çiftçi, sel, su baskını, tipi, buzlanma ve don riskine karşı tedbirli olunması çağrısı yaptı.",
-      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/kar-yagisi-2502159.jpg"
+      "time": "7 Aralık 18:40",
+      "title": "Bazı il ve ilçelerde eğitime kar engeli",
+      "summary": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi. Erzincan, Erzurum, Ağrı ve Ardahan'da ara kararı il genelinde uygulanırken Ordu'da 18 ilçede okullar tatil edildi. Kar yağışının etkili olduğu başka yerlerde de ilçe düzeyinde ara kararları alındı. Böylece yoğun kar, salı günü birçok yerde öğrencilerin okula gitmesini engelleyecek ve eğitim bir gün süreyle duracak.",
+      "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4150741",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/07/thumbs_b_c_86edf03e19a95f52f6247d142effc92d.jpg"
+    },
+    {
+      "cat": "🏛️ Siyaset",
+      "time": "8 Aralık 00:45",
+      "title": "Bütçe görüşmelerinin ilk gününde neler yaşandı, hangi mesajlar öne çıktı?",
+      "summary": "TBMM Genel Kurulu'nda 2027 yılı Merkezi Bütçe Kanunu'nun tümü üzerindeki görüşmelere başlandı. Görüşmelerin ilk gününe, eylül ayından bu yana ülke gündeminden düşmeyen fon soruşturmaları damga vurdu. Böylece bütçe tartışmaları daha ilk günden yalnızca bütçe rakamlarıyla değil, fon soruşturmalarına ilişkin tartışmalarla da öne çıktı. İlk günde hangi mesajların öne çıktığı, görüşmelerin seyrini gösteren başlıca başlık oldu.",
+      "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2549/live/f8a42d70-f284-11f1-8165-b54a730d8d42.jpg"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "time": "7 Aralık 20:02",
+      "title": "Seçil Erzan 55 yıl 1 ay 2 gün hapis cezasına çarptırıldı",
+      "summary": "Yüksek karlı gizli fon vaadiyle dolandırıcılık suçundan yargılanan Seçil Erzan hakkında karar açıklandı. Mahkeme, Erzan'ı 55 yıl 1 ay 2 gün hapis cezasına çarptırırken cezanın 6 yıl 10 ay 27 gününün ertelenmesine hükmetti. Erzan hakkında ayrıca 141 milyon 179 bin 820 TL adli para cezasına hükmedildi. Karar, kamuoyunda yüksek karlı gizli fon olarak bilinen davada yeniden görülen yargılamanın sonucunda verildi.",
+      "url": "https://www.hurriyet.com.tr/gundem/secil-erzan-hakkinda-48-yil-2-ay-hapis-karari-43405393",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b16e6c09a08a601f67d03ac.jpg"
     },
     {
       "cat": "🌍 Dünya",
-      "time": "6 Aralık 22:31",
-      "title": "'Başardım' diyerek duyurdu: İsrail'de hükümet kuruldu",
-      "summary": "İsrail'de Yashar Partisi lideri Gadi Eisenkot, Cumhurbaşkanı Isaac Herzog'a yeni hükümeti kurduğunu bildirerek gelecek günlerde parlamentodan güvenoyu isteyeceğini açıkladı. Eisenkot, 47 sandalye ile azınlık hükümeti kurabileceğine inanıyor; koalisyona kimlerin katılacağı henüz netleşmedi. Hükümet güvenoyu alırsa Başbakan Binyamin Netanyahu dönemi sona erecek.",
-      "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574",
-      "source": "Cumhuriyet",
-      "img": "https://media.cumhuriyet.com.tr/Archive//edf9c542-794c-42a2-9d0d-87e00524e65c.jpg"
-    },
-    {
-      "cat": "🚨 Gündem",
-      "time": "6 Aralık 22:40",
-      "title": "Adana'da dağda mahsur kalan 36 kişi bulundu",
-      "summary": "Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibi sağ salim bulundu ve güvenli bir bölgeye alındı. İçişleri Bakanı Mustafa Çiftçi, ilk tespitlere göre grubun sağlık durumunun iyi olduğunu bildirdi. Adana Valiliği, saat 19.15 sıralarında 112 Acil Çağrı Merkezi'ne grubun yardım talebinin ulaştığını açıkladı.",
-      "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_7d07c101bd6f8e0dd7feda03805ae92b.jpg"
-    },
-    {
-      "cat": "⚽ Spor",
-      "time": "6 Aralık 19:49",
-      "title": "A Milli Takım'ın EURO 2028 elemelerindeki rakipleri belli oldu",
-      "summary": "2028 Avrupa Şampiyonası elemeleri kura çekiminde A Milli Futbol Takımı I Grubu'na yerleşti. Türkiye'nin rakipleri Belçika-Almanya Uluslar Ligi eşleşmesinin kaybedeni, Slovakya, San Marino ve Azerbaycan oldu. Elemelerde maçlar Mart-Kasım 2027 döneminde oynanacak; 12 grup birincisi ve en iyi 8 grup ikincisi doğrudan finallere gidecek.",
-      "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1591f49a7be0d9c9fa7a0f.jpg"
+      "time": "7 Aralık 14:32",
+      "title": "THY uçağına bomba ihbarı: Zagreb Havalimanı kapatıldı",
+      "summary": "İstanbul-Zagreb seferini yapan Türk Hava Yolları uçağına yönelik bomba ihbarı sonrası Hırvatistan'ın başkenti Zagreb'deki uluslararası havalimanı geçici olarak hava trafiğine kapatıldı. Havalimanından yapılan açıklamada, ihbarın yerel saatle 08.44'te alındığı, uçağın 09.18'de güvenli şekilde indiği ve park pozisyonuna çekildiği belirtildi. Tüm havayolu şirketlerine havalimanının trafiğe geçici olarak kapatıldığı bildirildi.",
+      "url": "https://www.dw.com/tr/thy-uçağına-bomba-ihbarı-zagreb-havalimanı-kapatıldı/a-80157695?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
     }
   ]
 }

@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-07",
-  "generated": "2026-12-07 08:42 JST",
+  "date": "2026-12-08",
+  "generated": "2026-12-08 08:42 JST",
   "questions": [
     {
-      "question": "Kıbrıs'ın kuzeyindeki seçimlerin ardından zafer ilan eden parti hangisidir?",
+      "question": "Bartın'ın Amasra ilçesindeki maden patlaması neyin sonucu meydana geldi?",
       "options": [
-        "Demokrat Parti",
-        "Halkın Partisi",
-        "Cumhuriyetçi Türk Partisi (CTP)",
-        "Ulusal Birlik Partisi"
-      ],
-      "answer": 2,
-      "explanation": "Seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin Genel Başkanı Sıla Usar İncirli zafer ilan etti.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Sıla Usar İncirli'ye göre Kıbrıs Türk halkı CTP'ye hangi görevi verdi?",
-      "options": [
-        "Seçimleri yenileme görevi",
-        "Anayasayı değiştirme görevi",
-        "Belediyeleri yönetme görevi",
-        "Hükümeti kurma ve toplumsal bütünlüğü sağlama görevi"
+        "Elektrik kesintisinin",
+        "Toprak kaymasının",
+        "Su baskınının",
+        "Metan parlamasının"
       ],
       "answer": 3,
-      "explanation": "İncirli, Kıbrıs Türk halkının hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdiğini söyledi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Meteoroloji Genel Müdürlüğü kaç il için turuncu kodlu uyarı verdi?",
-      "options": [
-        "43",
-        "6",
-        "49",
-        "12"
-      ],
-      "answer": 1,
-      "explanation": "Meteoroloji Genel Müdürlüğü 6 il için turuncu, 43 il için sarı kodlu uyarı verdi.",
+      "explanation": "Özete göre özel kömür madeninde metan parlaması sonucu patlama meydana geldi.",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html"
+      "url": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html"
     },
     {
-      "question": "Salı sabahına kadar yoğun kar beklenen il hangisidir?",
-      "options": [
-        "İzmir",
-        "Düzce",
-        "Adana",
-        "Antalya"
-      ],
-      "answer": 1,
-      "explanation": "Salı sabahına kadar Düzce çevrelerinde yoğun kar bekleniyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html"
-    },
-    {
-      "question": "İsrail'de yeni hükümeti kurduğunu Cumhurbaşkanı Isaac Herzog'a bildiren lider kimdir?",
-      "options": [
-        "Gadi Eisenkot",
-        "Binyamin Netanyahu",
-        "Yair Lapid",
-        "Avigdor Liberman"
-      ],
-      "answer": 0,
-      "explanation": "Yashar Partisi lideri Gadi Eisenkot, Cumhurbaşkanı Isaac Herzog'a yeni hükümeti kurduğunu bildirdi.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574"
-    },
-    {
-      "question": "Eisenkot kaç sandalye ile azınlık hükümeti kurabileceğine inanıyor?",
-      "options": [
-        "47",
-        "61",
-        "53",
-        "120"
-      ],
-      "answer": 0,
-      "explanation": "Eisenkot, 47 sandalye ile azınlık hükümeti kurabileceğine inanıyor.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/dunya/basardim-diyerek-duyurdu-israil-de-hukumet-kuruldu-2562574"
-    },
-    {
-      "question": "Adana'da sağ salim bulunan dağcı ekibi kaç kişilikti?",
+      "question": "Yer altında mahsur kalan kaç madenciye ulaşıldığı ve tahliyelerinin gerçekleştirildiği açıklandı?",
       "options": [
         "16",
-        "26",
+        "60",
         "46",
-        "36"
-      ],
-      "answer": 3,
-      "explanation": "Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibi sağ salim bulundu.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
-    },
-    {
-      "question": "Dağcı grubu hangi ilçeler arasında yollarını kaybetti?",
-      "options": [
-        "Aladağ ve Feke",
-        "Pozantı ve Karaisalı",
-        "Seyhan ve Yüreğir",
-        "Ceyhan ve Yumurtalık"
-      ],
-      "answer": 1,
-      "explanation": "Grup, Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybetti.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858"
-    },
-    {
-      "question": "A Milli Futbol Takımı EURO 2028 elemelerinde hangi gruba yerleşti?",
-      "options": [
-        "F Grubu",
-        "A Grubu",
-        "I Grubu",
-        "L Grubu"
+        "26"
       ],
       "answer": 2,
-      "explanation": "A Milli Futbol Takımı kura çekiminde I Grubu'na yerleşti.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
+      "explanation": "İçişleri Bakanı Mustafa Çiftçi, yer altında mahsur kalan 46 madenciye ulaşıldığını ve tahliyelerinin gerçekleştirildiğini açıkladı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html"
     },
     {
-      "question": "Türkiye'nin I Grubu'ndaki rakiplerinden biri hangisidir?",
+      "question": "Eğitime ara kararı hangi illerde il genelinde uygulanacak?",
       "options": [
-        "Hollanda",
-        "Slovakya",
-        "Danimarka",
-        "İtalya"
+        "Erzincan, Erzurum, Ağrı ve Ardahan",
+        "İstanbul, Ankara, İzmir ve Bursa",
+        "Antalya, Mersin, Adana ve Hatay",
+        "Ordu, Giresun, Samsun ve Trabzon"
+      ],
+      "answer": 0,
+      "explanation": "Ara kararı Erzincan, Erzurum, Ağrı ve Ardahan'da il genelinde uygulanacak.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4150741"
+    },
+    {
+      "question": "Ordu'da kaç ilçede okullar tatil edildi?",
+      "options": [
+        "18",
+        "12",
+        "8",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre Ordu'da 18 ilçede okullar tatil edildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4150741"
+    },
+    {
+      "question": "TBMM Genel Kurulu'nda hangi yılın Merkezi Bütçe Kanunu'nun tümü üzerindeki görüşmelere başlandı?",
+      "options": [
+        "2026",
+        "2028",
+        "2027",
+        "2025"
+      ],
+      "answer": 2,
+      "explanation": "Görüşmelerine başlanan kanun, 2027 yılı Merkezi Bütçe Kanunu'dur.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Bütçe görüşmelerinin ilk gününe ne damga vurdu?",
+      "options": [
+        "Deprem yardımları",
+        "Fon soruşturmaları",
+        "Dış politika görüşmeleri",
+        "Seçim tartışmaları"
       ],
       "answer": 1,
-      "explanation": "Türkiye'nin rakipleri arasında Slovakya, San Marino ve Azerbaycan bulunuyor.",
+      "explanation": "İlk güne, eylül ayından bu yana ülke gündeminden düşmeyen fon soruşturmaları damga vurdu.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Seçil Erzan kaç yıl hapis cezasına çarptırıldı?",
+      "options": [
+        "102 yıl 4 ay",
+        "55 yıl 1 ay 2 gün",
+        "48 yıl 2 ay 5 gün",
+        "6 yıl 10 ay 27 gün"
+      ],
+      "answer": 1,
+      "explanation": "Mahkeme, Erzan'ı 55 yıl 1 ay 2 gün hapis cezasına çarptırdı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"
+      "url": "https://www.hurriyet.com.tr/gundem/secil-erzan-hakkinda-48-yil-2-ay-hapis-karari-43405393"
+    },
+    {
+      "question": "Seçil Erzan hakkında hükmedilen adli para cezası ne kadardır?",
+      "options": [
+        "14 milyon 179 bin 820 TL",
+        "141 milyon 820 bin 179 TL",
+        "55 milyon 179 bin 820 TL",
+        "141 milyon 179 bin 820 TL"
+      ],
+      "answer": 3,
+      "explanation": "Erzan hakkında 141 milyon 179 bin 820 TL adli para cezasına hükmedildi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/secil-erzan-hakkinda-48-yil-2-ay-hapis-karari-43405393"
+    },
+    {
+      "question": "Bomba ihbarı hangi seferi yapan Türk Hava Yolları uçağına yönelikti?",
+      "options": [
+        "İstanbul-Berlin",
+        "İstanbul-Zagreb",
+        "Ankara-Zagreb",
+        "İzmir-Zagreb"
+      ],
+      "answer": 1,
+      "explanation": "İhbar, İstanbul-Zagreb seferini yapan Türk Hava Yolları uçağına yönelikti.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/thy-uçağına-bomba-ihbarı-zagreb-havalimanı-kapatıldı/a-80157695?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Zagreb'deki uluslararası havalimanı bomba ihbarı sonrası ne yapıldı?",
+      "options": [
+        "Yeni piste taşındı",
+        "Geçici olarak hava trafiğine kapatıldı",
+        "Yalnızca iç hatlara açıldı",
+        "Kalıcı olarak kapatıldı"
+      ],
+      "answer": 1,
+      "explanation": "Havalimanı, bomba ihbarı sonrası geçici olarak hava trafiğine kapatıldı.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/thy-uçağına-bomba-ihbarı-zagreb-havalimanı-kapatıldı/a-80157695?maca=tur-rss-tur-all-1495-rdf"
     }
   ]
 }
