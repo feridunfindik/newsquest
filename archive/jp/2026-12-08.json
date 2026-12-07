@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-08",
+  "news": {
+    "date": "2026-12-08",
+    "updated": "2026-12-08 07:42 JST",
+    "articles": [
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月7日 16:14",
+        "title": "2029年度以降に1人最大10万円程度　子ども加算1人4万円程度…食料品の消費税減税にあわせた支援金で　高市総理が詳細明らかに",
+        "summary": "食料品の消費税減税にあわせて導入される、所得に応じた支援金について、高市総理は本格導入する2029年度以降、1人あたり最大10万円程度を支給する考えを明らかにしました。子ども加算は1人4万円程度で、夫婦と子ども2人でフルに支援を受けられる世帯では、合計28万円を受給できます。",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3139686",
+        "source": "TBS NEWS DIG",
+        "img": "https://newsdig.ismcdn.jp/mwimgs/7/0/1200w/img_708abef27dfb7896b147dc9f31c92bfa560924.jpg"
+      },
+      {
+        "cat": "🏠 くらし・健康",
+        "time": "12月7日 18:46",
+        "title": "分娩1件あたりの基本単価は55万円で全国一律に　出産費用無償化で厚労省方針　大都市では価格上乗せも",
+        "summary": "出産費用の無償化に向け、厚生労働省は分娩1件あたりの基本単価を55万円とする方針です。標準的な分娩費用を公的医療保険で賄う新たな制度は、2028年6月までに始まります。施設の役割や人員体制に応じた加算や、大都市の施設への価格の上乗せも設ける方針です。帝王切開などで自己負担が生じる場合に備え、妊婦への現金給付も行う予定です。",
+        "url": "https://www.fnn.jp/articles/-/1166696",
+        "source": "FNNプライムオンライン",
+        "img": "https://fnn.ismcdn.jp/mwimgs/9/2/1200/img_921f7a6ec38f06318e7e935317a17ddc301122.jpg"
+      },
+      {
+        "cat": "🌦️ 天気・防災",
+        "time": "12月7日 17:16",
+        "title": "【最新予報】12月なのに…8日（火）は大雨＆季節外れの暖かさに 東京21℃予想",
+        "summary": "前線や低気圧に向かって暖かく湿った空気が流れ込むため、8日朝にかけて西日本と東日本では局地的に激しい雨が降り、西日本を中心に大雨となる見込みです。8日午後6時までの24時間降水量は、多い所で九州南部120ミリ、中国80ミリ、九州北部60ミリと予想されています。最高気温は東京で21℃など、関東から西日本で20℃前後になりそうです。",
+        "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402",
+        "source": "日テレNEWS NNN",
+        "img": "https://news.ntv.co.jp/gimage/n24/articles/e5e44bf642464794bcee71f001fd805a/ece9bfca1d4b5d676c5f33b26f5db3e9d8e0098d04208e8ddc956f9b73781420.jpg?w=1200"
+      },
+      {
+        "cat": "🛡️ テクノロジー・科学",
+        "time": "12月7日 19:06",
+        "title": "SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい",
+        "summary": "オロは12月7日、会社のソフトやIT資産を管理するサービス「applog」が不正アクセスを受け、情報が漏えいしたと発表しました。漏えいした情報には、外部サービスのIDやパスワード、APIキー、二段階認証の設定情報、メールアドレスなどが含まれます。同社はapplogの提供を停止しており、再開は未定です。不正アクセスに気付いたのは6日午前5時53分でした。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003798/10013962/2048"
+      },
+      {
+        "cat": "🎬 エンタメ",
+        "time": "12月8日 1:11",
+        "title": "ゴールデングローブ賞候補「急に具合が悪くなる」が5部門　ゴジラも",
+        "summary": "第84回ゴールデングローブ賞の候補作品が7日に発表され、濱口竜介監督の映画「急に具合が悪くなる」が作品賞や非英語映画賞など5部門に選ばれました。出演した岡本多緒さんは助演女優賞、濱口監督は脚本賞の候補に入りました。ゴジラシリーズの新作「ゴジラ-0.0（マイナスゼロ）」も興行成績賞の候補に入り、受賞作は来年1月10日に発表されます。",
+        "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss",
+        "source": "朝日新聞",
+        "img": "https://imgopt.asahi.com/ogp/AS20261208000200_comm.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-08",
+    "generated": "2026-12-08 07:43 JST",
+    "questions": [
+      {
+        "question": "支援金が本格導入されるのはいつ以降ですか。",
+        "options": [
+          "2027年度以降",
+          "2029年度以降",
+          "2030年度以降",
+          "2028年度以降"
+        ],
+        "answer": 1,
+        "explanation": "支援金は2029年度以降に本格導入され、1人あたり最大10万円程度が支給される考えです。",
+        "source": "TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3139686"
+      },
+      {
+        "question": "夫婦と子ども2人でフルに支援を受けられる世帯では、合計いくら受給できますか。",
+        "options": [
+          "18万円",
+          "32万円",
+          "24万円",
+          "28万円"
+        ],
+        "answer": 3,
+        "explanation": "子ども加算は1人4万円程度で、夫婦と子ども2人の世帯では合計28万円を受給できます。",
+        "source": "TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3139686"
+      },
+      {
+        "question": "分娩1件あたりの基本単価はいくらとする方針ですか。",
+        "options": [
+          "55万円",
+          "50万円",
+          "60万円",
+          "45万円"
+        ],
+        "answer": 0,
+        "explanation": "厚生労働省は、分娩1件あたりの基本単価を55万円とする方針です。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1166696"
+      },
+      {
+        "question": "標準的な分娩費用を公的医療保険で賄う新たな制度は、いつまでに始まりますか。",
+        "options": [
+          "2028年12月まで",
+          "2028年6月まで",
+          "2027年6月まで",
+          "2029年6月まで"
+        ],
+        "answer": 1,
+        "explanation": "新たな制度は2028年6月までに始まります。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1166696"
+      },
+      {
+        "question": "8日午後6時までの24時間降水量は、九州南部の多い所で何ミリと予想されていますか。",
+        "options": [
+          "100ミリ",
+          "60ミリ",
+          "120ミリ",
+          "80ミリ"
+        ],
+        "answer": 2,
+        "explanation": "24時間降水量は多い所で、九州南部120ミリ、中国80ミリ、九州北部60ミリと予想されています。",
+        "source": "日テレNEWS NNN",
+        "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402"
+      },
+      {
+        "question": "8日の東京の最高気温は何℃になりそうですか。",
+        "options": [
+          "21℃",
+          "25℃",
+          "16℃",
+          "18℃"
+        ],
+        "answer": 0,
+        "explanation": "最高気温は東京で21℃など、関東から西日本で20℃前後になりそうです。",
+        "source": "日テレNEWS NNN",
+        "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402"
+      },
+      {
+        "question": "不正アクセスを受けた、会社のソフトやIT資産を管理するサービスの名前は何ですか。",
+        "options": [
+          "saaslog",
+          "applog",
+          "cloudlog",
+          "itlog"
+        ],
+        "answer": 1,
+        "explanation": "不正アクセスを受けたサービスは「applog」です。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
+      },
+      {
+        "question": "「applog」の提供はどうなっていますか。",
+        "options": [
+          "停止しており、再開は未定",
+          "通常通り続けている",
+          "有料に切り替えた",
+          "すでに再開している"
+        ],
+        "answer": 0,
+        "explanation": "同社はapplogの提供を停止しており、再開は未定です。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
+      },
+      {
+        "question": "映画「急に具合が悪くなる」は、ゴールデングローブ賞の何部門に選ばれましたか。",
+        "options": [
+          "3部門",
+          "5部門",
+          "4部門",
+          "6部門"
+        ],
+        "answer": 1,
+        "explanation": "「急に具合が悪くなる」は作品賞や非英語映画賞など5部門に選ばれました。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss"
+      },
+      {
+        "question": "ゴジラシリーズの新作は、どの賞の候補に入りましたか。",
+        "options": [
+          "助演女優賞",
+          "作品賞",
+          "脚本賞",
+          "興行成績賞"
+        ],
+        "answer": 3,
+        "explanation": "ゴジラシリーズの新作「ゴジラ-0.0（マイナスゼロ）」は興行成績賞の候補に入りました。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss"
+      }
+    ]
+  }
+}

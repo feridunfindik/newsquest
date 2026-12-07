@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-07",
-  "generated": "2026-12-07 07:43 JST",
+  "date": "2026-12-08",
+  "generated": "2026-12-08 07:43 JST",
   "questions": [
     {
-      "question": "6日に大雨となったのは、主にどの地域ですか。",
+      "question": "支援金が本格導入されるのはいつ以降ですか。",
       "options": [
-        "近畿南部",
-        "北海道",
-        "東北北部",
-        "九州北部"
-      ],
-      "answer": 3,
-      "explanation": "6日は前線の影響で、九州北部を中心に大雨となりました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
-    },
-    {
-      "question": "前線はいつにかけて停滞する見込みですか。",
-      "options": [
-        "7日の朝まで",
-        "8日にかけて",
-        "10日にかけて",
-        "6日まで"
+        "2027年度以降",
+        "2029年度以降",
+        "2030年度以降",
+        "2028年度以降"
       ],
       "answer": 1,
-      "explanation": "前線は8日にかけて停滞する見込みです。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
+      "explanation": "支援金は2029年度以降に本格導入され、1人あたり最大10万円程度が支給される考えです。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3139686"
     },
     {
-      "question": "JNNの世論調査で、高市内閣を支持する人は何％でしたか。",
+      "question": "夫婦と子ども2人でフルに支援を受けられる世帯では、合計いくら受給できますか。",
       "options": [
-        "55.5％",
-        "40.8％",
-        "64.9％",
-        "32.5％"
+        "18万円",
+        "32万円",
+        "24万円",
+        "28万円"
+      ],
+      "answer": 3,
+      "explanation": "子ども加算は1人4万円程度で、夫婦と子ども2人の世帯では合計28万円を受給できます。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3139686"
+    },
+    {
+      "question": "分娩1件あたりの基本単価はいくらとする方針ですか。",
+      "options": [
+        "55万円",
+        "50万円",
+        "60万円",
+        "45万円"
       ],
       "answer": 0,
-      "explanation": "高市内閣を支持する人は55.5％でした。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3137866"
+      "explanation": "厚生労働省は、分娩1件あたりの基本単価を55万円とする方針です。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1166696"
     },
     {
-      "question": "高市内閣を支持しない人は何％でしたか。",
+      "question": "標準的な分娩費用を公的医療保険で賄う新たな制度は、いつまでに始まりますか。",
       "options": [
-        "8.3％",
-        "55.5％",
-        "40.8％",
-        "9.4％"
+        "2028年12月まで",
+        "2028年6月まで",
+        "2027年6月まで",
+        "2029年6月まで"
+      ],
+      "answer": 1,
+      "explanation": "新たな制度は2028年6月までに始まります。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1166696"
+    },
+    {
+      "question": "8日午後6時までの24時間降水量は、九州南部の多い所で何ミリと予想されていますか。",
+      "options": [
+        "100ミリ",
+        "60ミリ",
+        "120ミリ",
+        "80ミリ"
       ],
       "answer": 2,
-      "explanation": "支持しない人は40.8％でした。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3137866"
+      "explanation": "24時間降水量は多い所で、九州南部120ミリ、中国80ミリ、九州北部60ミリと予想されています。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402"
     },
     {
-      "question": "新しい政権を作る準備が整ったと大統領に報告したのは誰ですか。",
+      "question": "8日の東京の最高気温は何℃になりそうですか。",
       "options": [
-        "ネタニヤフ首相",
-        "ヘルツォグ大統領",
-        "国会議長",
-        "アイゼンコット元軍参謀総長"
-      ],
-      "answer": 3,
-      "explanation": "アイゼンコット元軍参謀総長がヘルツォグ大統領に報告しました。",
-      "source": "共同通信",
-      "url": "https://news.jp/i/1502406621878354173"
-    },
-    {
-      "question": "国会で信任されれば、退陣する可能性が大きくなるのは誰ですか。",
-      "options": [
-        "右派政党の代表",
-        "アイゼンコット氏",
-        "ネタニヤフ首相",
-        "ヘルツォグ大統領"
-      ],
-      "answer": 2,
-      "explanation": "信任されれば、ネタニヤフ首相が退陣する可能性が大きくなります。",
-      "source": "共同通信",
-      "url": "https://news.jp/i/1502406621878354173"
-    },
-    {
-      "question": "漏れた可能性がある会員情報は約何件ですか。",
-      "options": [
-        "約170万件",
-        "約17万件",
-        "約7万件",
-        "約1700万件"
+        "21℃",
+        "25℃",
+        "16℃",
+        "18℃"
       ],
       "answer": 0,
-      "explanation": "会員情報約170万件が漏れた可能性が高いと発表されました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/"
+      "explanation": "最高気温は東京で21℃など、関東から西日本で20℃前後になりそうです。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402"
     },
     {
-      "question": "109シネマズが全劇場を休館するのはいつですか。",
+      "question": "不正アクセスを受けた、会社のソフトやIT資産を管理するサービスの名前は何ですか。",
       "options": [
-        "12月9日と10日",
-        "12月8日と9日",
-        "12月6日と7日",
-        "12月7日と8日"
+        "saaslog",
+        "applog",
+        "cloudlog",
+        "itlog"
       ],
       "answer": 1,
-      "explanation": "12月8日と9日は全劇場を休館します。",
+      "explanation": "不正アクセスを受けたサービスは「applog」です。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
     },
     {
-      "question": "クマに襲われて軽いけがをしたのは、どんな人たちですか。",
+      "question": "「applog」の提供はどうなっていますか。",
       "options": [
-        "40代の女性と60代の男性",
-        "60代の女性と40代の男性",
-        "60代の女性2人",
-        "40代の男性2人"
+        "停止しており、再開は未定",
+        "通常通り続けている",
+        "有料に切り替えた",
+        "すでに再開している"
+      ],
+      "answer": 0,
+      "explanation": "同社はapplogの提供を停止しており、再開は未定です。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
+    },
+    {
+      "question": "映画「急に具合が悪くなる」は、ゴールデングローブ賞の何部門に選ばれましたか。",
+      "options": [
+        "3部門",
+        "5部門",
+        "4部門",
+        "6部門"
       ],
       "answer": 1,
-      "explanation": "60代の女性と40代の男性が軽いけがをしました。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261206-HEX3LWXHFFJTRD2DL4GZN5Z5JA/"
+      "explanation": "「急に具合が悪くなる」は作品賞や非英語映画賞など5部門に選ばれました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss"
     },
     {
-      "question": "クマはどこに入っていたとみられていますか。",
+      "question": "ゴジラシリーズの新作は、どの賞の候補に入りましたか。",
       "options": [
-        "駅のホーム",
-        "学校の体育館",
-        "山の洞窟",
-        "市街地の地下水路"
+        "助演女優賞",
+        "作品賞",
+        "脚本賞",
+        "興行成績賞"
       ],
       "answer": 3,
-      "explanation": "クマは市街地の地下水路に入っていたとみられています。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261206-HEX3LWXHFFJTRD2DL4GZN5Z5JA/"
+      "explanation": "ゴジラシリーズの新作「ゴジラ-0.0（マイナスゼロ）」は興行成績賞の候補に入りました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss"
     }
   ]
 }
