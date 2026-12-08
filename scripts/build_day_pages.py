@@ -298,6 +298,7 @@ def main():
         f"{SITE}/test.html",
         f"{SITE}/archive.html",
         f"{SITE}/arsiv.html",
+        f"{SITE}/podcast.html",
     ]
     built = 0
     for lang in ("jp", "tr"):
