@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-08",
-  "generated": "2026-12-08 07:43 JST",
+  "date": "2026-12-09",
+  "generated": "2026-12-09 07:43 JST",
   "questions": [
     {
-      "question": "支援金が本格導入されるのはいつ以降ですか。",
+      "question": "「私的な訓練」とされる集まりは、どこで行われましたか。",
       "options": [
-        "2027年度以降",
-        "2029年度以降",
-        "2030年度以降",
-        "2028年度以降"
-      ],
-      "answer": 1,
-      "explanation": "支援金は2029年度以降に本格導入され、1人あたり最大10万円程度が支給される考えです。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3139686"
-    },
-    {
-      "question": "夫婦と子ども2人でフルに支援を受けられる世帯では、合計いくら受給できますか。",
-      "options": [
-        "18万円",
-        "32万円",
-        "24万円",
-        "28万円"
-      ],
-      "answer": 3,
-      "explanation": "子ども加算は1人4万円程度で、夫婦と子ども2人の世帯では合計28万円を受給できます。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3139686"
-    },
-    {
-      "question": "分娩1件あたりの基本単価はいくらとする方針ですか。",
-      "options": [
-        "55万円",
-        "50万円",
-        "60万円",
-        "45万円"
+        "長野県松本市の山中",
+        "青森県弘前市の山中",
+        "青森県の病院",
+        "長野県松本市の駐屯地"
       ],
       "answer": 0,
-      "explanation": "厚生労働省は、分娩1件あたりの基本単価を55万円とする方針です。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1166696"
+      "explanation": "集まりは長野県松本市の山中で行われました。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3141156"
     },
     {
-      "question": "標準的な分娩費用を公的医療保険で賄う新たな制度は、いつまでに始まりますか。",
+      "question": "長野県警は、どのような容疑などを視野に捜査していますか。",
       "options": [
-        "2028年12月まで",
-        "2028年6月まで",
-        "2027年6月まで",
-        "2029年6月まで"
+        "道路交通法違反だけ",
+        "窃盗容疑だけ",
+        "何も捜査していない",
+        "傷害致死容疑など"
+      ],
+      "answer": 3,
+      "explanation": "長野県警は傷害致死容疑などを視野に捜査しています。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3141156"
+    },
+    {
+      "question": "モスクワ市裁判所は、今井裕紀記者の不服申し立てにどう対応しましたか。",
+      "options": [
+        "勾留を短くした",
+        "裁判を日本で行うと決めた",
+        "今井記者をすぐに解放した",
+        "不服申し立てを棄却した"
+      ],
+      "answer": 3,
+      "explanation": "モスクワ市裁判所は不服申し立てを棄却し、勾留決定を維持しました。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/international/e0ecc2badff54cd3ba0cb89561961dd2"
+    },
+    {
+      "question": "日本政府と北海道新聞は何を求めていますか。",
+      "options": [
+        "勾留の延長",
+        "裁判の延期",
+        "取材の再開",
+        "今井記者の即時解放"
+      ],
+      "answer": 3,
+      "explanation": "日本政府と北海道新聞は、今井記者の即時解放を求めています。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/international/e0ecc2badff54cd3ba0cb89561961dd2"
+    },
+    {
+      "question": "京都市バスの均一区間の運賃は、どう変わりますか。",
+      "options": [
+        "市民も市民以外も230円",
+        "市民360円、市民以外200円",
+        "市民100円、市民以外230円",
+        "市民200円、市民以外360円"
+      ],
+      "answer": 3,
+      "explanation": "均一区間の運賃は市民200円、市民以外360円に変わります。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1167436"
+    },
+    {
+      "question": "京都市バスの二重価格は、何の対策ですか。",
+      "options": [
+        "運転手の給料を上げるため",
+        "オーバーツーリズム対策",
+        "地下鉄を新しく作るため",
+        "バスの本数を増やすため"
       ],
       "answer": 1,
-      "explanation": "新たな制度は2028年6月までに始まります。",
+      "explanation": "二重価格は、観光客が増えすぎるオーバーツーリズム対策です。",
       "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1166696"
+      "url": "https://www.fnn.jp/articles/-/1167436"
     },
     {
-      "question": "8日午後6時までの24時間降水量は、九州南部の多い所で何ミリと予想されていますか。",
+      "question": "Microsoftは、いつまでのAI安全法の成立を米連邦議会に求めましたか。",
       "options": [
-        "100ミリ",
-        "60ミリ",
-        "120ミリ",
-        "80ミリ"
+        "2027年上半期",
+        "2027年下半期",
+        "2028年上半期",
+        "2026年上半期"
+      ],
+      "answer": 0,
+      "explanation": "Microsoftは2027年上半期での包括的なAI安全法の成立を求めました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
+    },
+    {
+      "question": "Microsoftの提案に含まれているのは、どれですか。",
+      "options": [
+        "公開前に政府審査を義務づけること",
+        "AIモデルを無料にすること",
+        "政府がAIモデルを作ること",
+        "AIの利用をすべて禁止すること"
+      ],
+      "answer": 0,
+      "explanation": "提案には、最先端AIモデルの公開前に政府審査を義務づけることが含まれます。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
+    },
+    {
+      "question": "フランスが新設する原子炉は、合計で何基になる方針ですか。",
+      "options": [
+        "計8基",
+        "計6基",
+        "計14基",
+        "計57基"
       ],
       "answer": 2,
-      "explanation": "24時間降水量は多い所で、九州南部120ミリ、中国80ミリ、九州北部60ミリと予想されています。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402"
+      "explanation": "フランスは原子炉を従来計画の6基に8基を加え、計14基とする方針です。",
+      "source": "時事通信（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/2e90e93f1ba2965b58bf3828ea41d86d169fc745"
     },
     {
-      "question": "8日の東京の最高気温は何℃になりそうですか。",
+      "question": "追加される原子炉は、どのように配置されますか。",
       "options": [
-        "21℃",
-        "25℃",
-        "16℃",
-        "18℃"
-      ],
-      "answer": 0,
-      "explanation": "最高気温は東京で21℃など、関東から西日本で20℃前後になりそうです。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/weather/79de5cc050a7462fb5a06c7e9acf3402"
-    },
-    {
-      "question": "不正アクセスを受けた、会社のソフトやIT資産を管理するサービスの名前は何ですか。",
-      "options": [
-        "saaslog",
-        "applog",
-        "cloudlog",
-        "itlog"
+        "8カ所に1基ずつ",
+        "4カ所に2基ずつ",
+        "2カ所に4基ずつ",
+        "1カ所に8基"
       ],
       "answer": 1,
-      "explanation": "不正アクセスを受けたサービスは「applog」です。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
-    },
-    {
-      "question": "「applog」の提供はどうなっていますか。",
-      "options": [
-        "停止しており、再開は未定",
-        "通常通り続けている",
-        "有料に切り替えた",
-        "すでに再開している"
-      ],
-      "answer": 0,
-      "explanation": "同社はapplogの提供を停止しており、再開は未定です。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
-    },
-    {
-      "question": "映画「急に具合が悪くなる」は、ゴールデングローブ賞の何部門に選ばれましたか。",
-      "options": [
-        "3部門",
-        "5部門",
-        "4部門",
-        "6部門"
-      ],
-      "answer": 1,
-      "explanation": "「急に具合が悪くなる」は作品賞や非英語映画賞など5部門に選ばれました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss"
-    },
-    {
-      "question": "ゴジラシリーズの新作は、どの賞の候補に入りましたか。",
-      "options": [
-        "助演女優賞",
-        "作品賞",
-        "脚本賞",
-        "興行成績賞"
-      ],
-      "answer": 3,
-      "explanation": "ゴジラシリーズの新作「ゴジラ-0.0（マイナスゼロ）」は興行成績賞の候補に入りました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVD7572CVD7UHBI022M.html?ref=rss"
+      "explanation": "追加の8基は4カ所に2基ずつ配置されます。",
+      "source": "時事通信（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/2e90e93f1ba2965b58bf3828ea41d86d169fc745"
     }
   ]
 }
