@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-08",
-  "generated": "2026-12-08 08:42 JST",
+  "date": "2026-12-09",
+  "generated": "2026-12-09 08:43 JST",
   "questions": [
     {
-      "question": "Bartın'ın Amasra ilçesindeki maden patlaması neyin sonucu meydana geldi?",
+      "question": "Bekir Bozdağ kaç yaşında hayatını kaybetti?",
       "options": [
-        "Elektrik kesintisinin",
-        "Toprak kaymasının",
-        "Su baskınının",
-        "Metan parlamasının"
+        "71",
+        "51",
+        "65",
+        "61"
       ],
       "answer": 3,
-      "explanation": "Özete göre özel kömür madeninde metan parlaması sonucu patlama meydana geldi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html"
+      "explanation": "Bekir Bozdağ, 61 yaşında hayatını kaybetti.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157"
     },
     {
-      "question": "Yer altında mahsur kalan kaç madenciye ulaşıldığı ve tahliyelerinin gerçekleştirildiği açıklandı?",
+      "question": "Bozdağ sağlık sorunları nedeniyle hangi görevinden istifa etmişti?",
       "options": [
-        "16",
-        "60",
-        "46",
-        "26"
-      ],
-      "answer": 2,
-      "explanation": "İçişleri Bakanı Mustafa Çiftçi, yer altında mahsur kalan 46 madenciye ulaşıldığını ve tahliyelerinin gerçekleştirildiğini açıkladı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html"
-    },
-    {
-      "question": "Eğitime ara kararı hangi illerde il genelinde uygulanacak?",
-      "options": [
-        "Erzincan, Erzurum, Ağrı ve Ardahan",
-        "İstanbul, Ankara, İzmir ve Bursa",
-        "Antalya, Mersin, Adana ve Hatay",
-        "Ordu, Giresun, Samsun ve Trabzon"
+        "TBMM Başkanvekilliği",
+        "Adalet Bakanlığı",
+        "AK Parti Genel Başkan Başdanışmanlığı",
+        "Şanlıurfa Milletvekilliği"
       ],
       "answer": 0,
-      "explanation": "Ara kararı Erzincan, Erzurum, Ağrı ve Ardahan'da il genelinde uygulanacak.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4150741"
+      "explanation": "Bozdağ, sağlık sorunları nedeniyle TBMM Başkanvekilliği görevinden istifa etmişti.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157"
     },
     {
-      "question": "Ordu'da kaç ilçede okullar tatil edildi?",
+      "question": "Bakan Güler, ABD'den hangi konuda olumlu yanıt alındığını açıkladı?",
       "options": [
-        "18",
-        "12",
-        "8",
-        "24"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre Ordu'da 18 ilçede okullar tatil edildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4150741"
-    },
-    {
-      "question": "TBMM Genel Kurulu'nda hangi yılın Merkezi Bütçe Kanunu'nun tümü üzerindeki görüşmelere başlandı?",
-      "options": [
-        "2026",
-        "2028",
-        "2027",
-        "2025"
+        "Eurofighter satışının iptali",
+        "Bakım altyapısının kapatılması",
+        "F-35 programına dönüş",
+        "Savaş gemilerinin ABD'de üretilmesi"
       ],
       "answer": 2,
-      "explanation": "Görüşmelerine başlanan kanun, 2027 yılı Merkezi Bütçe Kanunu'dur.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno?at_medium=RSS&at_campaign=rss"
+      "explanation": "Güler, F-35 programına dönüş dahil kritik hava platformları konusunda olumlu yanıtlar alındığını açıkladı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html"
     },
     {
-      "question": "Bütçe görüşmelerinin ilk gününe ne damga vurdu?",
+      "question": "Görüşmelerde ABD'nin savaş gemilerinin nerede üretilmesi gündeme geldi?",
       "options": [
-        "Deprem yardımları",
-        "Fon soruşturmaları",
-        "Dış politika görüşmeleri",
-        "Seçim tartışmaları"
+        "Türk tersanelerinde",
+        "ABD tersanelerinde",
+        "Yunanistan'da",
+        "Birleşik Krallık'ta"
       ],
-      "answer": 1,
-      "explanation": "İlk güne, eylül ayından bu yana ülke gündeminden düşmeyen fon soruşturmaları damga vurdu.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno?at_medium=RSS&at_campaign=rss"
+      "answer": 0,
+      "explanation": "ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde üretilmesi gündeme geldi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html"
     },
     {
-      "question": "Seçil Erzan kaç yıl hapis cezasına çarptırıldı?",
+      "question": "Birçok ilde eğitime neden bir gün ara verildi?",
       "options": [
-        "102 yıl 4 ay",
-        "55 yıl 1 ay 2 gün",
-        "48 yıl 2 ay 5 gün",
-        "6 yıl 10 ay 27 gün"
-      ],
-      "answer": 1,
-      "explanation": "Mahkeme, Erzan'ı 55 yıl 1 ay 2 gün hapis cezasına çarptırdı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/secil-erzan-hakkinda-48-yil-2-ay-hapis-karari-43405393"
-    },
-    {
-      "question": "Seçil Erzan hakkında hükmedilen adli para cezası ne kadardır?",
-      "options": [
-        "14 milyon 179 bin 820 TL",
-        "141 milyon 820 bin 179 TL",
-        "55 milyon 179 bin 820 TL",
-        "141 milyon 179 bin 820 TL"
+        "Şiddetli yağmur ve sel",
+        "Deprem riski",
+        "Öğretmen toplantıları",
+        "Kar yağışı, don ve buzlanma riski"
       ],
       "answer": 3,
-      "explanation": "Erzan hakkında 141 milyon 179 bin 820 TL adli para cezasına hükmedildi.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/secil-erzan-hakkinda-48-yil-2-ay-hapis-karari-43405393"
+      "explanation": "Kar yağışı, don ve buzlanma riski nedeniyle eğitime bir gün ara verildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/bircok-ilde-kar-nedeniyle-egitime-ara-verildi/4152219"
     },
     {
-      "question": "Bomba ihbarı hangi seferi yapan Türk Hava Yolları uçağına yönelikti?",
+      "question": "Ordu'nun kaç ilçesinde eğitim durduruldu?",
       "options": [
-        "İstanbul-Berlin",
-        "İstanbul-Zagreb",
-        "Ankara-Zagreb",
-        "İzmir-Zagreb"
+        "15",
+        "20",
+        "10",
+        "5"
       ],
-      "answer": 1,
-      "explanation": "İhbar, İstanbul-Zagreb seferini yapan Türk Hava Yolları uçağına yönelikti.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/thy-uçağına-bomba-ihbarı-zagreb-havalimanı-kapatıldı/a-80157695?maca=tur-rss-tur-all-1495-rdf"
+      "answer": 0,
+      "explanation": "Ordu'nun 15 ilçesinde eğitim durduruldu.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/bircok-ilde-kar-nedeniyle-egitime-ara-verildi/4152219"
     },
     {
-      "question": "Zagreb'deki uluslararası havalimanı bomba ihbarı sonrası ne yapıldı?",
+      "question": "AİHM, Ali İsmail Korkmaz'ın yaşam hakkının nasıl ihlal edildiğine karar verdi?",
       "options": [
-        "Yeni piste taşındı",
-        "Geçici olarak hava trafiğine kapatıldı",
-        "Yalnızca iç hatlara açıldı",
-        "Kalıcı olarak kapatıldı"
+        "Usul yönünden",
+        "Mülkiyet hakkı yönünden",
+        "Seçme hakkı yönünden",
+        "İfade özgürlüğü yönünden"
+      ],
+      "answer": 0,
+      "explanation": "AİHM, yaşam hakkının usul yönünden ihlal edildiğine karar verdi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/ai̇hm-ali-i̇smail-korkmaz-ın-yaşam-hakkının-ihlal-edildiğine-karar-verdi/a-80173472?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Ali İsmail Korkmaz hangi şehirde darbedilerek yaşamını yitirmişti?",
+      "options": [
+        "İzmir",
+        "Eskişehir",
+        "Ankara",
+        "İstanbul"
       ],
       "answer": 1,
-      "explanation": "Havalimanı, bomba ihbarı sonrası geçici olarak hava trafiğine kapatıldı.",
+      "explanation": "Korkmaz, Gezi Parkı eylemleri sırasında Eskişehir'de darbedilerek yaşamını yitirdi.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/thy-uçağına-bomba-ihbarı-zagreb-havalimanı-kapatıldı/a-80157695?maca=tur-rss-tur-all-1495-rdf"
+      "url": "https://www.dw.com/tr/ai̇hm-ali-i̇smail-korkmaz-ın-yaşam-hakkının-ihlal-edildiğine-karar-verdi/a-80173472?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Galatasaray, AEK ile deplasmanda kaç kaç berabere kaldı?",
+      "options": [
+        "2-2",
+        "1-1",
+        "3-3",
+        "4-4"
+      ],
+      "answer": 2,
+      "explanation": "Galatasaray, AEK ile deplasmanda 3-3 berabere kaldı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Galatasaray'ın iki golünü hangi futbolcu kaydetti?",
+      "options": [
+        "Barış Alper Yılmaz",
+        "Zini",
+        "Lucas Torreira",
+        "Luka Jovic"
+      ],
+      "answer": 0,
+      "explanation": "Barış Alper Yılmaz, 49 ve 69. dakikalarda Galatasaray'ın iki golünü kaydetti.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
