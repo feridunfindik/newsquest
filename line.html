@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<!-- NewsQuest LINE Mini App prototype (Stage 1, 2026-12-09).
+     One file on purpose: easy to read, easy to delete.
+     It reads the same quiz-latest.json / news-latest.json the morning
+     cron already publishes, so no pipeline change is needed.
+     Outside LINE it works as a normal web page (for testing).
+     Inside LINE, after we create a LINE Developers channel and paste
+     the LIFF ID below, the share button sends a challenge into chats. -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NewsQuest 今日のニュースクイズ</title>
+<link rel="icon" href="favicon.ico">
+<script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<style>
+  *{box-sizing:border-box;font-family:-apple-system,"Hiragino Kaku Gothic ProN",sans-serif}
+  body{margin:0;background:#FFF9F2;color:#33312e}
+  .wrap{max-width:480px;margin:0 auto;padding:18px 16px 40px}
+  .logo{font-size:24px;font-weight:800;color:#1d3557}.logo b{color:#E4572E}
+  .date{font-size:13px;color:#888;margin:2px 0 16px}
+  .streak{background:#fff;border:1px solid #f0e2d0;border-radius:16px;padding:16px;text-align:center;margin-bottom:14px}
+  .streak .n{font-size:32px;font-weight:800;color:#E4572E}
+  .streak .t{font-size:12px;color:#888;margin-top:2px}
+  .teaser{font-size:13px;color:#555;background:#fdf0e2;border-radius:12px;padding:12px;margin-bottom:16px;line-height:1.6}
+  .btn{display:block;width:100%;text-align:center;background:#E4572E;color:#fff;font-weight:700;
+       border:none;border-radius:999px;padding:15px;font-size:16px;margin-bottom:10px;cursor:pointer}
+  .btn.green{background:#06C755}
+  .btn.ghost{background:#fff;color:#E4572E;border:2px solid #E4572E}
+  .prog{height:8px;background:#f0e2d0;border-radius:99px;margin:8px 0 16px}
+  .prog i{display:block;height:100%;background:#E4572E;border-radius:99px;transition:width .3s}
+  .qmeta{font-size:12px;color:#888}
+  .q{font-size:18px;font-weight:700;line-height:1.55;margin:6px 0 16px}
+  .opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #eee0cd;border-radius:12px;
+       padding:13px 14px;margin-bottom:10px;font-size:15px;cursor:pointer}
+  .opt.right{border-color:#06C755;background:#e9fbef;font-weight:700}
+  .opt.wrong{border-color:#e04b3a;background:#fdecea}
+  .opt:disabled{color:#33312e;opacity:1}
+  .expl{font-size:13px;color:#555;background:#fff;border-radius:12px;padding:12px;line-height:1.7;margin-bottom:14px}
+  .score{font-size:52px;font-weight:800;color:#1d3557;text-align:center;margin:14px 0 2px}
+  .score small{font-size:18px;color:#888}
+  .center{text-align:center}
+  .hidden{display:none}
+  .foot{font-size:11px;color:#bbb;text-align:center;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Screen 1: home -->
+  <section id="home">
+    <div class="logo">News<b>Quest</b></div>
+    <div class="date" id="dateLabel">今日のニュースクイズ</div>
+    <div class="streak"><div class="n" id="streakN">🔥 0日連続</div>
+      <div class="t" id="streakT">今日から始めましょう！</div></div>
+    <div class="teaser" id="teaser">📰 今日のトップを読み込み中…</div>
+    <button class="btn" id="startBtn">今日のクイズに挑戦（10問）</button>
+    <a class="btn ghost" href="podcast.html" style="text-decoration:none">🎧 ポッドキャストを聞く</a>
+  </section>
+
+  <!-- Screen 2: quiz -->
+  <section id="quiz" class="hidden">
+    <div class="qmeta" id="qMeta"></div>
+    <div class="prog"><i id="progBar"></i></div>
+    <div class="q" id="qText"></div>
+    <div id="qOpts"></div>
+    <div class="expl hidden" id="qExpl"></div>
+    <button class="btn hidden" id="nextBtn">次の問題へ</button>
+  </section>
+
+  <!-- Screen 3: result -->
+  <section id="result" class="hidden">
+    <div class="center" style="font-size:17px;font-weight:700;margin-top:10px">🎉 おつかれさまでした！</div>
+    <div class="score"><span id="scoreN">0</span><small> / 10問正解</small></div>
+    <div class="center" style="font-size:14px;color:#888;margin-bottom:20px" id="resultStreak"></div>
+    <button class="btn green" id="shareBtn">💬 友だちに挑戦状を送る</button>
+    <a class="btn ghost" href="news.html" style="text-decoration:none">📰 今日のニュースを読む</a>
+  </section>
+
+  <div class="foot">NewsQuest プロトタイプ（LINEミニアプリ Stage 1）</div>
+</div>
+
+<script>
+// ---- LIFF setup -------------------------------------------------------
+// Paste the LIFF ID here after creating the LINE Developers channel.
+// Empty = plain web mode (share button falls back to a LINE share link).
+const LIFF_ID = "";
+let inLine = false;
+if (LIFF_ID && window.liff) {
+  liff.init({ liffId: LIFF_ID }).then(() => { inLine = liff.isInClient(); })
+      .catch(() => { /* web mode is fine */ });
+}
+
+// ---- State ------------------------------------------------------------
+let questions = [], idx = 0, score = 0, quizDate = "";
+const $ = id => document.getElementById(id);
+const show = id => ["home","quiz","result"].forEach(s =>
+  $(s).classList.toggle("hidden", s !== id));
+
+// Streak: stored per calendar day in localStorage (prototype only;
+// the real version will store it in Supabase against the LINE user ID).
+function streakDays() {
+  const days = JSON.parse(localStorage.getItem("nq_line_days") || "[]");
+  let n = 0; const d = new Date();
+  // count back from today (or yesterday, if today not played yet)
+  if (!days.includes(d.toISOString().slice(0,10))) d.setDate(d.getDate()-1);
+  while (days.includes(d.toISOString().slice(0,10))) { n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+function renderStreak() {
+  const n = streakDays();
+  $("streakN").textContent = `🔥 ${n}日連続`;
+  $("streakT").textContent = n === 0 ? "今日から始めましょう！"
+    : n === 6 ? "あと1日で1週間達成！" : "この調子です！";
+}
+
+// ---- Load today's edition ---------------------------------------------
+Promise.all([
+  fetch("quiz-latest.json").then(r => r.json()),
+  fetch("news-latest.json").then(r => r.json())
+]).then(([quiz, news]) => {
+  questions = quiz.questions; quizDate = quiz.date;
+  const [y,m,d] = quizDate.split("-").map(Number);
+  const wd = "日月火水木金土"[new Date(y, m-1, d).getDay()];
+  $("dateLabel").textContent = `${m}月${d}日（${wd}）今日のニュースクイズ`;
+  if (news.articles && news.articles[0])
+    $("teaser").textContent = "📰 今日のトップ：" + news.articles[0].title;
+  renderStreak();
+}).catch(() => { $("teaser").textContent = "読み込みに失敗しました。再読み込みしてください。"; });
+
+// ---- Quiz flow ----------------------------------------------------------
+$("startBtn").onclick = () => { idx = 0; score = 0; show("quiz"); renderQ(); };
+
+function renderQ() {
+  const q = questions[idx];
+  $("qMeta").textContent = `${idx+1} / ${questions.length}問　${q.source}`;
+  $("progBar").style.width = ((idx) / questions.length * 100) + "%";
+  $("qText").textContent = q.question;
+  $("qExpl").classList.add("hidden");
+  $("nextBtn").classList.add("hidden");
+  const box = $("qOpts"); box.innerHTML = "";
+  q.options.forEach((opt, i) => {
+    const b = document.createElement("button");
+    b.className = "opt"; b.textContent = "ABCD"[i] + "）" + opt;
+    b.onclick = () => answer(i);
+    box.appendChild(b);
+  });
+}
+
+function answer(i) {
+  const q = questions[idx];
+  const buttons = $("qOpts").children;
+  for (let j = 0; j < buttons.length; j++) {
+    buttons[j].disabled = true;
+    if (j === q.answer) buttons[j].classList.add("right");
+    else if (j === i) buttons[j].classList.add("wrong");
+  }
+  if (i === q.answer) score++;
+  $("qExpl").textContent = "💡 " + q.explanation;
+  $("qExpl").classList.remove("hidden");
+  $("progBar").style.width = ((idx+1) / questions.length * 100) + "%";
+  $("nextBtn").textContent = idx + 1 < questions.length ? "次の問題へ" : "結果を見る";
+  $("nextBtn").classList.remove("hidden");
+}
+
+$("nextBtn").onclick = () => {
+  idx++;
+  if (idx < questions.length) renderQ(); else finish();
+};
+
+function finish() {
+  const days = JSON.parse(localStorage.getItem("nq_line_days") || "[]");
+  if (!days.includes(quizDate)) { days.push(quizDate);
+    localStorage.setItem("nq_line_days", JSON.stringify(days)); }
+  $("scoreN").textContent = score;
+  $("resultStreak").textContent = `🔥 ${streakDays()}日連続達成！`;
+  show("result");
+}
+
+// ---- Share the challenge ------------------------------------------------
+// Inside LINE: shareTargetPicker opens the friend/group picker.
+// Outside LINE: a normal LINE share link (works in any browser).
+$("shareBtn").onclick = async () => {
+  const text = `NewsQuest 今日のニュースクイズで${questions.length}問中${score}問正解！🔥 君は何問正解できる？`;
+  const url = "https://newsquest.jp/line.html";
+  if (inLine && liff.isApiAvailable("shareTargetPicker")) {
+    try { await liff.shareTargetPicker([{ type: "text", text: text + "\n" + url }]); return; }
+    catch (e) { /* fall through to link */ }
+  }
+  location.href = "https://line.me/R/share?text=" + encodeURIComponent(text + "\n" + url);
+};
+</script>
+</body>
+</html>
