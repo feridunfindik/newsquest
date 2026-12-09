@@ -14,7 +14,10 @@ let score = 0;        // 正解数
 // アドレスに ?date=YYYY-MM-DD があれば、その日のクイズ（archive/jp/<日付>.json）を読み込む。
 // アーカイブのプレイは連続記録（ストリーク）に数えない。
 const ARCHIVE_DATE = new URLSearchParams(location.search).get("date");
-const IS_ARCHIVE = !!ARCHIVE_DATE;
+// ただし ?date= が「今日」なら通常プレイ（連続記録に数える）。
+// ポッドキャストや日別ページからのリンクで来た人が損をしないため（2026-12-09）。
+const TODAY_LOCAL = new Date().toLocaleDateString("sv-SE"); // YYYY-MM-DD（端末の現地日付）
+const IS_ARCHIVE = !!ARCHIVE_DATE && ARCHIVE_DATE !== TODAY_LOCAL;
 
 // ---------- ストリーク（連続プレイ記録） ----------
 function loadStore() {
@@ -121,7 +124,7 @@ function showResult() {
     ? `NewsQuest ${quiz.date}のニュースクイズで${total}問中${score}問正解！🔥 君は何問正解できる？ #NewsQuest #クイズ`
     : `NewsQuest 今日のニュースクイズで${total}問中${score}問正解！🔥 君は何問正解できる？ #NewsQuest #今日のニュース #クイズ`;
   $("share-btn").href = "https://twitter.com/intent/tweet?text=" +
-    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://newsquest.jp/quiz.html");
+    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://design.feridun.info/quiz.html");
   const ratio = score / total;
   $("result-emoji").textContent = ratio === 1 ? "🏆" : ratio >= 0.7 ? "🎉" : ratio >= 0.4 ? "😊" : "💪";
   $("result-msg").textContent =

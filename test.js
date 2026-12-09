@@ -14,7 +14,10 @@ let score = 0;        // Doğru sayısı
 // Adreste ?date=YYYY-MM-DD varsa, o günün testi (archive/tr/<tarih>.json) yüklenir.
 // Arşiv testleri seriye (üst üste oynama) sayılmaz.
 const ARCHIVE_DATE = new URLSearchParams(location.search).get("date");
-const IS_ARCHIVE = !!ARCHIVE_DATE;
+// ただし ?date= が「今日」なら通常プレイ（連続記録に数える）。
+// ポッドキャストや日別ページからのリンクで来た人が損をしないため（2026-12-09）。
+const TODAY_LOCAL = new Date().toLocaleDateString("sv-SE"); // YYYY-MM-DD（端末の現地日付）
+const IS_ARCHIVE = !!ARCHIVE_DATE && ARCHIVE_DATE !== TODAY_LOCAL;
 
 // ---------- Seri (üst üste oynama) kaydı ----------
 function loadStore() {
@@ -122,7 +125,7 @@ function showResult() {
     ? `NewsQuest arşiv testinde (${quiz.date}) ${total} soruda ${score} doğru yaptım! 🔥 Sen kaç doğru yapabilirsin? #NewsQuest`
     : `NewsQuest günün haber testinde ${total} soruda ${score} doğru yaptım! 🔥 Sen kaç doğru yapabilirsin? #NewsQuest #GününHaberleri`;
   $("share-btn").href = "https://twitter.com/intent/tweet?text=" +
-    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://newsquest.jp/test.html");
+    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://design.feridun.info/test.html");
   const ratio = score / total;
   $("result-emoji").textContent = ratio === 1 ? "🏆" : ratio >= 0.7 ? "🎉" : ratio >= 0.4 ? "😊" : "💪";
   $("result-msg").textContent =
