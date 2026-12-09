@@ -1,50 +1,50 @@
 {
+  "date": "2026-12-10",
+  "updated": "2026-12-10 02:42 TSİ",
   "articles": [
     {
       "cat": "🏛️ Siyaset",
-      "source": "Habertürk",
-      "summary": "AK Parti Genel Başkan Başdanışmanı ve Şanlıurfa Milletvekili Bekir Bozdağ, 61 yaşında hayatını kaybetti. Bozdağ, geçtiğimiz aylarda sağlık sorunları nedeniyle TBMM Başkanvekilliği görevinden istifa etmiş, ardından AK Parti Genel Başkan Başdanışmanlığı görevine getirilmişti. Cenaze namazının 9 Aralık Çarşamba günü öğle namazının ardından Ankara'daki Ahmet Hamdi Akseki Camisi'nde kılınacağı ve cenazenin Ankara'da toprağa verileceği bildirildi.",
-      "time": "8 Aralık 08:18",
-      "title": "Bekir Bozdağ hayatını kaybetti",
-      "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157",
-      "img": "https://im.haberturk.com/l/2026/12/08/ver1796716007/3933157/jpg/1200x628"
+      "time": "10 Aralık 01:27",
+      "title": "İçişleri ve Sağlık bakanlıklarının 2027 yılı bütçeleri TBMM'de kabul edildi",
+      "summary": "TBMM Genel Kurulunda İçişleri Bakanlığı ile Sağlık Bakanlığının 2027 yılı bütçeleri kabul edildi. Böylece iki bakanlığın gelecek yıl kullanacağı bütçeler Meclis onayından geçmiş oldu. Bütçe görüşmeleri, kamu hizmetlerinin önümüzdeki yıl hangi kaynaklarla yürütüleceğini belirlediği için yakından izleniyor.",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_10c7850db7704b553b123a2bf0076078.jpg"
     },
     {
-      "cat": "🌍 Dünya",
-      "source": "TRT Haber",
-      "summary": "Milli Savunma Bakanı Yaşar Güler, ABD ziyaretinde F-35 programına dönüş dahil Türkiye'nin kritik hava platformlarına olan ihtiyaçlarının ele alındığını ve olumlu yanıtlar alındığını açıkladı. Güler, Eurofighter tedariki ile üretim ve bakım altyapısına ilişkin sürecin planlandığı şekilde sürdüğünü belirtti. Görüşmelerde ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde üretilmesi de gündeme geldi.",
-      "time": "8 Aralık 20:48",
-      "title": "Bakan Güler: F-35 programına dönüş konusunda ABD'den olumlu yanıt aldık",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/yasar-guleraa-2509708.jpg"
+      "cat": "🏛️ Siyaset",
+      "time": "9 Aralık 16:30",
+      "title": "CHP'de mutlak butlan kararı kesinleşti",
+      "summary": "Yargıtay, CHP'nin 38. Olağan Kurultayı'na ilişkin mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetti. Bu retle birlikte istinaf mahkemesinin kararı kesinleşti. Kararın ardından CHP'de gözler yeniden kurultay sürecine çevrildi; genel merkez ile muhaliflerin kurultay hesapları gündemin merkezine oturdu.",
+      "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d23f/live/d6017cb0-f3c3-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "time": "9 Aralık 15:21",
+      "title": "Asgari ücrette açlık sınırını aşmak hangi zamla mümkün?",
+      "summary": "Türkiye'de asgari ücret görüşmeleri başladı. Türk-İş, net 45 bin 960 TL talep ediyor. Mevcut ücretin kasım ayındaki açlık sınırına ulaşabilmesi için yaklaşık yüzde 40,7 zam gerekiyor. Görüşmelerde belirlenecek oran, çalışanların alım gücü açısından belirleyici olacak ve pazarlığın ana başlığını oluşturacak.",
+      "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "source": "Anadolu Ajansı",
-      "summary": "Kar yağışı, don ve buzlanma riski nedeniyle birçok il ve ilçede 9 Aralık Çarşamba günü eğitime bir gün ara verildi. Kars, Aksaray, Ağrı, Bitlis, Ardahan ve Van'da il genelinde okullar tatil edilirken, Ordu'nun 15 ilçesinde de eğitim durduruldu. Bazı yerlerde yalnızca taşımalı eğitime ara verildi. Hamile, engelli ve kronik hastalığı bulunan kamu personeli ile küçük çocuğu olan anneler de birçok ilde idari izinli sayılacak.",
-      "time": "8 Aralık 19:37",
-      "title": "Birçok ilde kar nedeniyle eğitime ara verildi",
-      "url": "https://www.aa.com.tr/tr/gundem/bircok-ilde-kar-nedeniyle-egitime-ara-verildi/4152219",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/08/thumbs_b_c_076e702a9597e672e54228a186badde8.jpg"
+      "time": "10 Aralık 00:19",
+      "title": "Birçok ilde eğitime kar engeli",
+      "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi. Karar, öğrencilerin ve öğretmenlerin olumsuz hava koşullarında güvenli biçimde okula ulaşabilmesi amacıyla alındı. Yetkililer, buzlanma riskine karşı sürücülerin ve yayaların dikkatli olması gerektiğini hatırlatıyor.",
+      "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg"
     },
     {
-      "cat": "🚨 Gündem",
-      "source": "DW Türkçe",
-      "summary": "Avrupa İnsan Hakları Mahkemesi (AİHM), Gezi Parkı eylemleri sırasında Eskişehir'de darbedilerek yaşamını yitiren Ali İsmail Korkmaz'ın ölümüne ilişkin davada, yaşam hakkının usul yönünden ihlal edildiğine karar verdi. Karar, Korkmaz'ın ölümüyle ilgili yeterli ve etkili bir soruşturma yürütülmediği anlamına geliyor. Böylece ailenin başvurusu, ölümün bütün koşullarının aydınlatılmadığı gerekçesiyle AİHM tarafından haklı bulundu.",
-      "time": "8 Aralık 22:24",
-      "title": "AİHM: Ali İsmail Korkmaz'ın yaşam hakkı ihlal edildi",
-      "url": "https://www.dw.com/tr/ai̇hm-ali-i̇smail-korkmaz-ın-yaşam-hakkının-ihlal-edildiğine-karar-verdi/a-80173472?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "cat": "⚽ Spor",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/278c/live/a2a1ba70-f34f-11f1-8968-a1a462b8c8fa.jpg",
-      "source": "BBC Türkçe",
-      "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı hafta maçında Yunanistan temsilcisi AEK ile deplasmanda 3-3 berabere kaldı. Galatasaray'ın gollerini 41. dakikada Lucas Torreira ile 49 ve 69. dakikalarda Barış Alper Yılmaz kaydetti. AEK'in golleri 25. dakikada penaltıdan Luka Jovic ile 66 ve 90+2. dakikalarda Zini'den geldi. Maçın son bölümünde çıkan olayların ardından Barış Alper Yılmaz kırmızı kart gördü.",
-      "time": "9 Aralık 01:14",
-      "title": "Galatasaray AEK deplasmanından beraberlikle döndü: 3-3",
-      "url": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss"
+      "cat": "🛡️ Teknoloji",
+      "time": "9 Aralık 22:29",
+      "title": "Siber Güvenlik Başkanlığından Microsoft yazılımındaki kritik güvenlik açığına uyarı",
+      "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkileyen kritik bir güvenlik açığına karşı uyardı. Açığa karşı ulusal ölçekte güvenlik taramalarının başlatıldığı bildirildi. Uyarı, bu yazılımları kullanan kurumların sistemlerini kontrol etmesi gerektiğini gösteriyor.",
+      "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b19ac0b2e3f29d06ac16971.jpg"
     }
-  ],
-  "date": "2026-12-09",
-  "updated": "2026-12-09 02:42 TSİ"
+  ]
 }

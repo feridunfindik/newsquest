@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-10",
+  "news": {
+    "date": "2026-12-10",
+    "updated": "2026-12-10 02:42 TSİ",
+    "articles": [
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "10 Aralık 01:27",
+        "title": "İçişleri ve Sağlık bakanlıklarının 2027 yılı bütçeleri TBMM'de kabul edildi",
+        "summary": "TBMM Genel Kurulunda İçişleri Bakanlığı ile Sağlık Bakanlığının 2027 yılı bütçeleri kabul edildi. Böylece iki bakanlığın gelecek yıl kullanacağı bütçeler Meclis onayından geçmiş oldu. Bütçe görüşmeleri, kamu hizmetlerinin önümüzdeki yıl hangi kaynaklarla yürütüleceğini belirlediği için yakından izleniyor.",
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_10c7850db7704b553b123a2bf0076078.jpg"
+      },
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "9 Aralık 16:30",
+        "title": "CHP'de mutlak butlan kararı kesinleşti",
+        "summary": "Yargıtay, CHP'nin 38. Olağan Kurultayı'na ilişkin mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetti. Bu retle birlikte istinaf mahkemesinin kararı kesinleşti. Kararın ardından CHP'de gözler yeniden kurultay sürecine çevrildi; genel merkez ile muhaliflerin kurultay hesapları gündemin merkezine oturdu.",
+        "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Türkçe",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d23f/live/d6017cb0-f3c3-11f1-a177-cdd300155b36.jpg"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "time": "9 Aralık 15:21",
+        "title": "Asgari ücrette açlık sınırını aşmak hangi zamla mümkün?",
+        "summary": "Türkiye'de asgari ücret görüşmeleri başladı. Türk-İş, net 45 bin 960 TL talep ediyor. Mevcut ücretin kasım ayındaki açlık sınırına ulaşabilmesi için yaklaşık yüzde 40,7 zam gerekiyor. Görüşmelerde belirlenecek oran, çalışanların alım gücü açısından belirleyici olacak ve pazarlığın ana başlığını oluşturacak.",
+        "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf",
+        "source": "DW Türkçe"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "time": "10 Aralık 00:19",
+        "title": "Birçok ilde eğitime kar engeli",
+        "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi. Karar, öğrencilerin ve öğretmenlerin olumsuz hava koşullarında güvenli biçimde okula ulaşabilmesi amacıyla alındı. Yetkililer, buzlanma riskine karşı sürücülerin ve yayaların dikkatli olması gerektiğini hatırlatıyor.",
+        "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg"
+      },
+      {
+        "cat": "🛡️ Teknoloji",
+        "time": "9 Aralık 22:29",
+        "title": "Siber Güvenlik Başkanlığından Microsoft yazılımındaki kritik güvenlik açığına uyarı",
+        "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkileyen kritik bir güvenlik açığına karşı uyardı. Açığa karşı ulusal ölçekte güvenlik taramalarının başlatıldığı bildirildi. Uyarı, bu yazılımları kullanan kurumların sistemlerini kontrol etmesi gerektiğini gösteriyor.",
+        "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b19ac0b2e3f29d06ac16971.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-10",
+    "generated": "2026-12-10 08:42 JST",
+    "questions": [
+      {
+        "question": "TBMM Genel Kurulunda hangi iki bakanlığın bütçeleri kabul edildi?",
+        "options": [
+          "İçişleri ve Sağlık bakanlıklarının",
+          "İçişleri ve Eğitim bakanlıklarının",
+          "Sağlık ve Tarım bakanlıklarının",
+          "Adalet ve Sağlık bakanlıklarının"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre İçişleri Bakanlığı ile Sağlık Bakanlığının bütçeleri TBMM Genel Kurulunda kabul edildi.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762"
+      },
+      {
+        "question": "Kabul edilen bütçeler hangi yıla ait?",
+        "options": [
+          "2027 yılına",
+          "2026 yılına",
+          "2025 yılına",
+          "2028 yılına"
+        ],
+        "answer": 0,
+        "explanation": "Özette kabul edilen bütçelerin 2027 yılına ait olduğu belirtiliyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762"
+      },
+      {
+        "question": "Yargıtay, mutlak butlan kararına yönelik temyiz başvurusunu nasıl karara bağladı?",
+        "options": [
+          "Esastan kabul etti",
+          "Usulden reddetti",
+          "Kararı bozdu",
+          "Dosyayı istinafa gönderdi"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre Yargıtay temyiz başvurusunu usulden reddetti ve istinaf kararı kesinleşti.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Kararın ardından CHP'de gözler nereye çevrildi?",
+        "options": [
+          "Belediye meclislerine",
+          "Genel başkanlık yarışına",
+          "Yerel seçimlere",
+          "Yeniden kurultay sürecine"
+        ],
+        "answer": 3,
+        "explanation": "Özette kararın ardından gözlerin yeniden kurultay sürecine çevrildiği yazıyor.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Türk-İş asgari ücret için ne kadar talep ediyor?",
+        "options": [
+          "Net 45 bin 690 TL",
+          "Net 45 bin 960 TL",
+          "Net 50 bin 960 TL",
+          "Net 40 bin 960 TL"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre Türk-İş net 45 bin 960 TL talep ediyor.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Mevcut ücretin kasımdaki açlık sınırına ulaşması için yaklaşık yüzde kaç zam gerekiyor?",
+        "options": [
+          "Yüzde 40,7",
+          "Yüzde 30,7",
+          "Yüzde 35,7",
+          "Yüzde 45,7"
+        ],
+        "answer": 0,
+        "explanation": "Özette yaklaşık yüzde 40,7 zam gerektiği belirtiliyor.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Birçok ilde eğitime neden bir gün ara verildi?",
+        "options": [
+          "Elektrik kesintisi nedeniyle",
+          "Grip salgını nedeniyle",
+          "Şiddetli yağmur nedeniyle",
+          "Kar yağışı ve buzlanma riski nedeniyle"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre kar yağışı ve buzlanma riski nedeniyle eğitime bir gün ara verildi.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html"
+      },
+      {
+        "question": "Eğitime ne kadar süre ara verildi?",
+        "options": [
+          "Bir gün",
+          "Bir hafta",
+          "Üç gün",
+          "İki gün"
+        ],
+        "answer": 0,
+        "explanation": "Özette eğitim öğretime bir gün ara verildiği yazıyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html"
+      },
+      {
+        "question": "Kritik güvenlik açığı hangi uygulamaları etkiliyor?",
+        "options": [
+          "E-posta uygulamalarını",
+          "Mobil oyunları",
+          "ASP.NET uygulamalarını",
+          "Harita uygulamalarını"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre açık, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkiliyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373"
+      },
+      {
+        "question": "Açığa karşı ne başlatıldığı bildirildi?",
+        "options": [
+          "Ulusal ölçekte güvenlik taramaları",
+          "Yeni bir yazılım satışı",
+          "İnternet kesintisi",
+          "Kurumlarda tatil"
+        ],
+        "answer": 0,
+        "explanation": "Özette ulusal ölçekte güvenlik taramalarının başlatıldığı bildirildi.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373"
+      }
+    ]
+  }
+}

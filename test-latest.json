@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-09 08:43 JST",
+  "date": "2026-12-10",
+  "generated": "2026-12-10 08:42 JST",
   "questions": [
     {
-      "question": "Bekir Bozdağ kaç yaşında hayatını kaybetti?",
+      "question": "TBMM Genel Kurulunda hangi iki bakanlığın bütçeleri kabul edildi?",
       "options": [
-        "71",
-        "51",
-        "65",
-        "61"
+        "İçişleri ve Sağlık bakanlıklarının",
+        "İçişleri ve Eğitim bakanlıklarının",
+        "Sağlık ve Tarım bakanlıklarının",
+        "Adalet ve Sağlık bakanlıklarının"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre İçişleri Bakanlığı ile Sağlık Bakanlığının bütçeleri TBMM Genel Kurulunda kabul edildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762"
+    },
+    {
+      "question": "Kabul edilen bütçeler hangi yıla ait?",
+      "options": [
+        "2027 yılına",
+        "2026 yılına",
+        "2025 yılına",
+        "2028 yılına"
+      ],
+      "answer": 0,
+      "explanation": "Özette kabul edilen bütçelerin 2027 yılına ait olduğu belirtiliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762"
+    },
+    {
+      "question": "Yargıtay, mutlak butlan kararına yönelik temyiz başvurusunu nasıl karara bağladı?",
+      "options": [
+        "Esastan kabul etti",
+        "Usulden reddetti",
+        "Kararı bozdu",
+        "Dosyayı istinafa gönderdi"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre Yargıtay temyiz başvurusunu usulden reddetti ve istinaf kararı kesinleşti.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Kararın ardından CHP'de gözler nereye çevrildi?",
+      "options": [
+        "Belediye meclislerine",
+        "Genel başkanlık yarışına",
+        "Yerel seçimlere",
+        "Yeniden kurultay sürecine"
       ],
       "answer": 3,
-      "explanation": "Bekir Bozdağ, 61 yaşında hayatını kaybetti.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157"
+      "explanation": "Özette kararın ardından gözlerin yeniden kurultay sürecine çevrildiği yazıyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Bozdağ sağlık sorunları nedeniyle hangi görevinden istifa etmişti?",
+      "question": "Türk-İş asgari ücret için ne kadar talep ediyor?",
       "options": [
-        "TBMM Başkanvekilliği",
-        "Adalet Bakanlığı",
-        "AK Parti Genel Başkan Başdanışmanlığı",
-        "Şanlıurfa Milletvekilliği"
+        "Net 45 bin 690 TL",
+        "Net 45 bin 960 TL",
+        "Net 50 bin 960 TL",
+        "Net 40 bin 960 TL"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre Türk-İş net 45 bin 960 TL talep ediyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Mevcut ücretin kasımdaki açlık sınırına ulaşması için yaklaşık yüzde kaç zam gerekiyor?",
+      "options": [
+        "Yüzde 40,7",
+        "Yüzde 30,7",
+        "Yüzde 35,7",
+        "Yüzde 45,7"
       ],
       "answer": 0,
-      "explanation": "Bozdağ, sağlık sorunları nedeniyle TBMM Başkanvekilliği görevinden istifa etmişti.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157"
-    },
-    {
-      "question": "Bakan Güler, ABD'den hangi konuda olumlu yanıt alındığını açıkladı?",
-      "options": [
-        "Eurofighter satışının iptali",
-        "Bakım altyapısının kapatılması",
-        "F-35 programına dönüş",
-        "Savaş gemilerinin ABD'de üretilmesi"
-      ],
-      "answer": 2,
-      "explanation": "Güler, F-35 programına dönüş dahil kritik hava platformları konusunda olumlu yanıtlar alındığını açıkladı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html"
-    },
-    {
-      "question": "Görüşmelerde ABD'nin savaş gemilerinin nerede üretilmesi gündeme geldi?",
-      "options": [
-        "Türk tersanelerinde",
-        "ABD tersanelerinde",
-        "Yunanistan'da",
-        "Birleşik Krallık'ta"
-      ],
-      "answer": 0,
-      "explanation": "ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde üretilmesi gündeme geldi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-guler-abd-ile-gorusmede-f-35-programina-donus-konusunda-olumlu-yanit-aldik-965879.html"
+      "explanation": "Özette yaklaşık yüzde 40,7 zam gerektiği belirtiliyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
     },
     {
       "question": "Birçok ilde eğitime neden bir gün ara verildi?",
       "options": [
-        "Şiddetli yağmur ve sel",
-        "Deprem riski",
-        "Öğretmen toplantıları",
-        "Kar yağışı, don ve buzlanma riski"
+        "Elektrik kesintisi nedeniyle",
+        "Grip salgını nedeniyle",
+        "Şiddetli yağmur nedeniyle",
+        "Kar yağışı ve buzlanma riski nedeniyle"
       ],
       "answer": 3,
-      "explanation": "Kar yağışı, don ve buzlanma riski nedeniyle eğitime bir gün ara verildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/bircok-ilde-kar-nedeniyle-egitime-ara-verildi/4152219"
+      "explanation": "Özete göre kar yağışı ve buzlanma riski nedeniyle eğitime bir gün ara verildi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html"
     },
     {
-      "question": "Ordu'nun kaç ilçesinde eğitim durduruldu?",
+      "question": "Eğitime ne kadar süre ara verildi?",
       "options": [
-        "15",
-        "20",
-        "10",
-        "5"
+        "Bir gün",
+        "Bir hafta",
+        "Üç gün",
+        "İki gün"
       ],
       "answer": 0,
-      "explanation": "Ordu'nun 15 ilçesinde eğitim durduruldu.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/bircok-ilde-kar-nedeniyle-egitime-ara-verildi/4152219"
+      "explanation": "Özette eğitim öğretime bir gün ara verildiği yazıyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html"
     },
     {
-      "question": "AİHM, Ali İsmail Korkmaz'ın yaşam hakkının nasıl ihlal edildiğine karar verdi?",
+      "question": "Kritik güvenlik açığı hangi uygulamaları etkiliyor?",
       "options": [
-        "Usul yönünden",
-        "Mülkiyet hakkı yönünden",
-        "Seçme hakkı yönünden",
-        "İfade özgürlüğü yönünden"
-      ],
-      "answer": 0,
-      "explanation": "AİHM, yaşam hakkının usul yönünden ihlal edildiğine karar verdi.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/ai̇hm-ali-i̇smail-korkmaz-ın-yaşam-hakkının-ihlal-edildiğine-karar-verdi/a-80173472?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Ali İsmail Korkmaz hangi şehirde darbedilerek yaşamını yitirmişti?",
-      "options": [
-        "İzmir",
-        "Eskişehir",
-        "Ankara",
-        "İstanbul"
-      ],
-      "answer": 1,
-      "explanation": "Korkmaz, Gezi Parkı eylemleri sırasında Eskişehir'de darbedilerek yaşamını yitirdi.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/ai̇hm-ali-i̇smail-korkmaz-ın-yaşam-hakkının-ihlal-edildiğine-karar-verdi/a-80173472?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Galatasaray, AEK ile deplasmanda kaç kaç berabere kaldı?",
-      "options": [
-        "2-2",
-        "1-1",
-        "3-3",
-        "4-4"
+        "E-posta uygulamalarını",
+        "Mobil oyunları",
+        "ASP.NET uygulamalarını",
+        "Harita uygulamalarını"
       ],
       "answer": 2,
-      "explanation": "Galatasaray, AEK ile deplasmanda 3-3 berabere kaldı.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss"
+      "explanation": "Özete göre açık, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkiliyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373"
     },
     {
-      "question": "Galatasaray'ın iki golünü hangi futbolcu kaydetti?",
+      "question": "Açığa karşı ne başlatıldığı bildirildi?",
       "options": [
-        "Barış Alper Yılmaz",
-        "Zini",
-        "Lucas Torreira",
-        "Luka Jovic"
+        "Ulusal ölçekte güvenlik taramaları",
+        "Yeni bir yazılım satışı",
+        "İnternet kesintisi",
+        "Kurumlarda tatil"
       ],
       "answer": 0,
-      "explanation": "Barış Alper Yılmaz, 49 ve 69. dakikalarda Galatasaray'ın iki golünü kaydetti.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss"
+      "explanation": "Özette ulusal ölçekte güvenlik taramalarının başlatıldığı bildirildi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373"
     }
   ]
 }
