@@ -41,6 +41,13 @@
   .score small{font-size:18px;color:#888}
   .center{text-align:center}
   .hidden{display:none}
+  .newshead{font-size:15px;font-weight:800;color:#1d3557;margin:18px 0 10px}
+  .card{background:#fff;border:1px solid #f0e2d0;border-radius:14px;padding:13px 14px;margin-bottom:10px}
+  .card .cat{font-size:11px;color:#E4572E;font-weight:700}
+  .card .ttl{font-size:15px;font-weight:700;line-height:1.5;margin:3px 0 6px}
+  .card .sum{font-size:13px;color:#555;line-height:1.7}
+  .card .src{font-size:11px;color:#999;margin-top:7px}
+  .card .src a{color:#06C755;text-decoration:none;font-weight:700}
   .foot{font-size:11px;color:#bbb;text-align:center;margin-top:24px}
 </style>
 </head>
@@ -53,7 +60,9 @@
     <div class="streak"><div class="n" id="streakN">🔥 0日連続</div>
       <div class="t" id="streakT">今日から始めましょう！</div></div>
     <div class="teaser" id="teaser">📰 今日のトップを読み込み中…</div>
-    <button class="btn" id="startBtn">今日のクイズに挑戦（10問）</button>
+    <div class="newshead">📰 まず、今日のニュース5本</div>
+    <div id="newsList"></div>
+    <button class="btn" id="startBtn">読み終わったらクイズに挑戦（10問）</button>
     <a class="btn ghost" href="podcast.html" style="text-decoration:none">🎧 ポッドキャストを聞く</a>
   </section>
 
@@ -124,6 +133,14 @@ Promise.all([
   $("dateLabel").textContent = `${m}月${d}日（${wd}）今日のニュースクイズ`;
   if (news.articles && news.articles[0])
     $("teaser").textContent = "📰 今日のトップ：" + news.articles[0].title;
+  // The 5 stories, readable before the quiz (summaries only, source linked)
+  $("newsList").innerHTML = (news.articles || []).map(a => `
+    <div class="card">
+      <div class="cat">${a.cat}</div>
+      <div class="ttl">${a.title}</div>
+      <div class="sum">${a.summary}</div>
+      <div class="src">${a.source}　<a href="${a.url}" target="_blank" rel="noopener">記事を読む →</a></div>
+    </div>`).join("");
   renderStreak();
 }).catch(() => { $("teaser").textContent = "読み込みに失敗しました。再読み込みしてください。"; });
 
