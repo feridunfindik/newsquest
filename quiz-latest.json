@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-09 07:43 JST",
+  "date": "2026-12-10",
+  "generated": "2026-12-10 07:16 JST",
   "questions": [
     {
-      "question": "「私的な訓練」とされる集まりは、どこで行われましたか。",
+      "question": "FRBは政策金利を何％引き上げることを決めましたか。",
       "options": [
-        "長野県松本市の山中",
-        "青森県弘前市の山中",
-        "青森県の病院",
-        "長野県松本市の駐屯地"
+        "引き上げず据え置き",
+        "0.5％",
+        "1％",
+        "0.25％"
       ],
-      "answer": 0,
-      "explanation": "集まりは長野県松本市の山中で行われました。",
+      "answer": 3,
+      "explanation": "FRBは政策金利を0.25％引き上げ、上限を4.25％とすることを決めました。",
       "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3141156"
+      "url": "https://newsdig.tbs.co.jp/articles/-/3146676?display=1"
     },
     {
-      "question": "長野県警は、どのような容疑などを視野に捜査していますか。",
+      "question": "FRBは来年、何回の利上げを見込んでいますか。",
       "options": [
-        "道路交通法違反だけ",
-        "窃盗容疑だけ",
-        "何も捜査していない",
-        "傷害致死容疑など"
+        "2回",
+        "0回",
+        "4回",
+        "1回"
       ],
-      "answer": 3,
-      "explanation": "長野県警は傷害致死容疑などを視野に捜査しています。",
+      "answer": 0,
+      "explanation": "FRBは来年も2回の利上げを見込んでいます。",
       "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3141156"
+      "url": "https://newsdig.tbs.co.jp/articles/-/3146676?display=1"
     },
     {
-      "question": "モスクワ市裁判所は、今井裕紀記者の不服申し立てにどう対応しましたか。",
+      "question": "北朝鮮が発射したものの落下地点はどこだったということです。",
       "options": [
-        "勾留を短くした",
-        "裁判を日本で行うと決めた",
-        "今井記者をすぐに解放した",
-        "不服申し立てを棄却した"
-      ],
-      "answer": 3,
-      "explanation": "モスクワ市裁判所は不服申し立てを棄却し、勾留決定を維持しました。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/international/e0ecc2badff54cd3ba0cb89561961dd2"
-    },
-    {
-      "question": "日本政府と北海道新聞は何を求めていますか。",
-      "options": [
-        "勾留の延長",
-        "裁判の延期",
-        "取材の再開",
-        "今井記者の即時解放"
-      ],
-      "answer": 3,
-      "explanation": "日本政府と北海道新聞は、今井記者の即時解放を求めています。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/international/e0ecc2badff54cd3ba0cb89561961dd2"
-    },
-    {
-      "question": "京都市バスの均一区間の運賃は、どう変わりますか。",
-      "options": [
-        "市民も市民以外も230円",
-        "市民360円、市民以外200円",
-        "市民100円、市民以外230円",
-        "市民200円、市民以外360円"
-      ],
-      "answer": 3,
-      "explanation": "均一区間の運賃は市民200円、市民以外360円に変わります。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1167436"
-    },
-    {
-      "question": "京都市バスの二重価格は、何の対策ですか。",
-      "options": [
-        "運転手の給料を上げるため",
-        "オーバーツーリズム対策",
-        "地下鉄を新しく作るため",
-        "バスの本数を増やすため"
-      ],
-      "answer": 1,
-      "explanation": "二重価格は、観光客が増えすぎるオーバーツーリズム対策です。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1167436"
-    },
-    {
-      "question": "Microsoftは、いつまでのAI安全法の成立を米連邦議会に求めましたか。",
-      "options": [
-        "2027年上半期",
-        "2027年下半期",
-        "2028年上半期",
-        "2026年上半期"
-      ],
-      "answer": 0,
-      "explanation": "Microsoftは2027年上半期での包括的なAI安全法の成立を求めました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
-    },
-    {
-      "question": "Microsoftの提案に含まれているのは、どれですか。",
-      "options": [
-        "公開前に政府審査を義務づけること",
-        "AIモデルを無料にすること",
-        "政府がAIモデルを作ること",
-        "AIの利用をすべて禁止すること"
-      ],
-      "answer": 0,
-      "explanation": "提案には、最先端AIモデルの公開前に政府審査を義務づけることが含まれます。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
-    },
-    {
-      "question": "フランスが新設する原子炉は、合計で何基になる方針ですか。",
-      "options": [
-        "計8基",
-        "計6基",
-        "計14基",
-        "計57基"
+        "日本のEEZ（排他的経済水域）の内側",
+        "日本の本土",
+        "日本のEEZ（排他的経済水域）の外",
+        "韓国国内"
       ],
       "answer": 2,
-      "explanation": "フランスは原子炉を従来計画の6基に8基を加え、計14基とする方針です。",
-      "source": "時事通信（Yahoo!ニュース）",
-      "url": "https://news.yahoo.co.jp/articles/2e90e93f1ba2965b58bf3828ea41d86d169fc745"
+      "explanation": "落下地点は日本のEEZ（排他的経済水域）の外だったということです。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1168347"
     },
     {
-      "question": "追加される原子炉は、どのように配置されますか。",
+      "question": "韓国軍によると、短距離弾道ミサイル数発はどこからどこに向けて発射されましたか。",
       "options": [
-        "8カ所に1基ずつ",
-        "4カ所に2基ずつ",
-        "2カ所に4基ずつ",
-        "1カ所に8基"
+        "平壌一帯から太平洋に向けて",
+        "平壌一帯から日本海に向けて",
+        "韓国から日本海に向けて",
+        "日本海から平壌一帯に向けて"
       ],
       "answer": 1,
-      "explanation": "追加の8基は4カ所に2基ずつ配置されます。",
-      "source": "時事通信（Yahoo!ニュース）",
-      "url": "https://news.yahoo.co.jp/articles/2e90e93f1ba2965b58bf3828ea41d86d169fc745"
+      "explanation": "韓国軍は、平壌一帯から日本海に向けて短距離弾道ミサイル数発が発射されたとしています。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1168347"
+    },
+    {
+      "question": "原案では、非核三原則をどうするとしていますか。",
+      "options": [
+        "記述をすべて削除する",
+        "廃止する",
+        "来年に決める",
+        "政策上の方針として堅持する"
+      ],
+      "answer": 3,
+      "explanation": "三原則を政策上の方針として堅持するとしています。",
+      "source": "共同通信（山形新聞）",
+      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026120901001706"
+    },
+    {
+      "question": "国民の生命や財産、日本の領域を守れない緊急事態では、どうすると明記しますか。",
+      "options": [
+        "何も説明しない",
+        "国民投票で決める",
+        "自動的に認める",
+        "政府が厳正に決断して国民に説明する"
+      ],
+      "answer": 3,
+      "explanation": "緊急事態では、政府が厳正に決断して国民に説明すると明記します。",
+      "source": "共同通信（山形新聞）",
+      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026120901001706"
+    },
+    {
+      "question": "浜岡原発のデータ不正について、法令違反の深刻度はどう評価されましたか。",
+      "options": [
+        "4段階で2番目に高い",
+        "評価されなかった",
+        "4段階で最も低い",
+        "4段階で最も高い「重大な事態」"
+      ],
+      "answer": 3,
+      "explanation": "法令違反の深刻度が4段階で最も高い「重大な事態」にあたるとの評価が示されました。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/society/e33b3814eb114b6493d49a3076a30a94"
+    },
+    {
+      "question": "追加検査は、何時間を目安に行う方針ですか。",
+      "options": [
+        "100時間から200時間",
+        "10時間から20時間",
+        "1000時間から2000時間",
+        "1万時間以上"
+      ],
+      "answer": 2,
+      "explanation": "1000時間から2000時間を目安とする追加検査を行う方針です。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/society/e33b3814eb114b6493d49a3076a30a94"
+    },
+    {
+      "question": "俳優の北村総一朗さんは何歳で亡くなりましたか。",
+      "options": [
+        "85歳",
+        "81歳",
+        "97歳",
+        "91歳"
+      ],
+      "answer": 3,
+      "explanation": "北村総一朗さんは91歳で亡くなっていたことが分かりました。",
+      "source": "映画ナタリー",
+      "url": "https://natalie.mu/eiga/news/702034"
+    },
+    {
+      "question": "北村総一朗さんが「踊る大捜査線」シリーズで演じたのは、どの役ですか。",
+      "options": [
+        "斉藤暁さん",
+        "小野武彦さん",
+        "湾岸署の神田総一朗署長",
+        "高知県の知事"
+      ],
+      "answer": 2,
+      "explanation": "北村総一朗さんは湾岸署の神田総一朗署長を演じました。",
+      "source": "映画ナタリー",
+      "url": "https://natalie.mu/eiga/news/702034"
     }
   ]
 }
