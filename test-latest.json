@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10 08:42 JST",
+  "date": "2026-12-11",
+  "generated": "2026-12-11 08:42 JST",
   "questions": [
     {
-      "question": "TBMM Genel Kurulunda hangi iki bakanlığın bütçeleri kabul edildi?",
+      "question": "Görevine iade edilen Mardin Büyükşehir Belediye Başkanı kimdir?",
       "options": [
-        "İçişleri ve Sağlık bakanlıklarının",
-        "İçişleri ve Eğitim bakanlıklarının",
-        "Sağlık ve Tarım bakanlıklarının",
-        "Adalet ve Sağlık bakanlıklarının"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre İçişleri Bakanlığı ile Sağlık Bakanlığının bütçeleri TBMM Genel Kurulunda kabul edildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762"
-    },
-    {
-      "question": "Kabul edilen bütçeler hangi yıla ait?",
-      "options": [
-        "2027 yılına",
-        "2026 yılına",
-        "2025 yılına",
-        "2028 yılına"
-      ],
-      "answer": 0,
-      "explanation": "Özette kabul edilen bütçelerin 2027 yılına ait olduğu belirtiliyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/icisleri-ve-saglik-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4153762"
-    },
-    {
-      "question": "Yargıtay, mutlak butlan kararına yönelik temyiz başvurusunu nasıl karara bağladı?",
-      "options": [
-        "Esastan kabul etti",
-        "Usulden reddetti",
-        "Kararı bozdu",
-        "Dosyayı istinafa gönderdi"
-      ],
-      "answer": 1,
-      "explanation": "Özete göre Yargıtay temyiz başvurusunu usulden reddetti ve istinaf kararı kesinleşti.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Kararın ardından CHP'de gözler nereye çevrildi?",
-      "options": [
-        "Belediye meclislerine",
-        "Genel başkanlık yarışına",
-        "Yerel seçimlere",
-        "Yeniden kurultay sürecine"
-      ],
-      "answer": 3,
-      "explanation": "Özette kararın ardından gözlerin yeniden kurultay sürecine çevrildiği yazıyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Türk-İş asgari ücret için ne kadar talep ediyor?",
-      "options": [
-        "Net 45 bin 690 TL",
-        "Net 45 bin 960 TL",
-        "Net 50 bin 960 TL",
-        "Net 40 bin 960 TL"
-      ],
-      "answer": 1,
-      "explanation": "Özete göre Türk-İş net 45 bin 960 TL talep ediyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Mevcut ücretin kasımdaki açlık sınırına ulaşması için yaklaşık yüzde kaç zam gerekiyor?",
-      "options": [
-        "Yüzde 40,7",
-        "Yüzde 30,7",
-        "Yüzde 35,7",
-        "Yüzde 45,7"
-      ],
-      "answer": 0,
-      "explanation": "Özette yaklaşık yüzde 40,7 zam gerektiği belirtiliyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Birçok ilde eğitime neden bir gün ara verildi?",
-      "options": [
-        "Elektrik kesintisi nedeniyle",
-        "Grip salgını nedeniyle",
-        "Şiddetli yağmur nedeniyle",
-        "Kar yağışı ve buzlanma riski nedeniyle"
-      ],
-      "answer": 3,
-      "explanation": "Özete göre kar yağışı ve buzlanma riski nedeniyle eğitime bir gün ara verildi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html"
-    },
-    {
-      "question": "Eğitime ne kadar süre ara verildi?",
-      "options": [
-        "Bir gün",
-        "Bir hafta",
-        "Üç gün",
-        "İki gün"
-      ],
-      "answer": 0,
-      "explanation": "Özette eğitim öğretime bir gün ara verildiği yazıyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html"
-    },
-    {
-      "question": "Kritik güvenlik açığı hangi uygulamaları etkiliyor?",
-      "options": [
-        "E-posta uygulamalarını",
-        "Mobil oyunları",
-        "ASP.NET uygulamalarını",
-        "Harita uygulamalarını"
+        "Sofya Alağaş",
+        "Donald Trump",
+        "Ahmet Türk",
+        "Alparslan Bayraktar"
       ],
       "answer": 2,
-      "explanation": "Özete göre açık, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkiliyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373"
+      "explanation": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "Açığa karşı ne başlatıldığı bildirildi?",
+      "question": "Sofya Alağaş hangi belediyenin başkanı olarak görevine iade edildi?",
       "options": [
-        "Ulusal ölçekte güvenlik taramaları",
-        "Yeni bir yazılım satışı",
-        "İnternet kesintisi",
-        "Kurumlarda tatil"
+        "Akkuyu Nükleer Güç Santrali",
+        "Mardin Büyükşehir Belediyesi",
+        "Siirt Belediyesi",
+        "Ankara Valiliği"
+      ],
+      "answer": 2,
+      "explanation": "Siirt Belediye Başkanı Sofya Alağaş görevine iade edildi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Merkez Bankası politika faizini hangi oranda sabit tuttu?",
+      "options": [
+        "%36",
+        "%26",
+        "%40",
+        "%30"
       ],
       "answer": 0,
-      "explanation": "Özette ulusal ölçekte güvenlik taramalarının başlatıldığı bildirildi.",
+      "explanation": "TCMB, politika faizini %36'da sabit tutma kararı aldı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cmd61pnldv58o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Faiz kararını alan kurulun adı nedir?",
+      "options": [
+        "Siirt Belediyesi",
+        "Ankara Valiliği",
+        "Enerji ve Tabii Kaynaklar Bakanlığı",
+        "Para Politikası Kurulu"
+      ],
+      "answer": 3,
+      "explanation": "Karar, Para Politikası Kurulu toplantısında alındı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cmd61pnldv58o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Trump, Erdoğan'ın pazartesi günü hangi şehre geleceğini söyledi?",
+      "options": [
+        "Ankara",
+        "Miami",
+        "Siirt",
+        "Mardin"
+      ],
+      "answer": 1,
+      "explanation": "Trump, Erdoğan'ın pazartesi günü Miami'ye geleceğini açıkladı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html"
+    },
+    {
+      "question": "Trump'a göre S-400'leri değerlendirmekte olan ülke hangisidir?",
+      "options": [
+        "ABD",
+        "Siirt",
+        "Türkiye",
+        "Irak"
+      ],
+      "answer": 3,
+      "explanation": "Trump, Irak'ın S-400'leri değerlendirdiğini duyduklarını söyledi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html"
+    },
+    {
+      "question": "Akkuyu Nükleer Güç Santrali'ne yüzde kaça kadar ortak alınabileceği belirtildi?",
+      "options": [
+        "Yüzde 36'ya kadar",
+        "Yüzde 25'e kadar",
+        "Yüzde 60'a kadar",
+        "Yüzde 49'a kadar"
+      ],
+      "answer": 3,
+      "explanation": "Bayraktar, santrale yüzde 49'a kadar ortak alınabileceğini bildirdi.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari-43408373"
+      "url": "https://www.hurriyet.com.tr/gundem/akkuyuda-kritik-asama-yuzde-49a-kadar-ortaklik-gundemde-43409882"
+    },
+    {
+      "question": "Akkuyu'da kısa süre içinde hangi aşamaya geçileceği belirtildi?",
+      "options": [
+        "Yakıt yükleme aşamasına",
+        "Faiz kararı aşamasına",
+        "Eğitime ara verme aşamasına",
+        "Göreve iade aşamasına"
+      ],
+      "answer": 0,
+      "explanation": "Birinci reaktörde kısa süre içinde yakıt yükleme aşamasına geçileceği belirtildi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/akkuyuda-kritik-asama-yuzde-49a-kadar-ortaklik-gundemde-43409882"
+    },
+    {
+      "question": "Ankara'da eğitime ara verilmesinin nedeni nedir?",
+      "options": [
+        "Faiz kararı",
+        "Yakıt yükleme çalışması",
+        "Belediye başkanlarının göreve iadesi",
+        "Yoğun kar yağışı, buzlanma ve don beklentisi"
+      ],
+      "answer": 3,
+      "explanation": "Yoğun kar yağışı, buzlanma ve don beklendiği için eğitime ara verildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/baskentte-olumsuz-hava-sartlari-nedeniyle-yarin-kent-genelinde-egitim-ogretime-ara-verildi/4154834"
+    },
+    {
+      "question": "Ankara'da eğitim öğretime hangi gün ara verildi?",
+      "options": [
+        "12 Aralık Cumartesi",
+        "13 Aralık Pazar",
+        "10 Aralık Perşembe",
+        "11 Aralık Cuma"
+      ],
+      "answer": 3,
+      "explanation": "Ankara'da 11 Aralık Cuma günü eğitim öğretime ara verildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/baskentte-olumsuz-hava-sartlari-nedeniyle-yarin-kent-genelinde-egitim-ogretime-ara-verildi/4154834"
     }
   ]
 }

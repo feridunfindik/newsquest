@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-11",
+  "news": {
+    "date": "2026-12-11",
+    "updated": "2026-12-11 02:42 TSİ",
+    "articles": [
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "10 Aralık 17:07",
+        "title": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi",
+        "summary": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş görevlerine iade edildi. İki başkan da daha önce görevlerinden uzaklaştırılmıştı. Kararla birlikte Mardin ve Siirt belediyelerinde seçilmiş başkanlar yeniden görevlerinin başına dönmüş oldu. Gelişme, yerel yönetimlerde kayyum uygulaması tartışmaları açısından da yakından izleniyor.",
+        "url": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf",
+        "source": "DW Türkçe"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "time": "10 Aralık 14:34",
+        "title": "Merkez Bankası politika faizini %36'da sabit tuttu",
+        "summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), Para Politikası Kurulu toplantısında politika faizini %36'da sabit tutma kararı aldı. Böylece yılın son faiz kararında oran değişmemiş oldu. Politika faizi, bankaların borçlanma maliyetini ve kredi faizlerini etkileyen temel oran olduğu için karar piyasalar ve kredi kullanacaklar tarafından yakından takip ediliyor.",
+        "url": "https://www.bbc.com/turkce/articles/cmd61pnldv58o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Türkçe",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/32f8/live/d5891d30-f367-11f1-a81a-1d642f18c4cc.jpg"
+      },
+      {
+        "cat": "🌍 Dünya",
+        "time": "10 Aralık 17:46",
+        "title": "Trump: Erdoğan pazartesi Miami'de olacak, kendisiyle görüşeceğim",
+        "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan'ın pazartesi günü Miami'ye geleceğini ve kendisiyle görüşeceğini açıkladı. Trump, \"Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım\" ifadelerini kullandı. Trump ayrıca Irak'ın S-400'leri değerlendirdiğini duyduklarını, konuyu konuşacaklarını ve muhtemelen bir hafta içinde sonucu öğreneceklerini söyledi.",
+        "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/erdogan-trump-aa-2490402.jpg"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "time": "11 Aralık 01:25",
+        "title": "Akkuyu'da kritik aşama: Yüzde 49'a kadar ortaklık gündemde",
+        "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Akkuyu Nükleer Güç Santrali'nde birinci reaktörün test aşamasında olduğunu ve kısa süre içinde yakıt yükleme aşamasına geçileceğini belirtti. Bayraktar, santrale yüzde 49'a kadar ortak alınabileceğini, ortağın özel sektör ya da kamu şirketi olabileceğini ve bu konuda Türkiye ile görüşmeler yürütüldüğünü bildirdi.",
+        "url": "https://www.hurriyet.com.tr/gundem/akkuyuda-kritik-asama-yuzde-49a-kadar-ortaklik-gundemde-43409882",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1b26d69a08a601f67d1572.jpg"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "time": "10 Aralık 18:48",
+        "title": "Ankara'da olumsuz hava şartları nedeniyle eğitime bir gün ara verildi",
+        "summary": "Ankara Valiliği, 11 Aralık Cuma günü sabah saatlerinden itibaren yoğun kar yağışı, buzlanma ve don beklendiği için kent genelinde eğitim öğretime bir gün ara verildiğini bildirdi. Karar resmi ve özel tüm eğitim kurumlarını, Kur'an kurslarını, kreş ve gündüz bakımevlerini kapsıyor. Bazı kamu çalışanları da aynı gün idari izinli sayılacak.",
+        "url": "https://www.aa.com.tr/tr/gundem/baskentte-olumsuz-hava-sartlari-nedeniyle-yarin-kent-genelinde-egitim-ogretime-ara-verildi/4154834",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_96db945a88d76c6ca003cb8095a96b32.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-11",
+    "generated": "2026-12-11 08:42 JST",
+    "questions": [
+      {
+        "question": "Görevine iade edilen Mardin Büyükşehir Belediye Başkanı kimdir?",
+        "options": [
+          "Sofya Alağaş",
+          "Donald Trump",
+          "Ahmet Türk",
+          "Alparslan Bayraktar"
+        ],
+        "answer": 2,
+        "explanation": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Sofya Alağaş hangi belediyenin başkanı olarak görevine iade edildi?",
+        "options": [
+          "Akkuyu Nükleer Güç Santrali",
+          "Mardin Büyükşehir Belediyesi",
+          "Siirt Belediyesi",
+          "Ankara Valiliği"
+        ],
+        "answer": 2,
+        "explanation": "Siirt Belediye Başkanı Sofya Alağaş görevine iade edildi.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Merkez Bankası politika faizini hangi oranda sabit tuttu?",
+        "options": [
+          "%36",
+          "%26",
+          "%40",
+          "%30"
+        ],
+        "answer": 0,
+        "explanation": "TCMB, politika faizini %36'da sabit tutma kararı aldı.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmd61pnldv58o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Faiz kararını alan kurulun adı nedir?",
+        "options": [
+          "Siirt Belediyesi",
+          "Ankara Valiliği",
+          "Enerji ve Tabii Kaynaklar Bakanlığı",
+          "Para Politikası Kurulu"
+        ],
+        "answer": 3,
+        "explanation": "Karar, Para Politikası Kurulu toplantısında alındı.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmd61pnldv58o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Trump, Erdoğan'ın pazartesi günü hangi şehre geleceğini söyledi?",
+        "options": [
+          "Ankara",
+          "Miami",
+          "Siirt",
+          "Mardin"
+        ],
+        "answer": 1,
+        "explanation": "Trump, Erdoğan'ın pazartesi günü Miami'ye geleceğini açıkladı.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html"
+      },
+      {
+        "question": "Trump'a göre S-400'leri değerlendirmekte olan ülke hangisidir?",
+        "options": [
+          "ABD",
+          "Siirt",
+          "Türkiye",
+          "Irak"
+        ],
+        "answer": 3,
+        "explanation": "Trump, Irak'ın S-400'leri değerlendirdiğini duyduklarını söyledi.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html"
+      },
+      {
+        "question": "Akkuyu Nükleer Güç Santrali'ne yüzde kaça kadar ortak alınabileceği belirtildi?",
+        "options": [
+          "Yüzde 36'ya kadar",
+          "Yüzde 25'e kadar",
+          "Yüzde 60'a kadar",
+          "Yüzde 49'a kadar"
+        ],
+        "answer": 3,
+        "explanation": "Bayraktar, santrale yüzde 49'a kadar ortak alınabileceğini bildirdi.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/akkuyuda-kritik-asama-yuzde-49a-kadar-ortaklik-gundemde-43409882"
+      },
+      {
+        "question": "Akkuyu'da kısa süre içinde hangi aşamaya geçileceği belirtildi?",
+        "options": [
+          "Yakıt yükleme aşamasına",
+          "Faiz kararı aşamasına",
+          "Eğitime ara verme aşamasına",
+          "Göreve iade aşamasına"
+        ],
+        "answer": 0,
+        "explanation": "Birinci reaktörde kısa süre içinde yakıt yükleme aşamasına geçileceği belirtildi.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/akkuyuda-kritik-asama-yuzde-49a-kadar-ortaklik-gundemde-43409882"
+      },
+      {
+        "question": "Ankara'da eğitime ara verilmesinin nedeni nedir?",
+        "options": [
+          "Faiz kararı",
+          "Yakıt yükleme çalışması",
+          "Belediye başkanlarının göreve iadesi",
+          "Yoğun kar yağışı, buzlanma ve don beklentisi"
+        ],
+        "answer": 3,
+        "explanation": "Yoğun kar yağışı, buzlanma ve don beklendiği için eğitime ara verildi.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/baskentte-olumsuz-hava-sartlari-nedeniyle-yarin-kent-genelinde-egitim-ogretime-ara-verildi/4154834"
+      },
+      {
+        "question": "Ankara'da eğitim öğretime hangi gün ara verildi?",
+        "options": [
+          "12 Aralık Cumartesi",
+          "13 Aralık Pazar",
+          "10 Aralık Perşembe",
+          "11 Aralık Cuma"
+        ],
+        "answer": 3,
+        "explanation": "Ankara'da 11 Aralık Cuma günü eğitim öğretime ara verildi.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/baskentte-olumsuz-hava-sartlari-nedeniyle-yarin-kent-genelinde-egitim-ogretime-ara-verildi/4154834"
+      }
+    ]
+  }
+}
