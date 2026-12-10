@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-11",
+  "news": {
+    "date": "2026-12-11",
+    "updated": "2026-12-11 07:41 JST",
+    "articles": [
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月10日 21:01",
+        "title": "【独自】安保関連費、5年間で80兆円超 31年度、GDP比3％程度に",
+        "summary": "政府は2027年度から5年間の防衛費と関連経費の総額を80兆円超とする調整に入りました。防衛費自体は60兆円台後半まで増やし、2031年度にはGDP（国内総生産）の3％程度を目指す見通しです。現在の計画は5年間で43兆円程度で、大きな増額になります。増税は当面見送る方針です。",
+        "url": "https://www.47news.jp/15361163.html",
+        "source": "47NEWS（共同通信）",
+        "img": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg"
+      },
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月11日 6:09",
+        "title": "ネタニヤフ首相が退陣　イスラエル、4年ぶり新政権発足",
+        "summary": "イスラエル国会は10日、アイゼンコット党首が率いる新連立政権の発足を承認し、ネタニヤフ首相が退陣しました。政権交代は2022年12月以来4年ぶりです。元軍参謀総長のアイゼンコット氏が新首相になりましたが、少数与党のため、安定した政権運営が課題です。",
+        "url": "https://news.jp/i/1503866869954838625",
+        "source": "NEWSjp（共同通信）",
+        "img": "https://img.jp.ekkowassets.com/c_fill,w_400,h_210,f_auto,g_faces,q_auto:eco/ch/images/1503871149095125033/origin_1.jpg"
+      },
+      {
+        "cat": "🚨 社会・事故",
+        "time": "12月11日 5:52",
+        "title": "【速報】全銀協の運営組織に不正アクセス　約8000人分の借り入れ情報など漏えいの恐れ",
+        "summary": "全国銀行協会は、運営する全国銀行個人信用情報センターのシステムが9日に不正アクセスを受け、約12万4000人分の氏名や住所などの個人情報が漏れた恐れがあると発表しました。うち約8000人分は借り入れ情報も含まれます。不審なメールや電話への注意を呼びかけています。",
+        "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html",
+        "source": "テレビ朝日 news",
+        "img": "https://news.tv-asahi.co.jp/articles_img/000554298_1200.jpg"
+      },
+      {
+        "cat": "🔬 テクノロジー・科学",
+        "time": "12月11日 7:11",
+        "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+        "summary": "アメリカのTIME誌は、2026年の「今年の人」にAI開発企業Anthropicのダリオ・アモデイCEOを選びました。2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾ります。特集では、AIの危険性を警告しながら開発競争を主導する姿にも注目しました。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003936/10014395/2048"
+      },
+      {
+        "cat": "⚽ スポーツ",
+        "time": "12月11日 7:23",
+        "title": "久保建英2G1A チーム救う大活躍",
+        "summary": "サッカーの久保建英選手は10日、ヨーロッパリーグのトレエンセ戦に先発し、2ゴール1アシストでソシエダを逆転勝利に導きました。チームは0-2と負けていましたが、後半28分からの3分間で2ゴールを決め、同41分にオスカールソン選手のゴールを助けました。試合は3-2でした。",
+        "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss",
+        "source": "Yahoo!ニュース（ゲキサカ）",
+        "img": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/706099682524d415205c5fe72e441c771d05cf091da92c5413fe5ba837e5f172.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-11",
+    "generated": "2026-12-11 07:42 JST",
+    "questions": [
+      {
+        "question": "政府が調整に入った、2027年度から5年間の防衛費と関連経費の総額はいくらですか？",
+        "options": [
+          "3％程度",
+          "80兆円超",
+          "43兆円程度",
+          "60兆円台後半"
+        ],
+        "answer": 1,
+        "explanation": "総額は80兆円超とする調整に入りました。",
+        "source": "47NEWS（共同通信）",
+        "url": "https://www.47news.jp/15361163.html"
+      },
+      {
+        "question": "2031年度に目指す防衛費の目安は、GDPの何％程度ですか？",
+        "options": [
+          "5％程度",
+          "80％程度",
+          "3％程度",
+          "43％程度"
+        ],
+        "answer": 2,
+        "explanation": "2031年度にはGDPの3％程度を目指す見通しです。",
+        "source": "47NEWS（共同通信）",
+        "url": "https://www.47news.jp/15361163.html"
+      },
+      {
+        "question": "イスラエルの新しい首相になったのは誰ですか？",
+        "options": [
+          "軍参謀総長",
+          "ネタニヤフ氏",
+          "アイゼンコット氏",
+          "ヤシャル氏"
+        ],
+        "answer": 2,
+        "explanation": "元軍参謀総長のアイゼンコット氏が新首相になりました。",
+        "source": "NEWSjp（共同通信）",
+        "url": "https://news.jp/i/1503866869954838625"
+      },
+      {
+        "question": "イスラエルの政権交代は何年ぶりですか？",
+        "options": [
+          "4年ぶり",
+          "3年ぶり",
+          "2年ぶり",
+          "10年ぶり"
+        ],
+        "answer": 0,
+        "explanation": "政権交代は2022年12月以来4年ぶりです。",
+        "source": "NEWSjp（共同通信）",
+        "url": "https://news.jp/i/1503866869954838625"
+      },
+      {
+        "question": "不正アクセスを受けたシステムを運営していたのはどこですか？",
+        "options": [
+          "全国銀行協会の記者会見場",
+          "テレビ朝日",
+          "全国銀行個人信用情報センター",
+          "メール会社"
+        ],
+        "answer": 2,
+        "explanation": "全国銀行個人信用情報センターのシステムが不正アクセスを受けました。",
+        "source": "テレビ朝日 news",
+        "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html"
+      },
+      {
+        "question": "借り入れ情報も漏れた恐れがあるのは、約何人分ですか？",
+        "options": [
+          "約9人分",
+          "約8000人分",
+          "約800人分",
+          "約12万4000人分"
+        ],
+        "answer": 1,
+        "explanation": "うち約8000人分は借り入れ情報も含まれます。",
+        "source": "テレビ朝日 news",
+        "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html"
+      },
+      {
+        "question": "TIME誌の2026年の「今年の人」に選ばれたのは誰ですか？",
+        "options": [
+          "TIME誌の編集者",
+          "Anthropicの利用者",
+          "AIの設計者たち全員",
+          "ダリオ・アモデイCEO"
+        ],
+        "answer": 3,
+        "explanation": "Anthropicのダリオ・アモデイCEOが選ばれました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+      },
+      {
+        "question": "アモデイCEOがTIME誌の表紙を飾るのは何年連続ですか？",
+        "options": [
+          "3年連続",
+          "1年目",
+          "2年連続",
+          "2026年連続"
+        ],
+        "answer": 2,
+        "explanation": "2025年にも選ばれており、2年連続で表紙を飾ります。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+      },
+      {
+        "question": "久保建英選手はトレエンセ戦で何ゴール決めましたか？",
+        "options": [
+          "1ゴール",
+          "0ゴール",
+          "2ゴール",
+          "3ゴール"
+        ],
+        "answer": 2,
+        "explanation": "久保選手は2ゴール1アシストで逆転勝利に導きました。",
+        "source": "Yahoo!ニュース（ゲキサカ）",
+        "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss"
+      },
+      {
+        "question": "ソシエダ対トレエンセの試合結果はどうなりましたか？",
+        "options": [
+          "3-2でソシエダの逆転勝利",
+          "2-2で引き分け",
+          "0-2で負け",
+          "3-0でソシエダの勝利"
+        ],
+        "answer": 0,
+        "explanation": "試合は3-2で、ソシエダが逆転勝利しました。",
+        "source": "Yahoo!ニュース（ゲキサカ）",
+        "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss"
+      }
+    ]
+  }
+}

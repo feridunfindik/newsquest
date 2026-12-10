@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10 07:16 JST",
+  "date": "2026-12-11",
+  "generated": "2026-12-11 07:42 JST",
   "questions": [
     {
-      "question": "FRBは政策金利を何％引き上げることを決めましたか。",
+      "question": "政府が調整に入った、2027年度から5年間の防衛費と関連経費の総額はいくらですか？",
       "options": [
-        "引き上げず据え置き",
-        "0.5％",
-        "1％",
-        "0.25％"
-      ],
-      "answer": 3,
-      "explanation": "FRBは政策金利を0.25％引き上げ、上限を4.25％とすることを決めました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3146676?display=1"
-    },
-    {
-      "question": "FRBは来年、何回の利上げを見込んでいますか。",
-      "options": [
-        "2回",
-        "0回",
-        "4回",
-        "1回"
-      ],
-      "answer": 0,
-      "explanation": "FRBは来年も2回の利上げを見込んでいます。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3146676?display=1"
-    },
-    {
-      "question": "北朝鮮が発射したものの落下地点はどこだったということです。",
-      "options": [
-        "日本のEEZ（排他的経済水域）の内側",
-        "日本の本土",
-        "日本のEEZ（排他的経済水域）の外",
-        "韓国国内"
-      ],
-      "answer": 2,
-      "explanation": "落下地点は日本のEEZ（排他的経済水域）の外だったということです。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1168347"
-    },
-    {
-      "question": "韓国軍によると、短距離弾道ミサイル数発はどこからどこに向けて発射されましたか。",
-      "options": [
-        "平壌一帯から太平洋に向けて",
-        "平壌一帯から日本海に向けて",
-        "韓国から日本海に向けて",
-        "日本海から平壌一帯に向けて"
+        "3％程度",
+        "80兆円超",
+        "43兆円程度",
+        "60兆円台後半"
       ],
       "answer": 1,
-      "explanation": "韓国軍は、平壌一帯から日本海に向けて短距離弾道ミサイル数発が発射されたとしています。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1168347"
+      "explanation": "総額は80兆円超とする調整に入りました。",
+      "source": "47NEWS（共同通信）",
+      "url": "https://www.47news.jp/15361163.html"
     },
     {
-      "question": "原案では、非核三原則をどうするとしていますか。",
+      "question": "2031年度に目指す防衛費の目安は、GDPの何％程度ですか？",
       "options": [
-        "記述をすべて削除する",
-        "廃止する",
-        "来年に決める",
-        "政策上の方針として堅持する"
-      ],
-      "answer": 3,
-      "explanation": "三原則を政策上の方針として堅持するとしています。",
-      "source": "共同通信（山形新聞）",
-      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026120901001706"
-    },
-    {
-      "question": "国民の生命や財産、日本の領域を守れない緊急事態では、どうすると明記しますか。",
-      "options": [
-        "何も説明しない",
-        "国民投票で決める",
-        "自動的に認める",
-        "政府が厳正に決断して国民に説明する"
-      ],
-      "answer": 3,
-      "explanation": "緊急事態では、政府が厳正に決断して国民に説明すると明記します。",
-      "source": "共同通信（山形新聞）",
-      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026120901001706"
-    },
-    {
-      "question": "浜岡原発のデータ不正について、法令違反の深刻度はどう評価されましたか。",
-      "options": [
-        "4段階で2番目に高い",
-        "評価されなかった",
-        "4段階で最も低い",
-        "4段階で最も高い「重大な事態」"
-      ],
-      "answer": 3,
-      "explanation": "法令違反の深刻度が4段階で最も高い「重大な事態」にあたるとの評価が示されました。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/society/e33b3814eb114b6493d49a3076a30a94"
-    },
-    {
-      "question": "追加検査は、何時間を目安に行う方針ですか。",
-      "options": [
-        "100時間から200時間",
-        "10時間から20時間",
-        "1000時間から2000時間",
-        "1万時間以上"
+        "5％程度",
+        "80％程度",
+        "3％程度",
+        "43％程度"
       ],
       "answer": 2,
-      "explanation": "1000時間から2000時間を目安とする追加検査を行う方針です。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/society/e33b3814eb114b6493d49a3076a30a94"
+      "explanation": "2031年度にはGDPの3％程度を目指す見通しです。",
+      "source": "47NEWS（共同通信）",
+      "url": "https://www.47news.jp/15361163.html"
     },
     {
-      "question": "俳優の北村総一朗さんは何歳で亡くなりましたか。",
+      "question": "イスラエルの新しい首相になったのは誰ですか？",
       "options": [
-        "85歳",
-        "81歳",
-        "97歳",
-        "91歳"
-      ],
-      "answer": 3,
-      "explanation": "北村総一朗さんは91歳で亡くなっていたことが分かりました。",
-      "source": "映画ナタリー",
-      "url": "https://natalie.mu/eiga/news/702034"
-    },
-    {
-      "question": "北村総一朗さんが「踊る大捜査線」シリーズで演じたのは、どの役ですか。",
-      "options": [
-        "斉藤暁さん",
-        "小野武彦さん",
-        "湾岸署の神田総一朗署長",
-        "高知県の知事"
+        "軍参謀総長",
+        "ネタニヤフ氏",
+        "アイゼンコット氏",
+        "ヤシャル氏"
       ],
       "answer": 2,
-      "explanation": "北村総一朗さんは湾岸署の神田総一朗署長を演じました。",
-      "source": "映画ナタリー",
-      "url": "https://natalie.mu/eiga/news/702034"
+      "explanation": "元軍参謀総長のアイゼンコット氏が新首相になりました。",
+      "source": "NEWSjp（共同通信）",
+      "url": "https://news.jp/i/1503866869954838625"
+    },
+    {
+      "question": "イスラエルの政権交代は何年ぶりですか？",
+      "options": [
+        "4年ぶり",
+        "3年ぶり",
+        "2年ぶり",
+        "10年ぶり"
+      ],
+      "answer": 0,
+      "explanation": "政権交代は2022年12月以来4年ぶりです。",
+      "source": "NEWSjp（共同通信）",
+      "url": "https://news.jp/i/1503866869954838625"
+    },
+    {
+      "question": "不正アクセスを受けたシステムを運営していたのはどこですか？",
+      "options": [
+        "全国銀行協会の記者会見場",
+        "テレビ朝日",
+        "全国銀行個人信用情報センター",
+        "メール会社"
+      ],
+      "answer": 2,
+      "explanation": "全国銀行個人信用情報センターのシステムが不正アクセスを受けました。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html"
+    },
+    {
+      "question": "借り入れ情報も漏れた恐れがあるのは、約何人分ですか？",
+      "options": [
+        "約9人分",
+        "約8000人分",
+        "約800人分",
+        "約12万4000人分"
+      ],
+      "answer": 1,
+      "explanation": "うち約8000人分は借り入れ情報も含まれます。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html"
+    },
+    {
+      "question": "TIME誌の2026年の「今年の人」に選ばれたのは誰ですか？",
+      "options": [
+        "TIME誌の編集者",
+        "Anthropicの利用者",
+        "AIの設計者たち全員",
+        "ダリオ・アモデイCEO"
+      ],
+      "answer": 3,
+      "explanation": "Anthropicのダリオ・アモデイCEOが選ばれました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+    },
+    {
+      "question": "アモデイCEOがTIME誌の表紙を飾るのは何年連続ですか？",
+      "options": [
+        "3年連続",
+        "1年目",
+        "2年連続",
+        "2026年連続"
+      ],
+      "answer": 2,
+      "explanation": "2025年にも選ばれており、2年連続で表紙を飾ります。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+    },
+    {
+      "question": "久保建英選手はトレエンセ戦で何ゴール決めましたか？",
+      "options": [
+        "1ゴール",
+        "0ゴール",
+        "2ゴール",
+        "3ゴール"
+      ],
+      "answer": 2,
+      "explanation": "久保選手は2ゴール1アシストで逆転勝利に導きました。",
+      "source": "Yahoo!ニュース（ゲキサカ）",
+      "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss"
+    },
+    {
+      "question": "ソシエダ対トレエンセの試合結果はどうなりましたか？",
+      "options": [
+        "3-2でソシエダの逆転勝利",
+        "2-2で引き分け",
+        "0-2で負け",
+        "3-0でソシエダの勝利"
+      ],
+      "answer": 0,
+      "explanation": "試合は3-2で、ソシエダが逆転勝利しました。",
+      "source": "Yahoo!ニュース（ゲキサカ）",
+      "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss"
     }
   ]
 }
