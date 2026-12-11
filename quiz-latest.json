@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-11",
-  "generated": "2026-12-11 07:42 JST",
+  "date": "2026-12-12",
+  "generated": "2026-12-12 07:43 JST",
   "questions": [
     {
-      "question": "政府が調整に入った、2027年度から5年間の防衛費と関連経費の総額はいくらですか？",
+      "question": "来年度からの5年間の防衛費は、およそいくらとする方針ですか？",
       "options": [
-        "3％程度",
-        "80兆円超",
         "43兆円程度",
-        "60兆円台後半"
-      ],
-      "answer": 1,
-      "explanation": "総額は80兆円超とする調整に入りました。",
-      "source": "47NEWS（共同通信）",
-      "url": "https://www.47news.jp/15361163.html"
-    },
-    {
-      "question": "2031年度に目指す防衛費の目安は、GDPの何％程度ですか？",
-      "options": [
-        "5％程度",
-        "80％程度",
-        "3％程度",
-        "43％程度"
-      ],
-      "answer": 2,
-      "explanation": "2031年度にはGDPの3％程度を目指す見通しです。",
-      "source": "47NEWS（共同通信）",
-      "url": "https://www.47news.jp/15361163.html"
-    },
-    {
-      "question": "イスラエルの新しい首相になったのは誰ですか？",
-      "options": [
-        "軍参謀総長",
-        "ネタニヤフ氏",
-        "アイゼンコット氏",
-        "ヤシャル氏"
-      ],
-      "answer": 2,
-      "explanation": "元軍参謀総長のアイゼンコット氏が新首相になりました。",
-      "source": "NEWSjp（共同通信）",
-      "url": "https://news.jp/i/1503866869954838625"
-    },
-    {
-      "question": "イスラエルの政権交代は何年ぶりですか？",
-      "options": [
-        "4年ぶり",
-        "3年ぶり",
-        "2年ぶり",
-        "10年ぶり"
-      ],
-      "answer": 0,
-      "explanation": "政権交代は2022年12月以来4年ぶりです。",
-      "source": "NEWSjp（共同通信）",
-      "url": "https://news.jp/i/1503866869954838625"
-    },
-    {
-      "question": "不正アクセスを受けたシステムを運営していたのはどこですか？",
-      "options": [
-        "全国銀行協会の記者会見場",
-        "テレビ朝日",
-        "全国銀行個人信用情報センター",
-        "メール会社"
-      ],
-      "answer": 2,
-      "explanation": "全国銀行個人信用情報センターのシステムが不正アクセスを受けました。",
-      "source": "テレビ朝日 news",
-      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html"
-    },
-    {
-      "question": "借り入れ情報も漏れた恐れがあるのは、約何人分ですか？",
-      "options": [
-        "約9人分",
-        "約8000人分",
-        "約800人分",
-        "約12万4000人分"
-      ],
-      "answer": 1,
-      "explanation": "うち約8000人分は借り入れ情報も含まれます。",
-      "source": "テレビ朝日 news",
-      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554298.html"
-    },
-    {
-      "question": "TIME誌の2026年の「今年の人」に選ばれたのは誰ですか？",
-      "options": [
-        "TIME誌の編集者",
-        "Anthropicの利用者",
-        "AIの設計者たち全員",
-        "ダリオ・アモデイCEO"
+        "20兆円程度",
+        "90兆円程度",
+        "66兆3000億円程度"
       ],
       "answer": 3,
-      "explanation": "Anthropicのダリオ・アモデイCEOが選ばれました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+      "explanation": "来年度からの5年間の防衛費を66兆3000億円程度とする方針が表明されました。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193"
     },
     {
-      "question": "アモデイCEOがTIME誌の表紙を飾るのは何年連続ですか？",
+      "question": "安全保障関連の経費をあわせた総額は、2031年度にGDPのおよそ何％とする方針ですか？",
       "options": [
-        "3年連続",
-        "1年目",
-        "2年連続",
-        "2026年連続"
+        "およそ1％",
+        "およそ3％",
+        "およそ5％",
+        "およそ10％"
+      ],
+      "answer": 1,
+      "explanation": "総額は2031年度に国内総生産（GDP）のおよそ3％とする方針です。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193"
+    },
+    {
+      "question": "食料品の消費税を下げる法案は、参議院の特別委員会でどうなりましたか？",
+      "options": [
+        "可決されました",
+        "審議が始まりませんでした",
+        "否決されました",
+        "取り下げられました"
       ],
       "answer": 2,
-      "explanation": "2025年にも選ばれており、2年連続で表紙を飾ります。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+      "explanation": "法案は参議院の特別委員会で野党の反対多数により否決されました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDB3SXXVDBUTFK00WM.html?ref=rss"
     },
     {
-      "question": "久保建英選手はトレエンセ戦で何ゴール決めましたか？",
+      "question": "法案では、食料品の消費税率を何％から何％に下げることが柱ですか？",
       "options": [
-        "1ゴール",
-        "0ゴール",
-        "2ゴール",
-        "3ゴール"
+        "5％から1％",
+        "10％から5％",
+        "8％から1％",
+        "8％から5％"
       ],
       "answer": 2,
-      "explanation": "久保選手は2ゴール1アシストで逆転勝利に導きました。",
-      "source": "Yahoo!ニュース（ゲキサカ）",
-      "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss"
+      "explanation": "2027年4月から2年間、食料品の消費税率を8％から1％に下げることが柱です。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDB3SXXVDBUTFK00WM.html?ref=rss"
     },
     {
-      "question": "ソシエダ対トレエンセの試合結果はどうなりましたか？",
+      "question": "13日から14日にかけて、警報級の大雨となるおそれがあるのはどこなどですか？",
       "options": [
-        "3-2でソシエダの逆転勝利",
-        "2-2で引き分け",
-        "0-2で負け",
-        "3-0でソシエダの勝利"
+        "近畿や中国",
+        "北海道や東北",
+        "沖縄や九州",
+        "九州や関東"
+      ],
+      "answer": 3,
+      "explanation": "前線や低気圧が進み、九州や関東などで警報級の大雨となるおそれがあります。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/weather/2bc7525ee36d487286cf9408b8d4429c"
+    },
+    {
+      "question": "14日の東京都心の最高気温は、何℃と予想されていますか？",
+      "options": [
+        "15℃",
+        "8℃",
+        "2℃",
+        "13℃"
+      ],
+      "answer": 1,
+      "explanation": "14日の最高気温は東京都心で8℃と予想され、真冬並みの寒さとなりそうです。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/weather/2bc7525ee36d487286cf9408b8d4429c"
+    },
+    {
+      "question": "楽天証券で漏えいした顧客情報は、合計およそ何件ですか？",
+      "options": [
+        "約1198万件",
+        "約271万件",
+        "約1639万件",
+        "約441万件"
+      ],
+      "answer": 2,
+      "explanation": "漏えいは合計約1639万件でした。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
+    },
+    {
+      "question": "楽天証券は対象の約271万件に、1人いくら相当のお詫び金を支払うと発表しましたか？",
+      "options": [
+        "1万円相当",
+        "2000円相当",
+        "5000円相当",
+        "500円相当"
+      ],
+      "answer": 1,
+      "explanation": "対象には1人2000円相当のお詫び金を支払うと発表しました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
+    },
+    {
+      "question": "なでしこジャパンは、女子ワールドカップの1次リーグで何組に入りましたか？",
+      "options": [
+        "D組",
+        "G組",
+        "H組",
+        "A組"
+      ],
+      "answer": 1,
+      "explanation": "なでしこジャパンはオランダ、メキシコ、アルジェリアとともに1次リーグG組に入りました。",
+      "source": "NEWSjp（共同通信）",
+      "url": "https://news.jp/i/1504232561369923897"
+    },
+    {
+      "question": "なでしこジャパンと同組になった国は、オランダ、メキシコと、もう1つはどこですか？",
+      "options": [
+        "アルジェリア",
+        "アメリカ",
+        "ドイツ",
+        "ブラジル"
       ],
       "answer": 0,
-      "explanation": "試合は3-2で、ソシエダが逆転勝利しました。",
-      "source": "Yahoo!ニュース（ゲキサカ）",
-      "url": "https://news.yahoo.co.jp/pickup/6605785?source=rss"
+      "explanation": "同組はオランダ、メキシコ、アルジェリアです。",
+      "source": "NEWSjp（共同通信）",
+      "url": "https://news.jp/i/1504232561369923897"
     }
   ]
 }
