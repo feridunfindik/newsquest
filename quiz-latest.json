@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-12",
-  "generated": "2026-12-12 07:43 JST",
+  "date": "2026-12-13",
+  "generated": "2026-12-13 07:43 JST",
   "questions": [
     {
-      "question": "来年度からの5年間の防衛費は、およそいくらとする方針ですか？",
+      "question": "高市早苗首相が13日から17日の日程で訪問するのはどこですか。",
       "options": [
-        "43兆円程度",
-        "20兆円程度",
-        "90兆円程度",
-        "66兆3000億円程度"
+        "イギリスのロンドン",
+        "カナダのトロント",
+        "アメリカ北部のニューヨーク",
+        "アメリカ南部のマイアミ"
       ],
       "answer": 3,
-      "explanation": "来年度からの5年間の防衛費を66兆3000億円程度とする方針が表明されました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193"
+      "explanation": "高市早苗首相は、13日から17日の日程でアメリカ南部のマイアミを訪問します。",
+      "source": "47NEWS（共同通信）",
+      "url": "https://www.47news.jp/15369871.html"
     },
     {
-      "question": "安全保障関連の経費をあわせた総額は、2031年度にGDPのおよそ何％とする方針ですか？",
+      "question": "高市首相がマイアミで出席するのは何ですか。",
       "options": [
-        "およそ1％",
-        "およそ3％",
-        "およそ5％",
-        "およそ10％"
-      ],
-      "answer": 1,
-      "explanation": "総額は2031年度に国内総生産（GDP）のおよそ3％とする方針です。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193"
-    },
-    {
-      "question": "食料品の消費税を下げる法案は、参議院の特別委員会でどうなりましたか？",
-      "options": [
-        "可決されました",
-        "審議が始まりませんでした",
-        "否決されました",
-        "取り下げられました"
-      ],
-      "answer": 2,
-      "explanation": "法案は参議院の特別委員会で野党の反対多数により否決されました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDB3SXXVDBUTFK00WM.html?ref=rss"
-    },
-    {
-      "question": "法案では、食料品の消費税率を何％から何％に下げることが柱ですか？",
-      "options": [
-        "5％から1％",
-        "10％から5％",
-        "8％から1％",
-        "8％から5％"
-      ],
-      "answer": 2,
-      "explanation": "2027年4月から2年間、食料品の消費税率を8％から1％に下げることが柱です。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDB3SXXVDBUTFK00WM.html?ref=rss"
-    },
-    {
-      "question": "13日から14日にかけて、警報級の大雨となるおそれがあるのはどこなどですか？",
-      "options": [
-        "近畿や中国",
-        "北海道や東北",
-        "沖縄や九州",
-        "九州や関東"
-      ],
-      "answer": 3,
-      "explanation": "前線や低気圧が進み、九州や関東などで警報級の大雨となるおそれがあります。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/weather/2bc7525ee36d487286cf9408b8d4429c"
-    },
-    {
-      "question": "14日の東京都心の最高気温は、何℃と予想されていますか？",
-      "options": [
-        "15℃",
-        "8℃",
-        "2℃",
-        "13℃"
-      ],
-      "answer": 1,
-      "explanation": "14日の最高気温は東京都心で8℃と予想され、真冬並みの寒さとなりそうです。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/weather/2bc7525ee36d487286cf9408b8d4429c"
-    },
-    {
-      "question": "楽天証券で漏えいした顧客情報は、合計およそ何件ですか？",
-      "options": [
-        "約1198万件",
-        "約271万件",
-        "約1639万件",
-        "約441万件"
-      ],
-      "answer": 2,
-      "explanation": "漏えいは合計約1639万件でした。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
-    },
-    {
-      "question": "楽天証券は対象の約271万件に、1人いくら相当のお詫び金を支払うと発表しましたか？",
-      "options": [
-        "1万円相当",
-        "2000円相当",
-        "5000円相当",
-        "500円相当"
-      ],
-      "answer": 1,
-      "explanation": "対象には1人2000円相当のお詫び金を支払うと発表しました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
-    },
-    {
-      "question": "なでしこジャパンは、女子ワールドカップの1次リーグで何組に入りましたか？",
-      "options": [
-        "D組",
-        "G組",
-        "H組",
-        "A組"
-      ],
-      "answer": 1,
-      "explanation": "なでしこジャパンはオランダ、メキシコ、アルジェリアとともに1次リーグG組に入りました。",
-      "source": "NEWSjp（共同通信）",
-      "url": "https://news.jp/i/1504232561369923897"
-    },
-    {
-      "question": "なでしこジャパンと同組になった国は、オランダ、メキシコと、もう1つはどこですか？",
-      "options": [
-        "アルジェリア",
-        "アメリカ",
-        "ドイツ",
-        "ブラジル"
+        "20カ国・地域首脳会議（G20サミット）",
+        "国連総会",
+        "オリンピックの開会式",
+        "世界経済フォーラム"
       ],
       "answer": 0,
-      "explanation": "同組はオランダ、メキシコ、アルジェリアです。",
-      "source": "NEWSjp（共同通信）",
-      "url": "https://news.jp/i/1504232561369923897"
+      "explanation": "高市首相は20カ国・地域首脳会議（G20サミット）に出席するためマイアミを訪問します。",
+      "source": "47NEWS（共同通信）",
+      "url": "https://www.47news.jp/15369871.html"
+    },
+    {
+      "question": "今夜、雷を伴う激しい雨となり警報級の大雨の可能性があるのはどこですか。",
+      "options": [
+        "東京都と神奈川県",
+        "宮崎県や鹿児島県",
+        "北海道と青森県",
+        "沖縄県"
+      ],
+      "answer": 1,
+      "explanation": "今夜は宮崎県や鹿児島県で雷を伴う激しい雨となり、警報級の大雨の可能性があります。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html"
+    },
+    {
+      "question": "14日朝に雨のピークとなる見込みの地域はどこですか。",
+      "options": [
+        "九州北部だけ",
+        "東北北部だけ",
+        "北海道だけ",
+        "近畿や東海、関東"
+      ],
+      "answer": 3,
+      "explanation": "14日朝は近畿や東海、関東で雨のピークとなる見込みです。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html"
+    },
+    {
+      "question": "セルビアで大規模な爆発が起きたのはどのような工場ですか。",
+      "options": [
+        "自動車工場",
+        "爆薬製造工場",
+        "食品工場",
+        "製薬工場"
+      ],
+      "answer": 1,
+      "explanation": "爆発が起きたのは、セルビアの首都ベオグラード近郊にある爆薬製造工場です。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss"
+    },
+    {
+      "question": "この爆発で負傷したとみられる人は何人以上ですか。",
+      "options": [
+        "17人以上",
+        "77人以上",
+        "170人以上",
+        "1770人以上"
+      ],
+      "answer": 3,
+      "explanation": "少なくとも11人が死亡し、1770人以上が負傷したとみられます。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss"
+    },
+    {
+      "question": "グランプリファイナル女子で初優勝したのは誰ですか。",
+      "options": [
+        "浅田真央選手",
+        "千葉百音選手",
+        "島田麻央選手",
+        "中井亜美選手"
+      ],
+      "answer": 2,
+      "explanation": "18歳の島田麻央選手が合計247.42点の日本歴代最高得点で初優勝しました。",
+      "source": "Yahoo!ニュース（THE DIGEST）",
+      "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31"
+    },
+    {
+      "question": "日本勢の表彰台独占について、正しいのはどれですか。",
+      "options": [
+        "日本勢は表彰台に1人だけ入った",
+        "銅メダルは中井亜美選手だった",
+        "日本勢が初めて表彰台を独占した",
+        "銀メダルは千葉百音選手だった"
+      ],
+      "answer": 2,
+      "explanation": "中井亜美選手が銀メダル、千葉百音選手が銅メダルとなり、日本勢が初めて表彰台を独占しました。",
+      "source": "Yahoo!ニュース（THE DIGEST）",
+      "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31"
+    },
+    {
+      "question": "米OpenAIが発表した最上位AIモデルの名前は何ですか。",
+      "options": [
+        "GPT-6.3 Astra",
+        "GPT-7 Astra",
+        "GPT-5 Astra",
+        "GPT-6.2 Astra"
+      ],
+      "answer": 0,
+      "explanation": "米OpenAIは11日、最上位AIモデル「GPT-6.3 Astra」を発表しました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+    },
+    {
+      "question": "「GPT-6.3 Astra」が新たに直接理解できるようになったのは何ですか。",
+      "options": [
+        "夢と感情",
+        "天気と地震",
+        "動画や音声",
+        "味とにおい"
+      ],
+      "answer": 2,
+      "explanation": "動画や音声を直接理解できるようになり、話し方の変化や細かな動きも把握できるということです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
     }
   ]
 }

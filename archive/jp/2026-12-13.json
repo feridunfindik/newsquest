@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-13",
+  "news": {
+    "date": "2026-12-13",
+    "updated": "2026-12-13 07:42 JST",
+    "articles": [
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月12日 17:26",
+        "title": "首相13日からG20出席で訪米　トランプ氏と対話模索",
+        "summary": "高市早苗首相は、20カ国・地域首脳会議（G20サミット）に出席するため、13日から17日の日程でアメリカ南部のマイアミを訪問します。滞在中はトランプ大統領との会談の機会を探り、米中首脳会談が見込まれる中、中国への認識をすり合わせたい考えです。今年最後の国際会議となる見通しです。",
+        "url": "https://www.47news.jp/15369871.html",
+        "source": "47NEWS（共同通信）",
+        "img": "https://img.cf.47news.jp/public/photo/f73fb3930ccb52f877f107658ac96ed3/photo.jpg"
+      },
+      {
+        "cat": "🌦️ 天気・防災",
+        "time": "12月13日 7:21",
+        "title": "今日13日夜は九州で激しい雨　明日14日の朝は近畿や東海、関東で雨が強まる",
+        "summary": "13日から14日にかけて、前線を伴った低気圧が九州から関東の南岸を進み、太平洋側で雨が強まる所がありそうです。今夜は宮崎県や鹿児島県で雷を伴う激しい雨となり、警報級の大雨の可能性があります。14日朝は近畿や東海、関東で雨のピークとなる見込みです。",
+        "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html",
+        "source": "日本気象協会 tenki.jp",
+        "img": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/416/41622/main/20261213070117/large.jpg"
+      },
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月13日 5:44",
+        "title": "セルビアの爆薬製造工場で大規模爆発　死傷者1700人以上",
+        "summary": "セルビアの首都ベオグラード近郊にある爆薬製造工場で12日午前3時半ごろ、大規模な爆発が起きました。少なくとも11人が死亡し、1770人以上が負傷したとみられます。工場のあるバリチでは約6千人に避難命令が出され、当局が爆発の原因を調べています。",
+        "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss",
+        "source": "朝日新聞"
+      },
+      {
+        "cat": "⚽ スポーツ",
+        "time": "12月12日 21:21",
+        "title": "島田麻央がGPファイナル初出場初V　日本勢初の表彰台独占",
+        "summary": "フィギュアスケートのグランプリファイナル女子フリーが12日、中国・重慶で行われ、18歳の島田麻央選手が合計247.42点の日本歴代最高得点で初優勝しました。中井亜美選手が銀メダル、千葉百音選手が銅メダルとなり、日本勢が初めて表彰台を独占しました。",
+        "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31",
+        "source": "Yahoo!ニュース（THE DIGEST）",
+        "img": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00123896-thedigest-000-9-view.jpg?exp=10800"
+      },
+      {
+        "cat": "🛡️ テクノロジー・科学",
+        "time": "12月12日 9:26",
+        "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+        "summary": "米OpenAIは11日、最上位AIモデル「GPT-6.3 Astra」を発表しました。動画や音声を直接理解できるようになり、話し方の変化や細かな動きも把握できるということです。標準速度では、同じ料金の枠内で前のモデル「GPT-6.2 Astra」の約3倍使えるとしています。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-13",
+    "generated": "2026-12-13 07:43 JST",
+    "questions": [
+      {
+        "question": "高市早苗首相が13日から17日の日程で訪問するのはどこですか。",
+        "options": [
+          "イギリスのロンドン",
+          "カナダのトロント",
+          "アメリカ北部のニューヨーク",
+          "アメリカ南部のマイアミ"
+        ],
+        "answer": 3,
+        "explanation": "高市早苗首相は、13日から17日の日程でアメリカ南部のマイアミを訪問します。",
+        "source": "47NEWS（共同通信）",
+        "url": "https://www.47news.jp/15369871.html"
+      },
+      {
+        "question": "高市首相がマイアミで出席するのは何ですか。",
+        "options": [
+          "20カ国・地域首脳会議（G20サミット）",
+          "国連総会",
+          "オリンピックの開会式",
+          "世界経済フォーラム"
+        ],
+        "answer": 0,
+        "explanation": "高市首相は20カ国・地域首脳会議（G20サミット）に出席するためマイアミを訪問します。",
+        "source": "47NEWS（共同通信）",
+        "url": "https://www.47news.jp/15369871.html"
+      },
+      {
+        "question": "今夜、雷を伴う激しい雨となり警報級の大雨の可能性があるのはどこですか。",
+        "options": [
+          "東京都と神奈川県",
+          "宮崎県や鹿児島県",
+          "北海道と青森県",
+          "沖縄県"
+        ],
+        "answer": 1,
+        "explanation": "今夜は宮崎県や鹿児島県で雷を伴う激しい雨となり、警報級の大雨の可能性があります。",
+        "source": "日本気象協会 tenki.jp",
+        "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html"
+      },
+      {
+        "question": "14日朝に雨のピークとなる見込みの地域はどこですか。",
+        "options": [
+          "九州北部だけ",
+          "東北北部だけ",
+          "北海道だけ",
+          "近畿や東海、関東"
+        ],
+        "answer": 3,
+        "explanation": "14日朝は近畿や東海、関東で雨のピークとなる見込みです。",
+        "source": "日本気象協会 tenki.jp",
+        "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html"
+      },
+      {
+        "question": "セルビアで大規模な爆発が起きたのはどのような工場ですか。",
+        "options": [
+          "自動車工場",
+          "爆薬製造工場",
+          "食品工場",
+          "製薬工場"
+        ],
+        "answer": 1,
+        "explanation": "爆発が起きたのは、セルビアの首都ベオグラード近郊にある爆薬製造工場です。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss"
+      },
+      {
+        "question": "この爆発で負傷したとみられる人は何人以上ですか。",
+        "options": [
+          "17人以上",
+          "77人以上",
+          "170人以上",
+          "1770人以上"
+        ],
+        "answer": 3,
+        "explanation": "少なくとも11人が死亡し、1770人以上が負傷したとみられます。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss"
+      },
+      {
+        "question": "グランプリファイナル女子で初優勝したのは誰ですか。",
+        "options": [
+          "浅田真央選手",
+          "千葉百音選手",
+          "島田麻央選手",
+          "中井亜美選手"
+        ],
+        "answer": 2,
+        "explanation": "18歳の島田麻央選手が合計247.42点の日本歴代最高得点で初優勝しました。",
+        "source": "Yahoo!ニュース（THE DIGEST）",
+        "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31"
+      },
+      {
+        "question": "日本勢の表彰台独占について、正しいのはどれですか。",
+        "options": [
+          "日本勢は表彰台に1人だけ入った",
+          "銅メダルは中井亜美選手だった",
+          "日本勢が初めて表彰台を独占した",
+          "銀メダルは千葉百音選手だった"
+        ],
+        "answer": 2,
+        "explanation": "中井亜美選手が銀メダル、千葉百音選手が銅メダルとなり、日本勢が初めて表彰台を独占しました。",
+        "source": "Yahoo!ニュース（THE DIGEST）",
+        "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31"
+      },
+      {
+        "question": "米OpenAIが発表した最上位AIモデルの名前は何ですか。",
+        "options": [
+          "GPT-6.3 Astra",
+          "GPT-7 Astra",
+          "GPT-5 Astra",
+          "GPT-6.2 Astra"
+        ],
+        "answer": 0,
+        "explanation": "米OpenAIは11日、最上位AIモデル「GPT-6.3 Astra」を発表しました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+      },
+      {
+        "question": "「GPT-6.3 Astra」が新たに直接理解できるようになったのは何ですか。",
+        "options": [
+          "夢と感情",
+          "天気と地震",
+          "動画や音声",
+          "味とにおい"
+        ],
+        "answer": 2,
+        "explanation": "動画や音声を直接理解できるようになり、話し方の変化や細かな動きも把握できるということです。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+      }
+    ]
+  }
+}
