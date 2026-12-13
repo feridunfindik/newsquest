@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13 07:43 JST",
+  "date": "2026-12-14",
+  "generated": "2026-12-14 07:27 JST",
   "questions": [
     {
-      "question": "高市早苗首相が13日から17日の日程で訪問するのはどこですか。",
+      "question": "食料品の消費税減税関連法案は、14日にどこで採決が行われますか。",
       "options": [
-        "イギリスのロンドン",
-        "カナダのトロント",
-        "アメリカ北部のニューヨーク",
-        "アメリカ南部のマイアミ"
-      ],
-      "answer": 3,
-      "explanation": "高市早苗首相は、13日から17日の日程でアメリカ南部のマイアミを訪問します。",
-      "source": "47NEWS（共同通信）",
-      "url": "https://www.47news.jp/15369871.html"
-    },
-    {
-      "question": "高市首相がマイアミで出席するのは何ですか。",
-      "options": [
-        "20カ国・地域首脳会議（G20サミット）",
-        "国連総会",
-        "オリンピックの開会式",
-        "世界経済フォーラム"
-      ],
-      "answer": 0,
-      "explanation": "高市首相は20カ国・地域首脳会議（G20サミット）に出席するためマイアミを訪問します。",
-      "source": "47NEWS（共同通信）",
-      "url": "https://www.47news.jp/15369871.html"
-    },
-    {
-      "question": "今夜、雷を伴う激しい雨となり警報級の大雨の可能性があるのはどこですか。",
-      "options": [
-        "東京都と神奈川県",
-        "宮崎県や鹿児島県",
-        "北海道と青森県",
-        "沖縄県"
+        "東京地裁",
+        "参議院本会議",
+        "衆議院本会議",
+        "茨城県議会"
       ],
       "answer": 1,
-      "explanation": "今夜は宮崎県や鹿児島県で雷を伴う激しい雨となり、警報級の大雨の可能性があります。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html"
+      "explanation": "法案は14日に参議院本会議で採決が行われます。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
     },
     {
-      "question": "14日朝に雨のピークとなる見込みの地域はどこですか。",
+      "question": "野党側は、委員会で否決された法案を本会議で採決することにどう反応していますか。",
       "options": [
-        "九州北部だけ",
-        "東北北部だけ",
-        "北海道だけ",
-        "近畿や東海、関東"
-      ],
-      "answer": 3,
-      "explanation": "14日朝は近畿や東海、関東で雨のピークとなる見込みです。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/13/41622.html"
-    },
-    {
-      "question": "セルビアで大規模な爆発が起きたのはどのような工場ですか。",
-      "options": [
-        "自動車工場",
-        "爆薬製造工場",
-        "食品工場",
-        "製薬工場"
+        "成立を目指しています",
+        "「異例」と反発しています",
+        "賛同を得ようとしています",
+        "歓迎しています"
       ],
       "answer": 1,
-      "explanation": "爆発が起きたのは、セルビアの首都ベオグラード近郊にある爆薬製造工場です。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss"
+      "explanation": "野党側は「異例」と反発しています。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
     },
     {
-      "question": "この爆発で負傷したとみられる人は何人以上ですか。",
+      "question": "茨城県議選で、自民党の公認候補37人のうち何人が落選しましたか。",
       "options": [
-        "17人以上",
-        "77人以上",
-        "170人以上",
-        "1770人以上"
+        "27人",
+        "62人",
+        "2人",
+        "10人"
       ],
       "answer": 3,
-      "explanation": "少なくとも11人が死亡し、1770人以上が負傷したとみられます。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDD41QVVDDUHBI026M.html?ref=rss"
+      "explanation": "自民党は公認候補37人のうち10人が落選しました。",
+      "source": "47NEWS（共同通信）",
+      "url": "https://www.47news.jp/15374633.html"
     },
     {
-      "question": "グランプリファイナル女子で初優勝したのは誰ですか。",
+      "question": "茨城県議会で初めて議席を得た政党はどれですか。",
       "options": [
-        "浅田真央選手",
-        "千葉百音選手",
-        "島田麻央選手",
-        "中井亜美選手"
+        "都道府県議選",
+        "高市政権",
+        "自民党",
+        "参政党"
       ],
-      "answer": 2,
-      "explanation": "18歳の島田麻央選手が合計247.42点の日本歴代最高得点で初優勝しました。",
-      "source": "Yahoo!ニュース（THE DIGEST）",
-      "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31"
+      "answer": 3,
+      "explanation": "参政党は2人が当選し、茨城県議会で初めて議席を得ました。",
+      "source": "47NEWS（共同通信）",
+      "url": "https://www.47news.jp/15374633.html"
     },
     {
-      "question": "日本勢の表彰台独占について、正しいのはどれですか。",
+      "question": "14日に九州から関東では、主にいつ雨が降る見込みですか。",
       "options": [
-        "日本勢は表彰台に1人だけ入った",
-        "銅メダルは中井亜美選手だった",
-        "日本勢が初めて表彰台を独占した",
-        "銀メダルは千葉百音選手だった"
+        "降らない見込み",
+        "夜だけ",
+        "昼頃まで雪",
+        "午前中を中心に"
       ],
-      "answer": 2,
-      "explanation": "中井亜美選手が銀メダル、千葉百音選手が銅メダルとなり、日本勢が初めて表彰台を独占しました。",
-      "source": "Yahoo!ニュース（THE DIGEST）",
-      "url": "https://news.yahoo.co.jp/articles/f7977c70e12fdb47573b5755ba34ba5079ac8c31"
+      "answer": 3,
+      "explanation": "九州から関東では午前中を中心に雨が降る見込みです。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://news.yahoo.co.jp/articles/723bf0522acf498cc63fc731889bcd004f1655f4"
     },
     {
-      "question": "米OpenAIが発表した最上位AIモデルの名前は何ですか。",
+      "question": "14日の東京都心の最高気温は、どれくらいになる見込みですか。",
       "options": [
-        "GPT-6.3 Astra",
-        "GPT-7 Astra",
-        "GPT-5 Astra",
-        "GPT-6.2 Astra"
+        "9℃",
+        "マイナス2℃",
+        "5℃",
+        "20℃"
       ],
       "answer": 0,
-      "explanation": "米OpenAIは11日、最上位AIモデル「GPT-6.3 Astra」を発表しました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+      "explanation": "東京都心の最高気温は9℃と、真冬並みの寒さとなる見込みです。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://news.yahoo.co.jp/articles/723bf0522acf498cc63fc731889bcd004f1655f4"
     },
     {
-      "question": "「GPT-6.3 Astra」が新たに直接理解できるようになったのは何ですか。",
+      "question": "ANAが一時停止したのは、どの会員向けサービスですか。",
       "options": [
-        "夢と感情",
-        "天気と地震",
-        "動画や音声",
-        "味とにおい"
+        "ANAアプリだけ",
+        "ANAマイレージクラブ",
+        "オンラインチェックインだけ",
+        "航空券の予約だけ"
+      ],
+      "answer": 1,
+      "explanation": "「ANAマイレージクラブ」会員向けサービスの利用を一時停止しました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003983/"
+    },
+    {
+      "question": "オンラインチェックインや航空券の予約は、どのような状態で操作するよう求めていますか。",
+      "options": [
+        "会員情報を入力した状態",
+        "ログインした状態",
+        "ログアウトした状態",
+        "復旧した状態"
       ],
       "answer": 2,
-      "explanation": "動画や音声を直接理解できるようになり、話し方の変化や細かな動きも把握できるということです。",
+      "explanation": "ログアウトした状態で操作するよう求めています。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003983/"
+    },
+    {
+      "question": "「ルフィ」事件でリーダー格とされる被告の判決は、14日にどこでありますか。",
+      "options": [
+        "フィリピン",
+        "茨城県議会",
+        "東京地裁",
+        "参議院本会議"
+      ],
+      "answer": 2,
+      "explanation": "渡辺優樹被告の裁判員裁判の判決が14日、東京地裁であります。",
+      "source": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026121200417"
+    },
+    {
+      "question": "検察側は、渡辺被告にどのような刑を求刑しましたか。",
+      "options": [
+        "有期刑",
+        "罰金",
+        "死刑",
+        "無期刑"
+      ],
+      "answer": 2,
+      "explanation": "検察側は強盗致死罪では異例となる死刑を求刑しました。",
+      "source": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026121200417"
     }
   ]
 }
