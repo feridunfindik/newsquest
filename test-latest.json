@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13 08:43 JST",
+  "date": "2026-12-14",
+  "generated": "2026-12-14 08:43 JST",
   "questions": [
     {
-      "question": "Cumhurbaşkanı Erdoğan hangi zirveye katılmak için ABD'ye gidecek?",
+      "question": "Cumhurbaşkanı Erdoğan G20 Liderler Zirvesi için hangi kente geldi?",
       "options": [
-        "NATO Zirvesi",
-        "Ekonomi Forumu",
-        "G-20 Liderler Zirvesi",
-        "İklim Zirvesi"
+        "Miami",
+        "Los Angeles",
+        "New York",
+        "Washington"
       ],
-      "answer": 2,
-      "explanation": "Özete göre Erdoğan, G-20 Liderler Zirvesi'ne katılmak için ABD'ye gidecek.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/amp/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216"
+      "answer": 0,
+      "explanation": "Özete göre Erdoğan, zirveye katılmak üzere Miami'ye geldi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724"
     },
     {
-      "question": "G-20 Liderler Zirvesi hangi şehirde düzenlenecek?",
+      "question": "Erdoğan'ın zirvede kaç oturumda konuşması öngörülüyor?",
       "options": [
-        "Chicago",
-        "Miami",
-        "Washington",
-        "New York"
+        "İki",
+        "Beş",
+        "Dört",
+        "Üç"
+      ],
+      "answer": 3,
+      "explanation": "Özette üç oturumun başlıkları veriliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724"
+    },
+    {
+      "question": "Asgari Ücret Tespit Komisyonunun ikinci toplantısı ne zaman yapılacak?",
+      "options": [
+        "15 Aralık Salı",
+        "16 Aralık Çarşamba",
+        "14 Aralık Pazartesi",
+        "17 Aralık Perşembe"
+      ],
+      "answer": 0,
+      "explanation": "İkinci toplantı 15 Aralık Salı günü yapılacak.",
+      "source": "NTV Haber",
+      "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
+    },
+    {
+      "question": "TÜRK-İŞ'in asgari ücret talebi ne kadar?",
+      "options": [
+        "36 bin lira",
+        "46 bin lira",
+        "40 bin lira",
+        "50 bin lira"
       ],
       "answer": 1,
-      "explanation": "Özette Miami'deki G-20 Liderler Zirvesi'nin 14-15 Aralık'ta düzenleneceği belirtiliyor.",
+      "explanation": "Özete göre TÜRK-İŞ'in talebi 46 bin lira.",
       "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/amp/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216"
+      "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
     },
     {
       "question": "Meteoroloji kaç il için sarı kodlu uyarı yayımladı?",
       "options": [
-        "40 il",
-        "20 il",
-        "25 il",
-        "30 il"
-      ],
-      "answer": 3,
-      "explanation": "Meteoroloji Genel Müdürlüğü 30 il için sarı kodlu uyarı yayımladı.",
-      "source": "Sabah",
-      "url": "https://www.sabah.com.tr/yasam/meteorolojiden-13-aralik-icin-30-ile-sari-kod-istanbul-ve-izmir-dahil-bircok-kentte-kar-saganak-ve-firtina-bekleniyor-7720846"
-    },
-    {
-      "question": "İç ve yüksek kesimlerde kar yağışının yer yer kaç santimetreyi bulması öngörülüyor?",
-      "options": [
-        "15 santimetre",
-        "5 santimetre",
-        "20 santimetre",
-        "10 santimetre"
-      ],
-      "answer": 2,
-      "explanation": "Özete göre iç ve yüksek kesimlerde yer yer 20 santimetreyi bulan kar yağışı öngörülüyor.",
-      "source": "Sabah",
-      "url": "https://www.sabah.com.tr/yasam/meteorolojiden-13-aralik-icin-30-ile-sari-kod-istanbul-ve-izmir-dahil-bircok-kentte-kar-saganak-ve-firtina-bekleniyor-7720846"
-    },
-    {
-      "question": "Tasfiye kapsamında kaç fonda ödeme yapıldı?",
-      "options": [
-        "444 fonda",
-        "99 fonda",
-        "200 fonda",
-        "123 fonda"
-      ],
-      "answer": 3,
-      "explanation": "Şimşek, tasfiye kapsamında 123 fonda ödeme yapıldığını söyledi.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/bakan-simsek-fon-sorusturmasinda-son-durumu-acikladi-444-bin-995-kisiye-200-milyar-tl-odeme-yapildi-43411992"
-    },
-    {
-      "question": "Ödemelerde hangi kaynağın kullanılmadığı vurgulandı?",
-      "options": [
-        "Banka kaynaklarının",
-        "Fon kaynaklarının",
-        "Yatırımcı kaynaklarının",
-        "Bütçeden herhangi bir kaynağın"
-      ],
-      "answer": 3,
-      "explanation": "Özette ödemelerde bütçeden herhangi bir kaynak kullanılmadığı vurgulanıyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/bakan-simsek-fon-sorusturmasinda-son-durumu-acikladi-444-bin-995-kisiye-200-milyar-tl-odeme-yapildi-43411992"
-    },
-    {
-      "question": "Çağla Tuğaltay soruşturmasında gözaltına alınan kaç şüpheli tutuklandı?",
-      "options": [
-        "2 şüpheli",
-        "7 şüpheli",
-        "26 şüpheli",
-        "5 şüpheli"
-      ],
-      "answer": 0,
-      "explanation": "Gözaltına alınan 7 şüpheliden 2'si tutuklandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasinda-gozaltina-alinan-2-supheli-tutuklandi/4157013"
-    },
-    {
-      "question": "Diğer şüpheliler hakkında hangi hükümler uygulandı?",
-      "options": [
-        "Para cezası hükümleri",
-        "Adli kontrol hükümleri",
-        "Beraat hükümleri",
-        "Tutuklama hükümleri"
+        "12 il",
+        "22 il",
+        "30 il",
+        "18 il"
       ],
       "answer": 1,
-      "explanation": "Diğer 5 şüpheli hakkında adli kontrol hükümleri uygulandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasinda-gozaltina-alinan-2-supheli-tutuklandi/4157013"
+      "explanation": "Uyarı 22 il için yayımlandı.",
+      "source": "Sabah",
+      "url": "https://www.sabah.com.tr/galeri/yasam/son-dakika-hava-durumu-meteorolojiden-22-il-icin-sari-kodlu-alarm-kar-yagisi-basladi-termometreler-eksi-10-dereceye-cakilacak"
     },
     {
-      "question": "Patlamalar Belgrad'daki hangi fabrikada meydana geldi?",
+      "question": "Gece sıcaklığının eksi 9 dereceye kadar düşmesi beklenen il hangisidir?",
       "options": [
-        "Bir tekstil fabrikasında",
-        "Bir otomobil fabrikasında",
-        "Bir gıda fabrikasında",
-        "Prva Iskra Baric savunma sanayi fabrikasında"
+        "Kastamonu",
+        "Ankara",
+        "Bolu",
+        "Kütahya"
+      ],
+      "answer": 2,
+      "explanation": "Özette Bolu için eksi 9 derece öngörülüyor.",
+      "source": "Sabah",
+      "url": "https://www.sabah.com.tr/galeri/yasam/son-dakika-hava-durumu-meteorolojiden-22-il-icin-sari-kodlu-alarm-kar-yagisi-basladi-termometreler-eksi-10-dereceye-cakilacak"
+    },
+    {
+      "question": "Sırbistan'daki patlamalarda kaç kişi öldü?",
+      "options": [
+        "11 kişi",
+        "13 kişi",
+        "14 kişi",
+        "17 kişi"
+      ],
+      "answer": 2,
+      "explanation": "Özete göre patlamalarda 14 kişi öldü.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Sırbistan'da kaç günlük yas ilan edildi?",
+      "options": [
+        "İki günlük",
+        "Bir günlük",
+        "Yedi günlük",
+        "Üç günlük"
       ],
       "answer": 3,
-      "explanation": "Patlamalar Prva Iskra Baric savunma sanayi fabrikasında meydana geldi.",
-      "source": "Milliyet",
-      "url": "https://www.milliyet.com.tr/dunya/son-dakika-sirbistanda-siddetli-patlama-cok-sayida-yarali-var-sicak-goruntu-7720197?ref=kesfet"
+      "explanation": "Ülkede üç günlük yas ilan edildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Patlama sonucu kaç kişinin hayatını kaybettiği belirtildi?",
+      "question": "Fenerbahçe, Trabzonspor'u hangi skorla yendi?",
       "options": [
-        "11 kişinin",
-        "1642 kişinin",
-        "20 kişinin",
-        "5 kişinin"
+        "4-1",
+        "3-2",
+        "3-1",
+        "2-1"
       ],
-      "answer": 0,
-      "explanation": "Luka Causic, 11 kişinin hayatını kaybettiğini ve 1642 kişinin yaralandığını belirtti.",
-      "source": "Milliyet",
-      "url": "https://www.milliyet.com.tr/dunya/son-dakika-sirbistanda-siddetli-patlama-cok-sayida-yarali-var-sicak-goruntu-7720197?ref=kesfet"
+      "answer": 2,
+      "explanation": "Fenerbahçe maçı 3-1 kazandı.",
+      "source": "Sözcü",
+      "url": "https://www.sozcu.com.tr/amp/canli-veya-fenerbahce-trabzonspor-maci-canli-anlatimi-super-lig-15-hafta-p389256"
+    },
+    {
+      "question": "Trabzonspor'u öne geçiren golü kim attı?",
+      "options": [
+        "Vedat Muriqi",
+        "Salah",
+        "Skriniar",
+        "Greenwood"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre Trabzonspor, Salah'ın golüyle öne geçti.",
+      "source": "Sözcü",
+      "url": "https://www.sozcu.com.tr/amp/canli-veya-fenerbahce-trabzonspor-maci-canli-anlatimi-super-lig-15-hafta-p389256"
     }
   ]
 }
