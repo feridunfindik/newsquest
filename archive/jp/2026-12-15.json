@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-15",
+  "news": {
+    "date": "2026-12-15",
+    "updated": "2026-12-15 07:19 JST",
+    "articles": [
+      {
+        "cat": "💹 経済",
+        "time": "12月14日 17:36",
+        "title": "消費税減税関連法 参院本会議で可決・成立",
+        "summary": "食料品の消費税を下げるための関連法は14日、参議院本会議で採決が行われ、自民・維新両党などの賛成多数で可決・成立しました。これにより、来年4月から2年間、食料品の消費税率は1％に引き下げられることになります。毎日の買い物に関わる大きな変更です。",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368",
+        "source": "NHKニュース",
+        "img": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91368/20261214de91368_E0000272727_1_l.jpg"
+      },
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月15日 1:47",
+        "title": "Ｇ２０サミット、米国で開幕　貿易・ＡＩの宣言合意に注目",
+        "summary": "20カ国・地域首脳会議（G20サミット）が14日、アメリカ南部マイアミで2日間の日程で開幕しました。世界貿易の不均衡や人工知能（AI）の規制について、実効性のある首脳宣言に合意できるかが注目されています。高市首相は、過剰生産への対応や供給網の強化で国際社会が協調する必要性を訴えると述べていました。",
+        "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml",
+        "source": "神戸新聞NEXT",
+        "img": "https://i.kobe-np.co.jp/news/zenkoku/compact/202612/img/a_21137323.jpg"
+      },
+      {
+        "cat": "🚨 社会",
+        "time": "12月14日 15:56",
+        "title": "ルフィGトップに死刑判決　強盗致死事件の裁判員裁判で初　東京地裁",
+        "summary": "「ルフィ」などと名乗るグループを巡る強盗事件で、東京地裁は14日、トップの渡邉優樹被告（42）に検察側の求刑通り死刑を言い渡しました。被告は東京・狛江市で当時90歳の女性が死亡した事件などに指示役で関与したとして、強盗致死の罪などに問われていました。殺意のない強盗致死事件の裁判員裁判で死刑判決が出たのは初めてです。",
+        "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html",
+        "source": "テレビ朝日 news"
+      },
+      {
+        "cat": "🌦️ 天気・防災",
+        "time": "12月14日 21:15",
+        "title": "札幌など道央地方で局地的な大雪…15日午前6時までの予想降雪量は多い所で30センチ",
+        "summary": "北海道では14日、札幌など石狩湾周辺で雪雲が発達し、局地的な大雪になりました。午後8時までの12時間に降った雪の量は、小樽市で21センチ、札幌で15センチなどとなっています。15日明け方にかけて断続的に雪が強まる予想で、15日午前6時までの予想降雪量は、石狩中部と後志北部の多い所で30センチです。大雪による交通障害に注意が必要です。",
+        "url": "https://www.fnn.jp/articles/-/1171432",
+        "source": "FNNプライムオンライン",
+        "img": "https://fnn.ismcdn.jp/mwimgs/0/7/1200/img_078bc847d487b0865fed52069a9f15fe13603.jpg"
+      },
+      {
+        "cat": "🛡️ テクノロジー・科学",
+        "time": "12月15日 6:49",
+        "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
+        "summary": "OpenAIは、音声やテキストの指示でパソコンをリアルタイムに操作できる新機能「Skydive」を発表しました。AIが画面のライブ映像を見ながらマウスやキーボードを操作し、アプリを横断した作業をこなします。応答速度は従来のPC操作機能と比べて最大26倍になりました。まずmacOS版ChatGPTアプリで、ProやBusiness Premium向けに段階的に提供されます。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004025/10014738/2048"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-15",
+    "generated": "2026-12-15 07:19 JST",
+    "questions": [
+      {
+        "question": "食料品の消費税を下げる関連法は、どこで可決・成立しましたか？",
+        "options": [
+          "衆議院本会議",
+          "参議院本会議",
+          "東京地裁",
+          "G20サミット"
+        ],
+        "answer": 1,
+        "explanation": "関連法は参議院本会議で、自民・維新両党などの賛成多数で可決・成立しました。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368"
+      },
+      {
+        "question": "来年4月から2年間、食料品の消費税率はどうなりますか？",
+        "options": [
+          "2％に引き下げられる",
+          "1％に引き下げられる",
+          "変わらない",
+          "4％に引き上げられる"
+        ],
+        "answer": 1,
+        "explanation": "来年4月から2年間、食料品の消費税率は1％に引き下げられます。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368"
+      },
+      {
+        "question": "G20サミットはどこで開幕しましたか？",
+        "options": [
+          "小樽市",
+          "アメリカ南部マイアミ",
+          "東京・狛江市",
+          "北海道・札幌"
+        ],
+        "answer": 1,
+        "explanation": "G20サミットはアメリカ南部マイアミで開幕しました。",
+        "source": "神戸新聞NEXT",
+        "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml"
+      },
+      {
+        "question": "G20サミットで注目されている課題はどれですか？",
+        "options": [
+          "パソコンの操作方法",
+          "食料品の消費税率",
+          "北海道の大雪",
+          "世界貿易の不均衡やAIの規制"
+        ],
+        "answer": 3,
+        "explanation": "世界貿易の不均衡や人工知能（AI）の規制について、首脳宣言に合意できるかが注目されています。",
+        "source": "神戸新聞NEXT",
+        "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml"
+      },
+      {
+        "question": "東京地裁が渡邉優樹被告に言い渡した判決はどれですか？",
+        "options": [
+          "死刑",
+          "無罪",
+          "罰金",
+          "有期刑"
+        ],
+        "answer": 0,
+        "explanation": "東京地裁は渡邉優樹被告に、検察側の求刑通り死刑を言い渡しました。",
+        "source": "テレビ朝日 news",
+        "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html"
+      },
+      {
+        "question": "この判決が初めてとされたのは、どのような裁判ですか？",
+        "options": [
+          "AIの規制を巡る裁判",
+          "天気を巡る裁判",
+          "殺意のない強盗致死事件の裁判員裁判",
+          "消費税を巡る裁判"
+        ],
+        "answer": 2,
+        "explanation": "殺意のない強盗致死事件の裁判員裁判で死刑判決が出たのは初めてです。",
+        "source": "テレビ朝日 news",
+        "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html"
+      },
+      {
+        "question": "局地的な大雪になったのは、主にどの周辺ですか？",
+        "options": [
+          "東京・狛江市周辺",
+          "後志北部だけ",
+          "札幌など石狩湾周辺",
+          "アメリカ南部マイアミ周辺"
+        ],
+        "answer": 2,
+        "explanation": "北海道では、札幌など石狩湾周辺で雪雲が発達し、局地的な大雪になりました。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1171432"
+      },
+      {
+        "question": "15日午前6時までの予想降雪量は、多い所でどれくらいですか？",
+        "options": [
+          "30センチ",
+          "21センチ",
+          "15センチ",
+          "12センチ"
+        ],
+        "answer": 0,
+        "explanation": "15日午前6時までの予想降雪量は、石狩中部と後志北部の多い所で30センチです。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1171432"
+      },
+      {
+        "question": "OpenAIが発表した新機能の名前はどれですか？",
+        "options": [
+          "Business Premium",
+          "ChatGPT Pro",
+          "G20",
+          "Skydive"
+        ],
+        "answer": 3,
+        "explanation": "OpenAIは、新機能「Skydive」を発表しました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+      },
+      {
+        "question": "「Skydive」の応答速度は、従来のPC操作機能と比べて最大でどれくらいになりましたか？",
+        "options": [
+          "最大26倍",
+          "最大2倍",
+          "最大30倍",
+          "最大12倍"
+        ],
+        "answer": 0,
+        "explanation": "応答速度は従来のPC操作機能と比べて最大26倍になりました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+      }
+    ]
+  }
+}

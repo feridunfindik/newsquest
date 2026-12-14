@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-14",
-  "generated": "2026-12-14 07:27 JST",
+  "date": "2026-12-15",
+  "generated": "2026-12-15 07:19 JST",
   "questions": [
     {
-      "question": "食料品の消費税減税関連法案は、14日にどこで採決が行われますか。",
+      "question": "食料品の消費税を下げる関連法は、どこで可決・成立しましたか？",
       "options": [
-        "東京地裁",
-        "参議院本会議",
         "衆議院本会議",
-        "茨城県議会"
+        "参議院本会議",
+        "東京地裁",
+        "G20サミット"
       ],
       "answer": 1,
-      "explanation": "法案は14日に参議院本会議で採決が行われます。",
+      "explanation": "関連法は参議院本会議で、自民・維新両党などの賛成多数で可決・成立しました。",
       "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368"
     },
     {
-      "question": "野党側は、委員会で否決された法案を本会議で採決することにどう反応していますか。",
+      "question": "来年4月から2年間、食料品の消費税率はどうなりますか？",
       "options": [
-        "成立を目指しています",
-        "「異例」と反発しています",
-        "賛同を得ようとしています",
-        "歓迎しています"
+        "2％に引き下げられる",
+        "1％に引き下げられる",
+        "変わらない",
+        "4％に引き上げられる"
       ],
       "answer": 1,
-      "explanation": "野党側は「異例」と反発しています。",
+      "explanation": "来年4月から2年間、食料品の消費税率は1％に引き下げられます。",
       "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368"
     },
     {
-      "question": "茨城県議選で、自民党の公認候補37人のうち何人が落選しましたか。",
+      "question": "G20サミットはどこで開幕しましたか？",
       "options": [
-        "27人",
-        "62人",
-        "2人",
-        "10人"
+        "小樽市",
+        "アメリカ南部マイアミ",
+        "東京・狛江市",
+        "北海道・札幌"
+      ],
+      "answer": 1,
+      "explanation": "G20サミットはアメリカ南部マイアミで開幕しました。",
+      "source": "神戸新聞NEXT",
+      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml"
+    },
+    {
+      "question": "G20サミットで注目されている課題はどれですか？",
+      "options": [
+        "パソコンの操作方法",
+        "食料品の消費税率",
+        "北海道の大雪",
+        "世界貿易の不均衡やAIの規制"
       ],
       "answer": 3,
-      "explanation": "自民党は公認候補37人のうち10人が落選しました。",
-      "source": "47NEWS（共同通信）",
-      "url": "https://www.47news.jp/15374633.html"
+      "explanation": "世界貿易の不均衡や人工知能（AI）の規制について、首脳宣言に合意できるかが注目されています。",
+      "source": "神戸新聞NEXT",
+      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml"
     },
     {
-      "question": "茨城県議会で初めて議席を得た政党はどれですか。",
+      "question": "東京地裁が渡邉優樹被告に言い渡した判決はどれですか？",
       "options": [
-        "都道府県議選",
-        "高市政権",
-        "自民党",
-        "参政党"
-      ],
-      "answer": 3,
-      "explanation": "参政党は2人が当選し、茨城県議会で初めて議席を得ました。",
-      "source": "47NEWS（共同通信）",
-      "url": "https://www.47news.jp/15374633.html"
-    },
-    {
-      "question": "14日に九州から関東では、主にいつ雨が降る見込みですか。",
-      "options": [
-        "降らない見込み",
-        "夜だけ",
-        "昼頃まで雪",
-        "午前中を中心に"
-      ],
-      "answer": 3,
-      "explanation": "九州から関東では午前中を中心に雨が降る見込みです。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://news.yahoo.co.jp/articles/723bf0522acf498cc63fc731889bcd004f1655f4"
-    },
-    {
-      "question": "14日の東京都心の最高気温は、どれくらいになる見込みですか。",
-      "options": [
-        "9℃",
-        "マイナス2℃",
-        "5℃",
-        "20℃"
+        "死刑",
+        "無罪",
+        "罰金",
+        "有期刑"
       ],
       "answer": 0,
-      "explanation": "東京都心の最高気温は9℃と、真冬並みの寒さとなる見込みです。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://news.yahoo.co.jp/articles/723bf0522acf498cc63fc731889bcd004f1655f4"
+      "explanation": "東京地裁は渡邉優樹被告に、検察側の求刑通り死刑を言い渡しました。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html"
     },
     {
-      "question": "ANAが一時停止したのは、どの会員向けサービスですか。",
+      "question": "この判決が初めてとされたのは、どのような裁判ですか？",
       "options": [
-        "ANAアプリだけ",
-        "ANAマイレージクラブ",
-        "オンラインチェックインだけ",
-        "航空券の予約だけ"
+        "AIの規制を巡る裁判",
+        "天気を巡る裁判",
+        "殺意のない強盗致死事件の裁判員裁判",
+        "消費税を巡る裁判"
       ],
-      "answer": 1,
-      "explanation": "「ANAマイレージクラブ」会員向けサービスの利用を一時停止しました。",
+      "answer": 2,
+      "explanation": "殺意のない強盗致死事件の裁判員裁判で死刑判決が出たのは初めてです。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html"
+    },
+    {
+      "question": "局地的な大雪になったのは、主にどの周辺ですか？",
+      "options": [
+        "東京・狛江市周辺",
+        "後志北部だけ",
+        "札幌など石狩湾周辺",
+        "アメリカ南部マイアミ周辺"
+      ],
+      "answer": 2,
+      "explanation": "北海道では、札幌など石狩湾周辺で雪雲が発達し、局地的な大雪になりました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1171432"
+    },
+    {
+      "question": "15日午前6時までの予想降雪量は、多い所でどれくらいですか？",
+      "options": [
+        "30センチ",
+        "21センチ",
+        "15センチ",
+        "12センチ"
+      ],
+      "answer": 0,
+      "explanation": "15日午前6時までの予想降雪量は、石狩中部と後志北部の多い所で30センチです。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1171432"
+    },
+    {
+      "question": "OpenAIが発表した新機能の名前はどれですか？",
+      "options": [
+        "Business Premium",
+        "ChatGPT Pro",
+        "G20",
+        "Skydive"
+      ],
+      "answer": 3,
+      "explanation": "OpenAIは、新機能「Skydive」を発表しました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003983/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
     },
     {
-      "question": "オンラインチェックインや航空券の予約は、どのような状態で操作するよう求めていますか。",
+      "question": "「Skydive」の応答速度は、従来のPC操作機能と比べて最大でどれくらいになりましたか？",
       "options": [
-        "会員情報を入力した状態",
-        "ログインした状態",
-        "ログアウトした状態",
-        "復旧した状態"
+        "最大26倍",
+        "最大2倍",
+        "最大30倍",
+        "最大12倍"
       ],
-      "answer": 2,
-      "explanation": "ログアウトした状態で操作するよう求めています。",
+      "answer": 0,
+      "explanation": "応答速度は従来のPC操作機能と比べて最大26倍になりました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003983/"
-    },
-    {
-      "question": "「ルフィ」事件でリーダー格とされる被告の判決は、14日にどこでありますか。",
-      "options": [
-        "フィリピン",
-        "茨城県議会",
-        "東京地裁",
-        "参議院本会議"
-      ],
-      "answer": 2,
-      "explanation": "渡辺優樹被告の裁判員裁判の判決が14日、東京地裁であります。",
-      "source": "時事通信",
-      "url": "https://www.jiji.com/jc/article?k=2026121200417"
-    },
-    {
-      "question": "検察側は、渡辺被告にどのような刑を求刑しましたか。",
-      "options": [
-        "有期刑",
-        "罰金",
-        "死刑",
-        "無期刑"
-      ],
-      "answer": 2,
-      "explanation": "検察側は強盗致死罪では異例となる死刑を求刑しました。",
-      "source": "時事通信",
-      "url": "https://www.jiji.com/jc/article?k=2026121200417"
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
     }
   ]
 }
