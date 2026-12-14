@@ -1,49 +1,50 @@
 {
-  "date": "2026-12-14",
-  "updated": "2026-12-14 02:42 TSİ",
+  "date": "2026-12-15",
+  "updated": "2026-12-15 02:42 TSİ",
   "articles": [
     {
-      "cat": "🏛️ Siyaset",
-      "time": "14 Aralık 01:31",
-      "title": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'ye geldi",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin ev sahipliğinde bu yıl 21'incisi düzenlenecek G20 Liderler Zirvesi'ne katılmak üzere Miami'ye geldi. Erdoğan'ı taşıyan uçak TSİ 00.30'da Miami Uluslararası Havalimanı'na indi. Erdoğan'ın zirvede \"Büyüme ve Deregülasyon\", \"Enerji Bolluğu\" ve \"İnovasyon\" başlıklı üç oturumda konuşması ve liderlerle ikili görüşmeler yapması öngörülüyor.",
-      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/14/thumbs_b_c_8dad33de429779a0f8ac871e616e097b.jpg"
+      "cat": "🌍 Dünya",
+      "time": "14 Aralık 23:58",
+      "title": "Erdoğan ile görüşmenin ardından Trump'tan F-35 açıklaması: 'Anlaştık diyebiliriz'",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ile ABD Başkanı Donald Trump, 21. G20 Liderler Zirvesi kapsamında basına kapalı bir görüşme yaptı. Görüşmenin ardından Trump, \"F-35 konusunda anlaştık diyebiliriz\" dedi. Trump, Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini, S-400'lerin nereye gittiğini bildiğini ancak söylemek istemediğini belirtti. Kaç F-35 satılacağı sorusuna ise Türkiye'nin çok sayıda almak istediğini ve müzakere ettiklerini söyledi.",
+      "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-ile-gorusmenin-ardindan-trump-tan-f-35-aciklamasi-anlastik-diyebiliriz-2564981",
+      "source": "Cumhuriyet",
+      "img": "https://media.cumhuriyet.com.tr/Archive//ff8fcbd4-5a1b-4e37-be18-3ce6c47cdbcc.jpg"
     },
     {
       "cat": "💹 Ekonomi",
-      "time": "13 Aralık 13:20",
-      "title": "Asgari ücrette ikinci toplantı 15 Aralık'ta yapılacak",
-      "summary": "2027'de uygulanacak asgari ücreti belirleyecek Asgari Ücret Tespit Komisyonu, ikinci toplantısını 15 Aralık Salı günü Çalışma ve Sosyal Güvenlik Bakanlığının ev sahipliğinde yapacak. Toplantıda ekonomik göstergeler, çalışanların geçim şartları ve işveren maliyetleri ele alınacak. TÜRK-İŞ, komisyonun yapısını adil bulmadığı gerekçesiyle toplantılara katılmıyor; talebi 46 bin lira. Halen net asgari ücret 28 bin 75 lira 50 kuruş.",
-      "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306",
-      "source": "NTV Haber",
-      "img": "https://images.ntv.com.tr/images/tl-966731.jpg?format=webp&amp;width=1200&amp;height=630"
+      "time": "14 Aralık 22:07",
+      "title": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yarın yapacak",
+      "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak asgari ücreti belirlemek için ikinci toplantısını 15 Aralık saat 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapacak. İlk toplantı 9 Aralık'ta yapılmış, TÜRK-İŞ temsilcileri katılmazken hükümet ve işveren tarafını temsil eden TİSK temsilcileri katılmıştı. İlk toplantıda çalışma takvimi belirlenmiş, ekonomik veriler ile tarafların görüş ve beklentileri değerlendirilmişti.",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/14/thumbs_b_c_d40c5eba4a0a0f60e12d21648cf22ec5.jpg"
+    },
+    {
+      "cat": "🏛️ Siyaset",
+      "time": "14 Aralık 12:39",
+      "title": "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıkladı",
+      "summary": "CHP İstanbul Milletvekili Oğuz Kaan Salıcı, CHP Genel Başkanlığına adaylığını açıkladı. Salıcı, \"Partimizin erimesini durdurmak, önce ana muhalefet ardından iktidar olmak için CHP Genel Başkanlığına adaylığımı ilan ediyorum\" dedi. Salıcı böylece CHP'de genel başkanlık için aday olduğunu kamuoyuna duyurmuş oldu ve hedefini önce ana muhalefet, ardından iktidar olmak olarak açıkladı.",
+      "url": "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "13 Aralık 09:04",
-      "title": "Meteoroloji'den 22 il için sarı kodlu uyarı",
-      "summary": "Meteoroloji Genel Müdürlüğü, Marmara, Karadeniz ve Batı Akdeniz'i kapsayan 22 il için sarı kodlu fırtına ve kuvvetli yağış uyarısı yayımladı. İç kesimlerde kar yağışı etkisini artırırken, 14 Aralık Pazartesi sabahı batı ve iç bölgelerde gizli buzlanma ve şiddetli don bekleniyor. Gece sıcaklıklarının Bolu'da eksi 9, Kütahya'da eksi 7, Eskişehir ve Kastamonu'da eksi 6, Ankara'da eksi 3 dereceye kadar düşmesi öngörülüyor.",
-      "url": "https://www.sabah.com.tr/galeri/yasam/son-dakika-hava-durumu-meteorolojiden-22-il-icin-sari-kodlu-alarm-kar-yagisi-basladi-termometreler-eksi-10-dereceye-cakilacak",
-      "source": "Sabah"
-    },
-    {
-      "cat": "🌍 Dünya",
-      "time": "14 Aralık 02:13",
-      "title": "Sırbistan'da mühimmat fabrikasındaki patlamalar hakkında neler biliniyor?",
-      "summary": "Sırbistan'ın başkenti Belgrad'ın dış mahallelerinden birindeki mühimmat fabrikasında meydana gelen bir dizi patlamada 14 kişi öldü, yaklaşık 1700 kişi yaralandı. Patlamaların nedeni henüz belirlenemezken, ülkede üç günlük yas ilan edildi. Başkent yakınındaki tesiste yaşanan patlamalar, Sırbistan'da ulusal yas sürecini başlattı; olayın nedenine ilişkin belirsizlik sürüyor.",
-      "url": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0170/live/2b31e670-f6da-11f1-aa8d-818fa8018629.jpg"
+      "time": "14 Aralık 19:57",
+      "title": "Ege ve Doğu Akdeniz için fırtına uyarısı",
+      "summary": "Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu. Kuzey Ege'de rüzgarın 15 Aralık öğle saatlerinden itibaren kuzey ve kuzeydoğu yönlerden 6 ila 8 kuvvetinde fırtına şeklinde esmesi, çarşamba öğle saatlerinde etkisini kaybetmesi bekleniyor. Güney Ege'nin kuzeyinde fırtınanın 15 Aralık akşamı başlayıp çarşamba gece, Doğu Akdeniz'de ise 15 Aralık öğleden sonra başlayıp aynı gün gece etkisini kaybetmesi öngörülüyor.",
+      "url": "https://www.trthaber.com/haber/turkiye/ege-ve-dogu-akdeniz-icin-firtina-uyarisi-966531.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2478000/firtina-aa-2478589.jpg"
     },
     {
       "cat": "⚽ Spor",
-      "time": "13 Aralık 18:01",
-      "title": "4 gollü derbiyi Fenerbahçe kazandı: Seriye son verdi",
-      "summary": "Trendyol Süper Lig'in 15. haftasında Fenerbahçe, Kadıköy'de Trabzonspor'u 3-1 yendi. Trabzonspor 10. dakikada Salah'ın golüyle öne geçti, Fenerbahçe 29. dakikada Vedat Muriqi ile penaltı kaçırdı. Skriniar 43. dakikada skoru eşitledi; ikinci yarıda Muriqi 47, Greenwood 51. dakikada ağları buldu. Trabzonspor, teknik direktörü Thomas Reis yönetiminde 10. lig maçında ilk yenilgisini aldı.",
-      "url": "https://www.sozcu.com.tr/amp/canli-veya-fenerbahce-trabzonspor-maci-canli-anlatimi-super-lig-15-hafta-p389256",
-      "source": "Sözcü"
+      "time": "15 Aralık 01:54",
+      "title": "Juventus evinde skoru koruyamadı, teselliyi Kenan Yıldız'da buldu! 4 ay sonra geri döndü",
+      "summary": "İtalya Serie A'nın 15. haftasında Juventus, sahasında konuk ettiği Monza'ya 2-1 mağlup oldu. Juventus ilk yarıyı 35. dakikada Nick Woltemade'in golüyle 1-0 önde kapattı; Monza 77. dakikada Idrissa Touré ile eşitliği sağladı, 87. dakikada Federico Gatti'nin kendi kalesine attığı golle galip geldi. Sakatlığı nedeniyle 113 gündür sahalardan uzak kalan milli futbolcu Kenan Yıldız, 86. dakikada oyuna girerek geri döndü.",
+      "url": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b207399052c311acfb5d816.jpg"
     }
   ]
 }

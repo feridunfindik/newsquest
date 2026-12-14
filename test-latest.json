@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-14",
-  "generated": "2026-12-14 08:43 JST",
+  "date": "2026-12-15",
+  "generated": "2026-12-15 08:43 JST",
   "questions": [
     {
-      "question": "Cumhurbaşkanı Erdoğan G20 Liderler Zirvesi için hangi kente geldi?",
+      "question": "Trump, Erdoğan ile görüşmesinin ardından F-35 konusunda ne dedi?",
       "options": [
-        "Miami",
-        "Los Angeles",
-        "New York",
-        "Washington"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre Erdoğan, zirveye katılmak üzere Miami'ye geldi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724"
-    },
-    {
-      "question": "Erdoğan'ın zirvede kaç oturumda konuşması öngörülüyor?",
-      "options": [
-        "İki",
-        "Beş",
-        "Dört",
-        "Üç"
-      ],
-      "answer": 3,
-      "explanation": "Özette üç oturumun başlıkları veriliyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724"
-    },
-    {
-      "question": "Asgari Ücret Tespit Komisyonunun ikinci toplantısı ne zaman yapılacak?",
-      "options": [
-        "15 Aralık Salı",
-        "16 Aralık Çarşamba",
-        "14 Aralık Pazartesi",
-        "17 Aralık Perşembe"
-      ],
-      "answer": 0,
-      "explanation": "İkinci toplantı 15 Aralık Salı günü yapılacak.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
-    },
-    {
-      "question": "TÜRK-İŞ'in asgari ücret talebi ne kadar?",
-      "options": [
-        "36 bin lira",
-        "46 bin lira",
-        "40 bin lira",
-        "50 bin lira"
-      ],
-      "answer": 1,
-      "explanation": "Özete göre TÜRK-İŞ'in talebi 46 bin lira.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
-    },
-    {
-      "question": "Meteoroloji kaç il için sarı kodlu uyarı yayımladı?",
-      "options": [
-        "12 il",
-        "22 il",
-        "30 il",
-        "18 il"
-      ],
-      "answer": 1,
-      "explanation": "Uyarı 22 il için yayımlandı.",
-      "source": "Sabah",
-      "url": "https://www.sabah.com.tr/galeri/yasam/son-dakika-hava-durumu-meteorolojiden-22-il-icin-sari-kodlu-alarm-kar-yagisi-basladi-termometreler-eksi-10-dereceye-cakilacak"
-    },
-    {
-      "question": "Gece sıcaklığının eksi 9 dereceye kadar düşmesi beklenen il hangisidir?",
-      "options": [
-        "Kastamonu",
-        "Ankara",
-        "Bolu",
-        "Kütahya"
+        "Türkiye F-35 istemiyor",
+        "Görüşme yapılmadı",
+        "F-35 konusunda anlaştık diyebiliriz",
+        "F-35 konusu tamamen kapandı"
       ],
       "answer": 2,
-      "explanation": "Özette Bolu için eksi 9 derece öngörülüyor.",
-      "source": "Sabah",
-      "url": "https://www.sabah.com.tr/galeri/yasam/son-dakika-hava-durumu-meteorolojiden-22-il-icin-sari-kodlu-alarm-kar-yagisi-basladi-termometreler-eksi-10-dereceye-cakilacak"
+      "explanation": "Trump, görüşmenin ardından \"F-35 konusunda anlaştık diyebiliriz\" dedi.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-ile-gorusmenin-ardindan-trump-tan-f-35-aciklamasi-anlastik-diyebiliriz-2564981"
     },
     {
-      "question": "Sırbistan'daki patlamalarda kaç kişi öldü?",
+      "question": "Trump'a göre Türkiye S-400'ler konusunda neyi kabul etti?",
       "options": [
-        "11 kişi",
-        "13 kişi",
-        "14 kişi",
-        "17 kişi"
-      ],
-      "answer": 2,
-      "explanation": "Özete göre patlamalarda 14 kişi öldü.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Sırbistan'da kaç günlük yas ilan edildi?",
-      "options": [
-        "İki günlük",
-        "Bir günlük",
-        "Yedi günlük",
-        "Üç günlük"
+        "S-400'leri kullanmayı",
+        "S-400'leri çoğaltmayı",
+        "S-400'leri saklamayı",
+        "S-400'lerden kurtulmayı"
       ],
       "answer": 3,
-      "explanation": "Ülkede üç günlük yas ilan edildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss"
+      "explanation": "Trump, Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini söyledi.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-ile-gorusmenin-ardindan-trump-tan-f-35-aciklamasi-anlastik-diyebiliriz-2564981"
     },
     {
-      "question": "Fenerbahçe, Trabzonspor'u hangi skorla yendi?",
+      "question": "Asgari Ücret Tespit Komisyonu ikinci toplantısını ne zaman yapacak?",
       "options": [
-        "4-1",
-        "3-2",
-        "3-1",
+        "15 Aralık saat 09.00'da",
+        "15 Aralık saat 12.00'de",
+        "2027 yılında",
+        "9 Aralık saat 09.00'da"
+      ],
+      "answer": 0,
+      "explanation": "İkinci toplantı 15 Aralık saat 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapılacak.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841"
+    },
+    {
+      "question": "İlk toplantıya hangi kesimin temsilcileri katılmadı?",
+      "options": [
+        "Hükümet temsilcileri",
+        "TİSK temsilcileri",
+        "İşveren temsilcileri",
+        "TÜRK-İŞ temsilcileri"
+      ],
+      "answer": 3,
+      "explanation": "İlk toplantıya TÜRK-İŞ temsilcileri katılmazken hükümet ve TİSK temsilcileri katıldı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841"
+    },
+    {
+      "question": "Oğuz Kaan Salıcı neye adaylığını açıkladı?",
+      "options": [
+        "CHP Genel Başkanlığına",
+        "Ana muhalefet liderliğine",
+        "İstanbul Milletvekilliğine",
+        "İktidar ortaklığına"
+      ],
+      "answer": 0,
+      "explanation": "Salıcı, CHP Genel Başkanlığına adaylığını açıkladı.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Salıcı hedefini nasıl açıkladı?",
+      "options": [
+        "Önce iktidar, ardından ana muhalefet olmak",
+        "Adaylığını geri çekmek",
+        "Partinin erimesini hızlandırmak",
+        "Önce ana muhalefet, ardından iktidar olmak"
+      ],
+      "answer": 3,
+      "explanation": "Salıcı, önce ana muhalefet ardından iktidar olmak için adaylığını ilan ettiğini söyledi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Meteoroloji hangi bölgeler için fırtına uyarısında bulundu?",
+      "options": [
+        "İç Anadolu ve Doğu Anadolu",
+        "Ege ve Doğu Akdeniz",
+        "Güneydoğu Anadolu ve Akdeniz'in batısı",
+        "Marmara ve Karadeniz"
+      ],
+      "answer": 1,
+      "explanation": "Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/ege-ve-dogu-akdeniz-icin-firtina-uyarisi-966531.html"
+    },
+    {
+      "question": "Kuzey Ege'de rüzgarın kaç kuvvetinde fırtına şeklinde esmesi bekleniyor?",
+      "options": [
+        "3 ila 5 kuvvetinde",
+        "5 ila 7 kuvvetinde",
+        "4 ila 6 kuvvetinde",
+        "6 ila 8 kuvvetinde"
+      ],
+      "answer": 3,
+      "explanation": "Kuzey Ege'de rüzgarın 6 ila 8 kuvvetinde fırtına şeklinde esmesi bekleniyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/ege-ve-dogu-akdeniz-icin-firtina-uyarisi-966531.html"
+    },
+    {
+      "question": "Juventus, Monza karşısında maçı hangi skorla kaybetti?",
+      "options": [
+        "1-1",
+        "1-0",
+        "2-0",
         "2-1"
       ],
-      "answer": 2,
-      "explanation": "Fenerbahçe maçı 3-1 kazandı.",
-      "source": "Sözcü",
-      "url": "https://www.sozcu.com.tr/amp/canli-veya-fenerbahce-trabzonspor-maci-canli-anlatimi-super-lig-15-hafta-p389256"
+      "answer": 3,
+      "explanation": "Juventus, sahasında konuk ettiği Monza'ya 2-1 mağlup oldu.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415"
     },
     {
-      "question": "Trabzonspor'u öne geçiren golü kim attı?",
+      "question": "Kenan Yıldız kaç gün sonra sahalara geri döndü?",
       "options": [
-        "Vedat Muriqi",
-        "Salah",
-        "Skriniar",
-        "Greenwood"
+        "35 gün sonra",
+        "113 gün sonra",
+        "15 gün sonra",
+        "86 gün sonra"
       ],
       "answer": 1,
-      "explanation": "Özete göre Trabzonspor, Salah'ın golüyle öne geçti.",
-      "source": "Sözcü",
-      "url": "https://www.sozcu.com.tr/amp/canli-veya-fenerbahce-trabzonspor-maci-canli-anlatimi-super-lig-15-hafta-p389256"
+      "explanation": "Kenan Yıldız, sakatlığı nedeniyle 113 gündür sahalardan uzak kaldıktan sonra geri döndü.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415"
     }
   ]
 }
