@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-15",
-  "updated": "2026-12-15 02:42 TSİ",
   "articles": [
     {
       "cat": "🌍 Dünya",
-      "time": "14 Aralık 23:58",
-      "title": "Erdoğan ile görüşmenin ardından Trump'tan F-35 açıklaması: 'Anlaştık diyebiliriz'",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ile ABD Başkanı Donald Trump, 21. G20 Liderler Zirvesi kapsamında basına kapalı bir görüşme yaptı. Görüşmenin ardından Trump, \"F-35 konusunda anlaştık diyebiliriz\" dedi. Trump, Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini, S-400'lerin nereye gittiğini bildiğini ancak söylemek istemediğini belirtti. Kaç F-35 satılacağı sorusuna ise Türkiye'nin çok sayıda almak istediğini ve müzakere ettiklerini söyledi.",
-      "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-ile-gorusmenin-ardindan-trump-tan-f-35-aciklamasi-anlastik-diyebiliriz-2564981",
-      "source": "Cumhuriyet",
-      "img": "https://media.cumhuriyet.com.tr/Archive//ff8fcbd4-5a1b-4e37-be18-3ce6c47cdbcc.jpg"
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4ed9/live/cc884ce0-f89b-11f1-bf9a-b5a2f62eb40e.png",
+      "source": "BBC Türkçe",
+      "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan, \"Uluslararası Barış ve Refah için Trump Yolu\" (TRIPP) transit koridorunu destekleyen bir bildiri imzaladı. İmza töreninde konuşan ABD Başkanı Donald Trump, Azerbaycan-Ermenistan anlaşması için Cumhurbaşkanı Erdoğan'a teşekkür etti. Trump ayrıca F-35'lerin teslime hazır olduğu mesajını verdi.",
+      "time": "16 Aralık 02:35",
+      "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+      "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "cat": "💹 Ekonomi",
-      "time": "14 Aralık 22:07",
-      "title": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yarın yapacak",
-      "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak asgari ücreti belirlemek için ikinci toplantısını 15 Aralık saat 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapacak. İlk toplantı 9 Aralık'ta yapılmış, TÜRK-İŞ temsilcileri katılmazken hükümet ve işveren tarafını temsil eden TİSK temsilcileri katılmıştı. İlk toplantıda çalışma takvimi belirlenmiş, ekonomik veriler ile tarafların görüş ve beklentileri değerlendirilmişti.",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/14/thumbs_b_c_d40c5eba4a0a0f60e12d21648cf22ec5.jpg"
-    },
-    {
-      "cat": "🏛️ Siyaset",
-      "time": "14 Aralık 12:39",
-      "title": "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıkladı",
-      "summary": "CHP İstanbul Milletvekili Oğuz Kaan Salıcı, CHP Genel Başkanlığına adaylığını açıkladı. Salıcı, \"Partimizin erimesini durdurmak, önce ana muhalefet ardından iktidar olmak için CHP Genel Başkanlığına adaylığımı ilan ediyorum\" dedi. Salıcı böylece CHP'de genel başkanlık için aday olduğunu kamuoyuna duyurmuş oldu ve hedefini önce ana muhalefet, ardından iktidar olmak olarak açıkladı.",
-      "url": "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf",
-      "source": "DW Türkçe"
+      "source": "TRT Haber",
+      "summary": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden belirlendi. Cumhurbaşkanı Kararı Resmî Gazete'de yayımlanarak yürürlüğe girdi. Motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira ve 98 oktan benzinde 16,9937 lira oldu. Yeni tutarların petrol fiyatlarındaki gerilemeyle dengeleneceği belirtildi.",
+      "time": "16 Aralık 00:54",
+      "title": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+      "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2352000/benzin-aa-2352896.jpg"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "14 Aralık 19:57",
-      "title": "Ege ve Doğu Akdeniz için fırtına uyarısı",
-      "summary": "Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu. Kuzey Ege'de rüzgarın 15 Aralık öğle saatlerinden itibaren kuzey ve kuzeydoğu yönlerden 6 ila 8 kuvvetinde fırtına şeklinde esmesi, çarşamba öğle saatlerinde etkisini kaybetmesi bekleniyor. Güney Ege'nin kuzeyinde fırtınanın 15 Aralık akşamı başlayıp çarşamba gece, Doğu Akdeniz'de ise 15 Aralık öğleden sonra başlayıp aynı gün gece etkisini kaybetmesi öngörülüyor.",
-      "url": "https://www.trthaber.com/haber/turkiye/ege-ve-dogu-akdeniz-icin-firtina-uyarisi-966531.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2478000/firtina-aa-2478589.jpg"
+      "source": "Anadolu Ajansı",
+      "summary": "Konya'da kar ve buzlanma nedeniyle 8 ilçede eğitime bir gün ara verildi. Karar, kentte etkili olan olumsuz hava koşullarının ardından alındı. Böylece söz konusu ilçelerde öğrenciler bir gün süreyle ders başı yapmayacak. Eğitime ara verilen ilçe sayısı sekiz olarak açıklandı; kararın nedeni kar yağışı ile buzlanma olarak belirtildi.",
+      "time": "15 Aralık 22:58",
+      "title": "Konya'nın 8 ilçesinde eğitime ara verildi",
+      "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/15/thumbs_b_c_8d952ab93a2b5020637e82e324086ec8.jpg"
     },
     {
-      "cat": "⚽ Spor",
-      "time": "15 Aralık 01:54",
-      "title": "Juventus evinde skoru koruyamadı, teselliyi Kenan Yıldız'da buldu! 4 ay sonra geri döndü",
-      "summary": "İtalya Serie A'nın 15. haftasında Juventus, sahasında konuk ettiği Monza'ya 2-1 mağlup oldu. Juventus ilk yarıyı 35. dakikada Nick Woltemade'in golüyle 1-0 önde kapattı; Monza 77. dakikada Idrissa Touré ile eşitliği sağladı, 87. dakikada Federico Gatti'nin kendi kalesine attığı golle galip geldi. Sakatlığı nedeniyle 113 gündür sahalardan uzak kalan milli futbolcu Kenan Yıldız, 86. dakikada oyuna girerek geri döndü.",
-      "url": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415",
+      "cat": "💊 Yaşam/Sağlık",
+      "source": "DW Türkçe",
+      "summary": "Türkiye'de sağlık harcamalarında hanelerin payı yükseldi, Sosyal Güvenlik Kurumu'nun (SGK) payı ise düştü. 2025 yılında asgari ücretteki artış yüzde 30'da kalırken, vatandaşların cebinden yaptığı sağlık harcamaları yüzde 53 arttı. Bu karşılaştırma, cepten sağlık harcamalarındaki artışın asgari ücret artışının belirgin biçimde üzerinde kaldığını gösteriyor.",
+      "time": "15 Aralık 22:13",
+      "title": "Türkiye'de sağlık harcamaları artıyor: Faturayı kim ödüyor?",
+      "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "cat": "🚨 Gündem",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21832d052c311acfb5dcd9.jpg",
       "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b207399052c311acfb5d816.jpg"
+      "summary": "Van'da iki yıl önce göl kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada iddianame hazırlandı. Van Cumhuriyet Başsavcılığı, 9 yurt ve güvenlik görevlisinin, Kabaiş'in kaybolduğu gün yurda gelmediğini ve ertesi gün yurtta olmadığını tespit etmediğini, durumu ilgili birimlere bildirmediğini iddia etti. Görevliler için \"görevi kötüye kullanmak\" suçundan 3 aydan 1 yıla kadar hapis istendi.",
+      "time": "15 Aralık 21:13",
+      "title": "Rojin Kabaiş soruşturmasında iddianame hazırlandı: 9 görevliye hapis istemi",
+      "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
     }
-  ]
+  ],
+  "date": "2026-12-16",
+  "updated": "2026-12-16 02:43 TSİ"
 }

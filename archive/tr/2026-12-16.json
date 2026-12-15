@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-16",
+  "news": {
+    "articles": [
+      {
+        "cat": "🌍 Dünya",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4ed9/live/cc884ce0-f89b-11f1-bf9a-b5a2f62eb40e.png",
+        "source": "BBC Türkçe",
+        "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan, \"Uluslararası Barış ve Refah için Trump Yolu\" (TRIPP) transit koridorunu destekleyen bir bildiri imzaladı. İmza töreninde konuşan ABD Başkanı Donald Trump, Azerbaycan-Ermenistan anlaşması için Cumhurbaşkanı Erdoğan'a teşekkür etti. Trump ayrıca F-35'lerin teslime hazır olduğu mesajını verdi.",
+        "time": "16 Aralık 02:35",
+        "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+        "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "source": "TRT Haber",
+        "summary": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden belirlendi. Cumhurbaşkanı Kararı Resmî Gazete'de yayımlanarak yürürlüğe girdi. Motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira ve 98 oktan benzinde 16,9937 lira oldu. Yeni tutarların petrol fiyatlarındaki gerilemeyle dengeleneceği belirtildi.",
+        "time": "16 Aralık 00:54",
+        "title": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+        "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2352000/benzin-aa-2352896.jpg"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "source": "Anadolu Ajansı",
+        "summary": "Konya'da kar ve buzlanma nedeniyle 8 ilçede eğitime bir gün ara verildi. Karar, kentte etkili olan olumsuz hava koşullarının ardından alındı. Böylece söz konusu ilçelerde öğrenciler bir gün süreyle ders başı yapmayacak. Eğitime ara verilen ilçe sayısı sekiz olarak açıklandı; kararın nedeni kar yağışı ile buzlanma olarak belirtildi.",
+        "time": "15 Aralık 22:58",
+        "title": "Konya'nın 8 ilçesinde eğitime ara verildi",
+        "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/15/thumbs_b_c_8d952ab93a2b5020637e82e324086ec8.jpg"
+      },
+      {
+        "cat": "💊 Yaşam/Sağlık",
+        "source": "DW Türkçe",
+        "summary": "Türkiye'de sağlık harcamalarında hanelerin payı yükseldi, Sosyal Güvenlik Kurumu'nun (SGK) payı ise düştü. 2025 yılında asgari ücretteki artış yüzde 30'da kalırken, vatandaşların cebinden yaptığı sağlık harcamaları yüzde 53 arttı. Bu karşılaştırma, cepten sağlık harcamalarındaki artışın asgari ücret artışının belirgin biçimde üzerinde kaldığını gösteriyor.",
+        "time": "15 Aralık 22:13",
+        "title": "Türkiye'de sağlık harcamaları artıyor: Faturayı kim ödüyor?",
+        "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21832d052c311acfb5dcd9.jpg",
+        "source": "Hürriyet",
+        "summary": "Van'da iki yıl önce göl kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada iddianame hazırlandı. Van Cumhuriyet Başsavcılığı, 9 yurt ve güvenlik görevlisinin, Kabaiş'in kaybolduğu gün yurda gelmediğini ve ertesi gün yurtta olmadığını tespit etmediğini, durumu ilgili birimlere bildirmediğini iddia etti. Görevliler için \"görevi kötüye kullanmak\" suçundan 3 aydan 1 yıla kadar hapis istendi.",
+        "time": "15 Aralık 21:13",
+        "title": "Rojin Kabaiş soruşturmasında iddianame hazırlandı: 9 görevliye hapis istemi",
+        "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
+      }
+    ],
+    "date": "2026-12-16",
+    "updated": "2026-12-16 02:43 TSİ"
+  },
+  "quiz": {
+    "date": "2026-12-16",
+    "generated": "2026-12-16 08:43 JST",
+    "questions": [
+      {
+        "question": "TRIPP transit koridorunu destekleyen bildiriyi imzalayan ülkeler arasında hangisi vardı?",
+        "options": [
+          "İtalya",
+          "Yunanistan",
+          "Fransa",
+          "Kazakistan"
+        ],
+        "answer": 3,
+        "explanation": "Bildiriyi ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan imzaladı.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Donald Trump imza töreninde neyin teslime hazır olduğu mesajını verdi?",
+        "options": [
+          "F-35'lerin",
+          "S-400'lerin",
+          "F-16'ların",
+          "İnsansız hava araçlarının"
+        ],
+        "answer": 0,
+        "explanation": "Trump, F-35'lerin teslime hazır olduğu mesajını verdi.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "ÖTV tutarlarının yeniden belirlenmesi pompa fiyatlarına nasıl yansıyacak?",
+        "options": [
+          "Fiyatlarda artış oluşturacak",
+          "Yalnızca motorin fiyatını artıracak",
+          "Fiyatlarda artış oluşturmayacak",
+          "Fiyatları yarıya indirecek"
+        ],
+        "answer": 2,
+        "explanation": "ÖTV tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden belirlendi.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html"
+      },
+      {
+        "question": "Akaryakıt ÖTV'sine ilişkin Cumhurbaşkanı Kararı nerede yayımlanarak yürürlüğe girdi?",
+        "options": [
+          "TBMM Genel Kurulunda",
+          "TRT Haber'de",
+          "Hazine ve Maliye Bakanlığı sitesinde",
+          "Resmî Gazete'de"
+        ],
+        "answer": 3,
+        "explanation": "Cumhurbaşkanı Kararı Resmî Gazete'de yayımlanarak yürürlüğe girdi.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html"
+      },
+      {
+        "question": "Konya'da kaç ilçede eğitime bir gün ara verildi?",
+        "options": [
+          "6",
+          "8",
+          "5",
+          "10"
+        ],
+        "answer": 1,
+        "explanation": "Konya'da 8 ilçede eğitime bir gün ara verildi.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450"
+      },
+      {
+        "question": "Konya'da eğitime ara verilmesinin nedeni neydi?",
+        "options": [
+          "Elektrik kesintisi",
+          "Şiddetli deprem",
+          "Kar ve buzlanma",
+          "Sel baskını"
+        ],
+        "answer": 2,
+        "explanation": "Eğitime kar ve buzlanma nedeniyle bir gün ara verildi.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450"
+      },
+      {
+        "question": "2025 yılında vatandaşların cebinden yaptığı sağlık harcamaları yüzde kaç arttı?",
+        "options": [
+          "Yüzde 45",
+          "Yüzde 25",
+          "Yüzde 30",
+          "Yüzde 53"
+        ],
+        "answer": 3,
+        "explanation": "2025 yılında cepten sağlık harcamaları yüzde 53 arttı.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Sağlık harcamalarında payı düşen kurum hangisidir?",
+        "options": [
+          "Sigorta şirketleri",
+          "Belediyeler",
+          "Haneler",
+          "Sosyal Güvenlik Kurumu (SGK)"
+        ],
+        "answer": 3,
+        "explanation": "Hanelerin payı yükselirken Sosyal Güvenlik Kurumu'nun (SGK) payı düştü.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Rojin Kabaiş soruşturmasında kaç yurt ve güvenlik görevlisi hakkında iddianame hazırlandı?",
+        "options": [
+          "5",
+          "11",
+          "9",
+          "7"
+        ],
+        "answer": 2,
+        "explanation": "İddianame 9 yurt ve güvenlik görevlisi hakkında hazırlandı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
+      },
+      {
+        "question": "İddianamede görevliler için hangi ceza istendi?",
+        "options": [
+          "Para cezası",
+          "3 aydan 1 yıla kadar hapis",
+          "1 yıldan 3 yıla kadar hapis",
+          "6 aydan 2 yıla kadar hapis"
+        ],
+        "answer": 1,
+        "explanation": "Görevliler için \"görevi kötüye kullanmak\" suçundan 3 aydan 1 yıla kadar hapis istendi.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
+      }
+    ]
+  }
+}

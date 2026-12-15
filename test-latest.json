@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-15",
-  "generated": "2026-12-15 08:43 JST",
+  "date": "2026-12-16",
+  "generated": "2026-12-16 08:43 JST",
   "questions": [
     {
-      "question": "Trump, Erdoğan ile görüşmesinin ardından F-35 konusunda ne dedi?",
+      "question": "TRIPP transit koridorunu destekleyen bildiriyi imzalayan ülkeler arasında hangisi vardı?",
       "options": [
-        "Türkiye F-35 istemiyor",
-        "Görüşme yapılmadı",
-        "F-35 konusunda anlaştık diyebiliriz",
-        "F-35 konusu tamamen kapandı"
+        "İtalya",
+        "Yunanistan",
+        "Fransa",
+        "Kazakistan"
+      ],
+      "answer": 3,
+      "explanation": "Bildiriyi ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan imzaladı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Donald Trump imza töreninde neyin teslime hazır olduğu mesajını verdi?",
+      "options": [
+        "F-35'lerin",
+        "S-400'lerin",
+        "F-16'ların",
+        "İnsansız hava araçlarının"
+      ],
+      "answer": 0,
+      "explanation": "Trump, F-35'lerin teslime hazır olduğu mesajını verdi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "ÖTV tutarlarının yeniden belirlenmesi pompa fiyatlarına nasıl yansıyacak?",
+      "options": [
+        "Fiyatlarda artış oluşturacak",
+        "Yalnızca motorin fiyatını artıracak",
+        "Fiyatlarda artış oluşturmayacak",
+        "Fiyatları yarıya indirecek"
       ],
       "answer": 2,
-      "explanation": "Trump, görüşmenin ardından \"F-35 konusunda anlaştık diyebiliriz\" dedi.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-ile-gorusmenin-ardindan-trump-tan-f-35-aciklamasi-anlastik-diyebiliriz-2564981"
+      "explanation": "ÖTV tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden belirlendi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html"
     },
     {
-      "question": "Trump'a göre Türkiye S-400'ler konusunda neyi kabul etti?",
+      "question": "Akaryakıt ÖTV'sine ilişkin Cumhurbaşkanı Kararı nerede yayımlanarak yürürlüğe girdi?",
       "options": [
-        "S-400'leri kullanmayı",
-        "S-400'leri çoğaltmayı",
-        "S-400'leri saklamayı",
-        "S-400'lerden kurtulmayı"
+        "TBMM Genel Kurulunda",
+        "TRT Haber'de",
+        "Hazine ve Maliye Bakanlığı sitesinde",
+        "Resmî Gazete'de"
       ],
       "answer": 3,
-      "explanation": "Trump, Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini söyledi.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-ile-gorusmenin-ardindan-trump-tan-f-35-aciklamasi-anlastik-diyebiliriz-2564981"
+      "explanation": "Cumhurbaşkanı Kararı Resmî Gazete'de yayımlanarak yürürlüğe girdi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html"
     },
     {
-      "question": "Asgari Ücret Tespit Komisyonu ikinci toplantısını ne zaman yapacak?",
+      "question": "Konya'da kaç ilçede eğitime bir gün ara verildi?",
       "options": [
-        "15 Aralık saat 09.00'da",
-        "15 Aralık saat 12.00'de",
-        "2027 yılında",
-        "9 Aralık saat 09.00'da"
-      ],
-      "answer": 0,
-      "explanation": "İkinci toplantı 15 Aralık saat 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapılacak.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841"
-    },
-    {
-      "question": "İlk toplantıya hangi kesimin temsilcileri katılmadı?",
-      "options": [
-        "Hükümet temsilcileri",
-        "TİSK temsilcileri",
-        "İşveren temsilcileri",
-        "TÜRK-İŞ temsilcileri"
-      ],
-      "answer": 3,
-      "explanation": "İlk toplantıya TÜRK-İŞ temsilcileri katılmazken hükümet ve TİSK temsilcileri katıldı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841"
-    },
-    {
-      "question": "Oğuz Kaan Salıcı neye adaylığını açıkladı?",
-      "options": [
-        "CHP Genel Başkanlığına",
-        "Ana muhalefet liderliğine",
-        "İstanbul Milletvekilliğine",
-        "İktidar ortaklığına"
-      ],
-      "answer": 0,
-      "explanation": "Salıcı, CHP Genel Başkanlığına adaylığını açıkladı.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Salıcı hedefini nasıl açıkladı?",
-      "options": [
-        "Önce iktidar, ardından ana muhalefet olmak",
-        "Adaylığını geri çekmek",
-        "Partinin erimesini hızlandırmak",
-        "Önce ana muhalefet, ardından iktidar olmak"
-      ],
-      "answer": 3,
-      "explanation": "Salıcı, önce ana muhalefet ardından iktidar olmak için adaylığını ilan ettiğini söyledi.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Meteoroloji hangi bölgeler için fırtına uyarısında bulundu?",
-      "options": [
-        "İç Anadolu ve Doğu Anadolu",
-        "Ege ve Doğu Akdeniz",
-        "Güneydoğu Anadolu ve Akdeniz'in batısı",
-        "Marmara ve Karadeniz"
+        "6",
+        "8",
+        "5",
+        "10"
       ],
       "answer": 1,
-      "explanation": "Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/ege-ve-dogu-akdeniz-icin-firtina-uyarisi-966531.html"
+      "explanation": "Konya'da 8 ilçede eğitime bir gün ara verildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450"
     },
     {
-      "question": "Kuzey Ege'de rüzgarın kaç kuvvetinde fırtına şeklinde esmesi bekleniyor?",
+      "question": "Konya'da eğitime ara verilmesinin nedeni neydi?",
       "options": [
-        "3 ila 5 kuvvetinde",
-        "5 ila 7 kuvvetinde",
-        "4 ila 6 kuvvetinde",
-        "6 ila 8 kuvvetinde"
+        "Elektrik kesintisi",
+        "Şiddetli deprem",
+        "Kar ve buzlanma",
+        "Sel baskını"
       ],
-      "answer": 3,
-      "explanation": "Kuzey Ege'de rüzgarın 6 ila 8 kuvvetinde fırtına şeklinde esmesi bekleniyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/ege-ve-dogu-akdeniz-icin-firtina-uyarisi-966531.html"
+      "answer": 2,
+      "explanation": "Eğitime kar ve buzlanma nedeniyle bir gün ara verildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450"
     },
     {
-      "question": "Juventus, Monza karşısında maçı hangi skorla kaybetti?",
+      "question": "2025 yılında vatandaşların cebinden yaptığı sağlık harcamaları yüzde kaç arttı?",
       "options": [
-        "1-1",
-        "1-0",
-        "2-0",
-        "2-1"
+        "Yüzde 45",
+        "Yüzde 25",
+        "Yüzde 30",
+        "Yüzde 53"
       ],
       "answer": 3,
-      "explanation": "Juventus, sahasında konuk ettiği Monza'ya 2-1 mağlup oldu.",
+      "explanation": "2025 yılında cepten sağlık harcamaları yüzde 53 arttı.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Sağlık harcamalarında payı düşen kurum hangisidir?",
+      "options": [
+        "Sigorta şirketleri",
+        "Belediyeler",
+        "Haneler",
+        "Sosyal Güvenlik Kurumu (SGK)"
+      ],
+      "answer": 3,
+      "explanation": "Hanelerin payı yükselirken Sosyal Güvenlik Kurumu'nun (SGK) payı düştü.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Rojin Kabaiş soruşturmasında kaç yurt ve güvenlik görevlisi hakkında iddianame hazırlandı?",
+      "options": [
+        "5",
+        "11",
+        "9",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "İddianame 9 yurt ve güvenlik görevlisi hakkında hazırlandı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415"
+      "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
     },
     {
-      "question": "Kenan Yıldız kaç gün sonra sahalara geri döndü?",
+      "question": "İddianamede görevliler için hangi ceza istendi?",
       "options": [
-        "35 gün sonra",
-        "113 gün sonra",
-        "15 gün sonra",
-        "86 gün sonra"
+        "Para cezası",
+        "3 aydan 1 yıla kadar hapis",
+        "1 yıldan 3 yıla kadar hapis",
+        "6 aydan 2 yıla kadar hapis"
       ],
       "answer": 1,
-      "explanation": "Kenan Yıldız, sakatlığı nedeniyle 113 gündür sahalardan uzak kaldıktan sonra geri döndü.",
+      "explanation": "Görevliler için \"görevi kötüye kullanmak\" suçundan 3 aydan 1 yıla kadar hapis istendi.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415"
+      "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
     }
   ]
 }
