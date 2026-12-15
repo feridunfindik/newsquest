@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-15",
-  "generated": "2026-12-15 07:19 JST",
+  "date": "2026-12-16",
+  "generated": "2026-12-16 07:34 JST",
   "questions": [
     {
-      "question": "食料品の消費税を下げる関連法は、どこで可決・成立しましたか？",
+      "question": "G20サミットは、何日間の日程を終えて閉幕しましたか？",
       "options": [
-        "衆議院本会議",
-        "参議院本会議",
-        "東京地裁",
-        "G20サミット"
+        "2日間",
+        "3日間",
+        "5日間",
+        "7日間"
       ],
-      "answer": 1,
-      "explanation": "関連法は参議院本会議で、自民・維新両党などの賛成多数で可決・成立しました。",
+      "answer": 0,
+      "explanation": "G20サミットは2日間の日程を終えて閉幕しました。",
       "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193"
     },
     {
-      "question": "来年4月から2年間、食料品の消費税率はどうなりますか？",
+      "question": "トランプ大統領はこのあと、ことし何回目の米中首脳会談に臨む予定ですか？",
       "options": [
-        "2％に引き下げられる",
-        "1％に引き下げられる",
-        "変わらない",
-        "4％に引き上げられる"
+        "4回目",
+        "6回目",
+        "2回目",
+        "10回目"
       ],
-      "answer": 1,
-      "explanation": "来年4月から2年間、食料品の消費税率は1％に引き下げられます。",
+      "answer": 0,
+      "explanation": "トランプ大統領は、ことし4回目となる米中首脳会談に臨む予定です。",
       "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91368"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193"
     },
     {
-      "question": "G20サミットはどこで開幕しましたか？",
+      "question": "ロシアとウクライナは15日、それぞれ何人の戦争捕虜を解放しましたか？",
       "options": [
-        "小樽市",
-        "アメリカ南部マイアミ",
-        "東京・狛江市",
-        "北海道・札幌"
+        "300人",
+        "500人",
+        "100人",
+        "1000人"
       ],
       "answer": 1,
-      "explanation": "G20サミットはアメリカ南部マイアミで開幕しました。",
-      "source": "神戸新聞NEXT",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml"
+      "explanation": "ロシアとウクライナは15日、それぞれ戦争捕虜500人を解放しました。",
+      "source": "ロイター",
+      "url": "https://news.yahoo.co.jp/articles/fe71b61809d02fbe87c10dc6a3ae23bdcaa048a2"
     },
     {
-      "question": "G20サミットで注目されている課題はどれですか？",
+      "question": "この捕虜交換の仲介役を担ったのは、アメリカとどこですか？",
       "options": [
-        "パソコンの操作方法",
-        "食料品の消費税率",
-        "北海道の大雪",
-        "世界貿易の不均衡やAIの規制"
+        "フランス",
+        "アラブ首長国連邦（UAE）",
+        "トルコ",
+        "インド"
+      ],
+      "answer": 1,
+      "explanation": "仲介役はアメリカとアラブ首長国連邦（UAE）が担いました。",
+      "source": "ロイター",
+      "url": "https://news.yahoo.co.jp/articles/fe71b61809d02fbe87c10dc6a3ae23bdcaa048a2"
+    },
+    {
+      "question": "「私的訓練」が行われたのは、どこですか？",
+      "options": [
+        "青森県弘前市の山中",
+        "山梨県甲府市の山中",
+        "北海道札幌市の山中",
+        "長野県松本市の山中"
       ],
       "answer": 3,
-      "explanation": "世界貿易の不均衡や人工知能（AI）の規制について、首脳宣言に合意できるかが注目されています。",
-      "source": "神戸新聞NEXT",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021137218.shtml"
+      "explanation": "「私的訓練」は長野県松本市の山中で行われました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1171933"
     },
     {
-      "question": "東京地裁が渡邉優樹被告に言い渡した判決はどれですか？",
+      "question": "小泉防衛大臣が最初に受けた報告は、どのような内容でしたか？",
       "options": [
-        "死刑",
-        "無罪",
-        "罰金",
-        "有期刑"
-      ],
-      "answer": 0,
-      "explanation": "東京地裁は渡邉優樹被告に、検察側の求刑通り死刑を言い渡しました。",
-      "source": "テレビ朝日 news",
-      "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html"
-    },
-    {
-      "question": "この判決が初めてとされたのは、どのような裁判ですか？",
-      "options": [
-        "AIの規制を巡る裁判",
-        "天気を巡る裁判",
-        "殺意のない強盗致死事件の裁判員裁判",
-        "消費税を巡る裁判"
+        "病気で入院した",
+        "山で遭難した",
+        "格闘技イベントに参加した後に死亡",
+        "交通事故で死亡"
       ],
       "answer": 2,
-      "explanation": "殺意のない強盗致死事件の裁判員裁判で死刑判決が出たのは初めてです。",
-      "source": "テレビ朝日 news",
-      "url": "https://news.tv-asahi.co.jp/news_society/articles/000555091.html"
-    },
-    {
-      "question": "局地的な大雪になったのは、主にどの周辺ですか？",
-      "options": [
-        "東京・狛江市周辺",
-        "後志北部だけ",
-        "札幌など石狩湾周辺",
-        "アメリカ南部マイアミ周辺"
-      ],
-      "answer": 2,
-      "explanation": "北海道では、札幌など石狩湾周辺で雪雲が発達し、局地的な大雪になりました。",
+      "explanation": "最初の報告は「格闘技イベントに参加した後に死亡」という内容でした。",
       "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1171432"
+      "url": "https://www.fnn.jp/articles/-/1171933"
     },
     {
-      "question": "15日午前6時までの予想降雪量は、多い所でどれくらいですか？",
+      "question": "医療費の窓口負担が3割となる対象は、何歳以上で広げられる方向ですか？",
       "options": [
-        "30センチ",
-        "21センチ",
-        "15センチ",
-        "12センチ"
-      ],
-      "answer": 0,
-      "explanation": "15日午前6時までの予想降雪量は、石狩中部と後志北部の多い所で30センチです。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1171432"
-    },
-    {
-      "question": "OpenAIが発表した新機能の名前はどれですか？",
-      "options": [
-        "Business Premium",
-        "ChatGPT Pro",
-        "G20",
-        "Skydive"
+        "60歳以上",
+        "80歳以上",
+        "65歳以上",
+        "70歳以上"
       ],
       "answer": 3,
-      "explanation": "OpenAIは、新機能「Skydive」を発表しました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+      "explanation": "70歳以上のうち、窓口負担が3割となる対象を広げる方向で調整に入りました。",
+      "source": "神戸新聞NEXT",
+      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021140424.shtml"
     },
     {
-      "question": "「Skydive」の応答速度は、従来のPC操作機能と比べて最大でどれくらいになりましたか？",
+      "question": "対象を広げるのは、いつにもとされていますか？",
       "options": [
-        "最大26倍",
-        "最大2倍",
-        "最大30倍",
-        "最大12倍"
+        "2028年度",
+        "2030年度",
+        "2035年度",
+        "2027年度"
       ],
       "answer": 0,
-      "explanation": "応答速度は従来のPC操作機能と比べて最大26倍になりました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+      "explanation": "対象は2028年度にも広げる方向で調整に入りました。",
+      "source": "神戸新聞NEXT",
+      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021140424.shtml"
+    },
+    {
+      "question": "三浦璃来さんと木原龍一さんのペアの愛称は何ですか？",
+      "options": [
+        "りくりゅう",
+        "りくきは",
+        "みうきは",
+        "きはりく"
+      ],
+      "answer": 0,
+      "explanation": "2人は「りくりゅう」ペアと呼ばれています。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6606394?source=rss"
+    },
+    {
+      "question": "2人が日本勢として初めて金メダルを獲得したのは、どの大会ですか？",
+      "options": [
+        "ミラノ・コルティナオリンピック",
+        "北京オリンピック",
+        "パリオリンピック",
+        "東京オリンピック"
+      ],
+      "answer": 0,
+      "explanation": "2人はミラノ・コルティナオリンピックのフィギュアスケートのペアで金メダルを獲得しました。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6606394?source=rss"
     }
   ]
 }
