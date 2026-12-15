@@ -124,7 +124,7 @@ function showResult() {
     ? `NewsQuest ${quiz.date}のニュースクイズで${total}問中${score}問正解！🔥 君は何問正解できる？ #NewsQuest #クイズ`
     : `NewsQuest 今日のニュースクイズで${total}問中${score}問正解！🔥 君は何問正解できる？ #NewsQuest #今日のニュース #クイズ`;
   $("share-btn").href = "https://twitter.com/intent/tweet?text=" +
-    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://design.feridun.info/quiz.html");
+    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://newsquest.jp/quiz.html");
   const ratio = score / total;
   $("result-emoji").textContent = ratio === 1 ? "🏆" : ratio >= 0.7 ? "🎉" : ratio >= 0.4 ? "😊" : "💪";
   $("result-msg").textContent =

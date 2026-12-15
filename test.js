@@ -125,7 +125,7 @@ function showResult() {
     ? `NewsQuest arşiv testinde (${quiz.date}) ${total} soruda ${score} doğru yaptım! 🔥 Sen kaç doğru yapabilirsin? #NewsQuest`
     : `NewsQuest günün haber testinde ${total} soruda ${score} doğru yaptım! 🔥 Sen kaç doğru yapabilirsin? #NewsQuest #GününHaberleri`;
   $("share-btn").href = "https://twitter.com/intent/tweet?text=" +
-    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://design.feridun.info/test.html");
+    encodeURIComponent(shareText) + "&url=" + encodeURIComponent("https://newsquest.jp/test.html");
   const ratio = score / total;
   $("result-emoji").textContent = ratio === 1 ? "🏆" : ratio >= 0.7 ? "🎉" : ratio >= 0.4 ? "😊" : "💪";
   $("result-msg").textContent =
