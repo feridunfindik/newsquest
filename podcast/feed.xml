@@ -3,7 +3,7 @@
   <channel>
     <title>NewsQuest 今日のニュース</title>
     <link>https://newsquest.jp/podcast.html</link>
-    <description>毎朝、その日のニュース5本をやさしい日本語でお届けする約5分のポッドキャスト。聞いたあとは newsquest.jp の10問クイズで復習できます。</description>
+    <description>毎朝、その日のニュース5本をやさしい日本語でお届けする約5分のポッドキャスト。東京在住の個人開発者が運営し、主要メディアの報道をもとに要約、読み上げにはAI音声を使っています。聞いたあとは newsquest.jp の10問クイズで復習できます。</description>
     <language>ja</language>
     <atom:link href="https://newsquest.jp/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>NewsQuest</itunes:author>
@@ -18,7 +18,8 @@
       <title>NewsQuest 今日のニュース 12月15日</title>
       <description>12月15日のニュース5本をやさしい日本語で。食料品の消費税減税関連法の成立、G20サミットの開幕、「ルフィ」グループのトップへの死刑判決、北海道の局地的な大雪、OpenAIの新機能「Skydive」。聞いたあとはじゅうもんクイズにも挑戦できます。
 
-📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-15.html?utm_source=spotify&amp;utm_medium=podcast</description>
+📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-15.html?utm_source=spotify&amp;utm_medium=podcast
+📝 文字起こし: https://newsquest.jp/podcast/transcript-2026-12-15.html</description>
       <pubDate>Tue, 15 Dec 2026 07:42:41 +0900</pubDate>
       <enclosure url="https://pub-8447b74ec9f7409b885b9a8a40852374.r2.dev/newsquest-1215-4c852978-2026-12-14.mp3" length="4262142" type="audio/mpeg"/>
       <guid isPermaLink="false">c97c4c1f-ec6c-4154-a3a1-c891d29ae4ac</guid>
@@ -29,7 +30,8 @@
       <title>NewsQuest 今日のニュース 12月14日</title>
       <description>12月14日のニュース5本をやさしい日本語で。消費税減税法案の採決、茨城県議選、九州から関東の雨と真冬の寒さ、ANAの会員サービス停止、「ルフィ」事件の判決。聞いたあとはじゅうもんクイズにも挑戦できます。
 
-📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-14.html?utm_source=spotify&amp;utm_medium=podcast</description>
+📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-14.html?utm_source=spotify&amp;utm_medium=podcast
+📝 文字起こし: https://newsquest.jp/podcast/transcript-2026-12-14.html</description>
       <pubDate>Mon, 14 Dec 2026 07:32:09 +0900</pubDate>
       <enclosure url="https://pub-8447b74ec9f7409b885b9a8a40852374.r2.dev/newsquest-1214-139db8aa-2026-12-13.mp3" length="4409214" type="audio/mpeg"/>
       <guid isPermaLink="false">cf573206-c588-4fdb-bd25-ef6f407ae894</guid>
@@ -51,7 +53,8 @@
       <title>NewsQuest 今日のニュース 12月12日</title>
       <description>12月12日のニュース5本をやさしい日本語で。防衛費の方針、食料品の消費減税法案、警報級の大雨のおそれ、楽天証券の情報漏えい、なでしこジャパンのワールドカップ組み合わせ。聞いたあとはじゅうもんクイズにも挑戦できます。
 
-📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-12.html?utm_source=spotify&amp;utm_medium=podcast</description>
+📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-12.html?utm_source=spotify&amp;utm_medium=podcast
+📝 文字起こし: https://newsquest.jp/podcast/transcript-2026-12-12.html</description>
       <pubDate>Sat, 12 Dec 2026 08:21:21 +0900</pubDate>
       <enclosure url="https://pub-8447b74ec9f7409b885b9a8a40852374.r2.dev/newsquest-1212-ef5e8e37-2026-12-11.mp3" length="4707582" type="audio/mpeg"/>
       <guid isPermaLink="false">f8038c5b-ed03-4748-8ac5-3921a1fc5711</guid>
@@ -62,7 +65,8 @@
       <title>NewsQuest 今日のニュース 12月11日</title>
       <description>12月11日のニュース5本をやさしい日本語で。安保関連費の増額、イスラエルの政権交代、銀行の個人情報漏えいの恐れ、タイム誌の今年の人、久保建英選手の大活躍。聞いたあとはじゅうもんクイズにも挑戦できます。
 
-📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-11.html?utm_source=spotify&amp;utm_medium=podcast</description>
+📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-11.html?utm_source=spotify&amp;utm_medium=podcast
+📝 文字起こし: https://newsquest.jp/podcast/transcript-2026-12-11.html</description>
       <pubDate>Fri, 11 Dec 2026 08:28:25 +0900</pubDate>
       <enclosure url="https://pub-8447b74ec9f7409b885b9a8a40852374.r2.dev/newsquest-1211-35d5a6ab-2026-12-10.mp3" length="4935294" type="audio/mpeg"/>
       <guid isPermaLink="false">dc5e1f7a-55b6-45a6-8e7a-2d25bd138ac2</guid>
@@ -73,7 +77,8 @@
       <title>NewsQuest 今日のニュース 12月10日</title>
       <description>12月10日のニュース5本をやさしい日本語で。アメリカの利上げ、北朝鮮のミサイル発射、非核三原則の原案、浜岡原発のデータ不正、北村総一朗さんの訃報。聞いたあとは10問クイズにも挑戦できます。
 
-📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-10.html?utm_source=spotify&amp;utm_medium=podcast</description>
+📰 この日のニュースとクイズ: https://newsquest.jp/daily/jp/2026-12-10.html?utm_source=spotify&amp;utm_medium=podcast
+📝 文字起こし: https://newsquest.jp/podcast/transcript-2026-12-10.html</description>
       <pubDate>Thu, 10 Dec 2026 07:21:38 +0900</pubDate>
       <enclosure url="https://pub-8447b74ec9f7409b885b9a8a40852374.r2.dev/newsquest-1210-ac687e3d-2026-12-09.mp3" length="4702590" type="audio/mpeg"/>
       <guid isPermaLink="false">10ce994a-07c7-4a6d-b128-a71d89bc790f</guid>
