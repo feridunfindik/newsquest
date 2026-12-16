@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-16",
-  "generated": "2026-12-16 07:34 JST",
+  "date": "2026-12-17",
+  "generated": "2026-12-17 07:35 JST",
   "questions": [
     {
-      "question": "G20サミットは、何日間の日程を終えて閉幕しましたか？",
-      "options": [
-        "2日間",
-        "3日間",
-        "5日間",
-        "7日間"
-      ],
-      "answer": 0,
-      "explanation": "G20サミットは2日間の日程を終えて閉幕しました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193"
-    },
-    {
-      "question": "トランプ大統領はこのあと、ことし何回目の米中首脳会談に臨む予定ですか？",
-      "options": [
-        "4回目",
-        "6回目",
-        "2回目",
-        "10回目"
-      ],
-      "answer": 0,
-      "explanation": "トランプ大統領は、ことし4回目となる米中首脳会談に臨む予定です。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193"
-    },
-    {
-      "question": "ロシアとウクライナは15日、それぞれ何人の戦争捕虜を解放しましたか？",
-      "options": [
-        "300人",
-        "500人",
-        "100人",
-        "1000人"
-      ],
-      "answer": 1,
-      "explanation": "ロシアとウクライナは15日、それぞれ戦争捕虜500人を解放しました。",
-      "source": "ロイター",
-      "url": "https://news.yahoo.co.jp/articles/fe71b61809d02fbe87c10dc6a3ae23bdcaa048a2"
-    },
-    {
-      "question": "この捕虜交換の仲介役を担ったのは、アメリカとどこですか？",
-      "options": [
-        "フランス",
-        "アラブ首長国連邦（UAE）",
-        "トルコ",
-        "インド"
-      ],
-      "answer": 1,
-      "explanation": "仲介役はアメリカとアラブ首長国連邦（UAE）が担いました。",
-      "source": "ロイター",
-      "url": "https://news.yahoo.co.jp/articles/fe71b61809d02fbe87c10dc6a3ae23bdcaa048a2"
-    },
-    {
-      "question": "「私的訓練」が行われたのは、どこですか？",
+      "question": "私的な「訓練」が行われたのは、どこですか。",
       "options": [
         "青森県弘前市の山中",
-        "山梨県甲府市の山中",
-        "北海道札幌市の山中",
-        "長野県松本市の山中"
+        "長野県松本市の山中",
+        "東京都内の山中",
+        "兵庫県内の山中"
       ],
-      "answer": 3,
-      "explanation": "「私的訓練」は長野県松本市の山中で行われました。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1171933"
+      "answer": 1,
+      "explanation": "訓練は長野県松本市の山中で9月に行われました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
     },
     {
-      "question": "小泉防衛大臣が最初に受けた報告は、どのような内容でしたか？",
+      "question": "長野県警が17日に逮捕したのは、合わせて何人ですか。",
       "options": [
-        "病気で入院した",
-        "山で遭難した",
-        "格闘技イベントに参加した後に死亡",
-        "交通事故で死亡"
+        "2人",
+        "4人",
+        "7人",
+        "5人"
+      ],
+      "answer": 3,
+      "explanation": "訓練を企画した自衛隊出身者と現役隊員4人の計5人が逮捕されました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
+    },
+    {
+      "question": "安全保障関連3文書の改定原案で、非核三原則はどう記されましたか。",
+      "options": [
+        "政策上の方針として堅持すると明記した",
+        "来年決めると明記した",
+        "見直すと明記した",
+        "削除すると明記した"
+      ],
+      "answer": 0,
+      "explanation": "非核三原則は「政策上の方針として堅持する」と明記されました。",
+      "source": "時事通信",
+      "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119"
+    },
+    {
+      "question": "政府は新たな3文書をいつ閣議決定する方針ですか。",
+      "options": [
+        "17日",
+        "16日",
+        "18日",
+        "来月"
       ],
       "answer": 2,
-      "explanation": "最初の報告は「格闘技イベントに参加した後に死亡」という内容でした。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1171933"
+      "explanation": "政府は18日にも閣議決定する方針です。",
+      "source": "時事通信",
+      "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119"
     },
     {
-      "question": "医療費の窓口負担が3割となる対象は、何歳以上で広げられる方向ですか？",
+      "question": "17日に会談するのは、誰と誰ですか。",
       "options": [
-        "60歳以上",
-        "80歳以上",
-        "65歳以上",
-        "70歳以上"
-      ],
-      "answer": 3,
-      "explanation": "70歳以上のうち、窓口負担が3割となる対象を広げる方向で調整に入りました。",
-      "source": "神戸新聞NEXT",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021140424.shtml"
-    },
-    {
-      "question": "対象を広げるのは、いつにもとされていますか？",
-      "options": [
-        "2028年度",
-        "2030年度",
-        "2035年度",
-        "2027年度"
+        "高市総理大臣と小池知事",
+        "高市総理大臣と松井監督",
+        "小池知事と植田総裁",
+        "高市総理大臣とGoogleの代表"
       ],
       "answer": 0,
-      "explanation": "対象は2028年度にも広げる方向で調整に入りました。",
-      "source": "神戸新聞NEXT",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021140424.shtml"
+      "explanation": "高市総理大臣と東京都の小池知事が会談します。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
     },
     {
-      "question": "三浦璃来さんと木原龍一さんのペアの愛称は何ですか？",
+      "question": "会談で話し合う見通しの税金は、どれですか。",
       "options": [
-        "りくりゅう",
-        "りくきは",
-        "みうきは",
-        "きはりく"
+        "法人事業税",
+        "所得税",
+        "固定資産税",
+        "消費税"
       ],
       "answer": 0,
-      "explanation": "2人は「りくりゅう」ペアと呼ばれています。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6606394?source=rss"
+      "explanation": "法人事業税のうち地方に再び配分する割合などを話し合う見通しです。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
     },
     {
-      "question": "2人が日本勢として初めて金メダルを獲得したのは、どの大会ですか？",
+      "question": "「Gemini Titanium」は、何に特化したAIモデルですか。",
       "options": [
-        "ミラノ・コルティナオリンピック",
-        "北京オリンピック",
-        "パリオリンピック",
-        "東京オリンピック"
+        "翻訳",
+        "音楽作り",
+        "サイバー攻撃から守ること",
+        "天気予報"
+      ],
+      "answer": 2,
+      "explanation": "サイバー攻撃から守ることに特化したAIモデルです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+    },
+    {
+      "question": "先行テストでは、48時間で未知の弱点が何件を超えて見つかりましたか。",
+      "options": [
+        "50件",
+        "1000件",
+        "100件",
+        "10件"
+      ],
+      "answer": 2,
+      "explanation": "48時間で100件を超える未知の弱点が見つかりました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+    },
+    {
+      "question": "織田翔希投手が入団する決断に近づいている球団は、どこですか。",
+      "options": [
+        "巨人",
+        "松井監督の母校",
+        "アメリカの球団",
+        "横浜高校"
       ],
       "answer": 0,
-      "explanation": "2人はミラノ・コルティナオリンピックのフィギュアスケートのペアで金メダルを獲得しました。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6606394?source=rss"
+      "explanation": "織田投手は巨人に入団する決断に近づいています。",
+      "source": "日刊スポーツ",
+      "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4"
+    },
+    {
+      "question": "織田投手が14日に直接話したのは、誰ですか。",
+      "options": [
+        "松井秀喜監督",
+        "小池知事",
+        "Googleの代表",
+        "高市総理大臣"
+      ],
+      "answer": 0,
+      "explanation": "14日に松井秀喜監督と直接話しました。",
+      "source": "日刊スポーツ",
+      "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4"
     }
   ]
 }

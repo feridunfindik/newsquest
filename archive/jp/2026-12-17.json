@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-17",
+  "news": {
+    "date": "2026-12-17",
+    "updated": "2026-12-17 07:35 JST",
+    "articles": [
+      {
+        "cat": "🚨 社会",
+        "time": "12月17日 6:46",
+        "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕　傷害容疑　長野県警",
+        "summary": "長野県松本市の山中で9月に行われた私的な「訓練」に参加した20代の男性3等陸尉が死亡した事件で、長野県警は17日、訓練を企画した自衛隊出身者と現役隊員4人の計5人を傷害の疑いで逮捕しました。3尉は体中に傷を負い、9月24日に死亡が確認されました。警察は死亡の経緯も調べています。",
+        "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss",
+        "source": "朝日新聞",
+        "img": "https://imgopt.asahi.com/ogp/AS20261217000419_comm.jpg"
+      },
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月16日 18:20",
+        "title": "米拡大抑止「実効性強化」　安保3文書原案、非核三原則巡り　18日にも閣議決定",
+        "summary": "政府がまとめた安全保障関連3文書の改定原案が16日に分かりました。非核三原則は「政策上の方針として堅持する」と明記する一方、アメリカの「核の傘」を含む拡大抑止の実効性を強める取り組みも記しました。自民党と日本維新の会は17日にも大筋で合意する見通しで、政府は18日にも閣議決定する方針です。",
+        "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119",
+        "source": "時事通信",
+        "img": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800"
+      },
+      {
+        "cat": "💹 経済",
+        "time": "12月17日 6:39",
+        "title": "東京と地方の税収格差 高市首相と小池知事が会談 調整大詰め",
+        "summary": "来年度の税制改正で最大の焦点となっている、東京とそれ以外の地域との税収格差の是正をめぐり、17日に高市総理大臣と東京都の小池知事が会談します。法人事業税（会社にかかる地方の税金）のうち、地方に再び配分する割合をどれだけ引き上げるかなどを話し合う見通しで、調整は大詰めを迎えています。",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+        "source": "NHKニュース",
+        "img": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000283475_1_l.jpg"
+      },
+      {
+        "cat": "🛡️ テクノロジー",
+        "time": "12月17日 6:44",
+        "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+        "summary": "Googleは、サイバー攻撃から守ることに特化したAIモデル「Gemini Titanium」を発表しました。弱点（脆弱性）の発見や検証、直すための修正パッチ作り、マルウェアの解析などに対応します。先行テストでは48時間で100件を超える未知の弱点が見つかりました。悪用を防ぐため、提供先は審査済みの組織に限られます。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004100/10015001/2048"
+      },
+      {
+        "cat": "⚽ スポーツ",
+        "time": "12月17日 0:05",
+        "title": "横浜・織田翔希、巨人入り決断へ",
+        "summary": "横浜高校の織田翔希投手（18）が、巨人に入団する決断に近づいていることが16日に分かりました。高校卒業後のアメリカ挑戦を表明していましたが、アメリカ球界のロックアウトで先行きが不透明になりました。14日には松井秀喜監督と直接話し、背番号「55」に込めた思いも聞きました。",
+        "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4",
+        "source": "日刊スポーツ",
+        "img": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-42161459-nksports-000-6-view.jpg?exp=10800"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-17",
+    "generated": "2026-12-17 07:35 JST",
+    "questions": [
+      {
+        "question": "私的な「訓練」が行われたのは、どこですか。",
+        "options": [
+          "青森県弘前市の山中",
+          "長野県松本市の山中",
+          "東京都内の山中",
+          "兵庫県内の山中"
+        ],
+        "answer": 1,
+        "explanation": "訓練は長野県松本市の山中で9月に行われました。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
+      },
+      {
+        "question": "長野県警が17日に逮捕したのは、合わせて何人ですか。",
+        "options": [
+          "2人",
+          "4人",
+          "7人",
+          "5人"
+        ],
+        "answer": 3,
+        "explanation": "訓練を企画した自衛隊出身者と現役隊員4人の計5人が逮捕されました。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
+      },
+      {
+        "question": "安全保障関連3文書の改定原案で、非核三原則はどう記されましたか。",
+        "options": [
+          "政策上の方針として堅持すると明記した",
+          "来年決めると明記した",
+          "見直すと明記した",
+          "削除すると明記した"
+        ],
+        "answer": 0,
+        "explanation": "非核三原則は「政策上の方針として堅持する」と明記されました。",
+        "source": "時事通信",
+        "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119"
+      },
+      {
+        "question": "政府は新たな3文書をいつ閣議決定する方針ですか。",
+        "options": [
+          "17日",
+          "16日",
+          "18日",
+          "来月"
+        ],
+        "answer": 2,
+        "explanation": "政府は18日にも閣議決定する方針です。",
+        "source": "時事通信",
+        "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119"
+      },
+      {
+        "question": "17日に会談するのは、誰と誰ですか。",
+        "options": [
+          "高市総理大臣と小池知事",
+          "高市総理大臣と松井監督",
+          "小池知事と植田総裁",
+          "高市総理大臣とGoogleの代表"
+        ],
+        "answer": 0,
+        "explanation": "高市総理大臣と東京都の小池知事が会談します。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
+      },
+      {
+        "question": "会談で話し合う見通しの税金は、どれですか。",
+        "options": [
+          "法人事業税",
+          "所得税",
+          "固定資産税",
+          "消費税"
+        ],
+        "answer": 0,
+        "explanation": "法人事業税のうち地方に再び配分する割合などを話し合う見通しです。",
+        "source": "NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
+      },
+      {
+        "question": "「Gemini Titanium」は、何に特化したAIモデルですか。",
+        "options": [
+          "翻訳",
+          "音楽作り",
+          "サイバー攻撃から守ること",
+          "天気予報"
+        ],
+        "answer": 2,
+        "explanation": "サイバー攻撃から守ることに特化したAIモデルです。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+      },
+      {
+        "question": "先行テストでは、48時間で未知の弱点が何件を超えて見つかりましたか。",
+        "options": [
+          "50件",
+          "1000件",
+          "100件",
+          "10件"
+        ],
+        "answer": 2,
+        "explanation": "48時間で100件を超える未知の弱点が見つかりました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+      },
+      {
+        "question": "織田翔希投手が入団する決断に近づいている球団は、どこですか。",
+        "options": [
+          "巨人",
+          "松井監督の母校",
+          "アメリカの球団",
+          "横浜高校"
+        ],
+        "answer": 0,
+        "explanation": "織田投手は巨人に入団する決断に近づいています。",
+        "source": "日刊スポーツ",
+        "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4"
+      },
+      {
+        "question": "織田投手が14日に直接話したのは、誰ですか。",
+        "options": [
+          "松井秀喜監督",
+          "小池知事",
+          "Googleの代表",
+          "高市総理大臣"
+        ],
+        "answer": 0,
+        "explanation": "14日に松井秀喜監督と直接話しました。",
+        "source": "日刊スポーツ",
+        "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4"
+      }
+    ]
+  }
+}
