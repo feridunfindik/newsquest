@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-16",
-  "generated": "2026-12-16 08:43 JST",
+  "date": "2026-12-17",
+  "generated": "2026-12-17 08:43 JST",
   "questions": [
     {
-      "question": "TRIPP transit koridorunu destekleyen bildiriyi imzalayan ülkeler arasında hangisi vardı?",
+      "question": "Dışişleri Bakanlığı saldırının neyin yeni bir örneği olduğunu belirtti?",
       "options": [
-        "İtalya",
-        "Yunanistan",
-        "Fransa",
-        "Kazakistan"
-      ],
-      "answer": 3,
-      "explanation": "Bildiriyi ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan imzaladı.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Donald Trump imza töreninde neyin teslime hazır olduğu mesajını verdi?",
-      "options": [
-        "F-35'lerin",
-        "S-400'lerin",
-        "F-16'ların",
-        "İnsansız hava araçlarının"
+        "Uluslararası hukuku hiçe sayan eylemlerin",
+        "Barış gücü işbirliğinin",
+        "Ateşkes anlaşmasına uyulmasının",
+        "Suriye'den çekilmenin"
       ],
       "answer": 0,
-      "explanation": "Trump, F-35'lerin teslime hazır olduğu mesajını verdi.",
+      "explanation": "Bakanlık, saldırının uluslararası hukuku hiçe sayan eylemlerin yeni bir örneği olduğunu belirtti.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007"
+    },
+    {
+      "question": "Saldırıda hayatını kaybeden barış gücü personeli hangi ülkedendi?",
+      "options": [
+        "İsrail",
+        "Suriye",
+        "Nepal",
+        "Türkiye"
+      ],
+      "answer": 2,
+      "explanation": "Nepalli barış gücü personeli için Nepal hükümetine ve BM'ye başsağlığı dilendi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007"
+    },
+    {
+      "question": "Hrant Dink hangi tarihte öldürülmüştü?",
+      "options": [
+        "17 Aralık 2026",
+        "16 Aralık 2026",
+        "19 Ocak 2017",
+        "19 Ocak 2007"
+      ],
+      "answer": 3,
+      "explanation": "Özete göre Hrant Dink 19 Ocak 2007'de öldürülmüştü.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "ÖTV tutarlarının yeniden belirlenmesi pompa fiyatlarına nasıl yansıyacak?",
+      "question": "İki uzman raporu nereye sunuldu?",
       "options": [
-        "Fiyatlarda artış oluşturacak",
-        "Yalnızca motorin fiyatını artıracak",
-        "Fiyatlarda artış oluşturmayacak",
-        "Fiyatları yarıya indirecek"
-      ],
-      "answer": 2,
-      "explanation": "ÖTV tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden belirlendi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html"
-    },
-    {
-      "question": "Akaryakıt ÖTV'sine ilişkin Cumhurbaşkanı Kararı nerede yayımlanarak yürürlüğe girdi?",
-      "options": [
-        "TBMM Genel Kurulunda",
-        "TRT Haber'de",
-        "Hazine ve Maliye Bakanlığı sitesinde",
-        "Resmî Gazete'de"
+        "Ankara Cumhuriyet Başsavcılığı'na",
+        "Avrupa Birliği'ne",
+        "Birleşmiş Milletler'e",
+        "İstanbul Cumhuriyet Başsavcılığı'na"
       ],
       "answer": 3,
-      "explanation": "Cumhurbaşkanı Kararı Resmî Gazete'de yayımlanarak yürürlüğe girdi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html"
+      "explanation": "İki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Konya'da kaç ilçede eğitime bir gün ara verildi?",
+      "question": "Erdoğan'a göre 'Made in EU' tasarısı neye aykırıdır?",
       "options": [
-        "6",
+        "Avrupa Birliği üyeliğine",
+        "Türkiye'nin üretim merkezlerine",
+        "Ortaklık dışındaki ticarete",
+        "Gümrük Birliği'nin esasına"
+      ],
+      "answer": 3,
+      "explanation": "Erdoğan tasarının Gümrük Birliği'nin esasına aykırı olduğunu söyledi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html"
+    },
+    {
+      "question": "Erdoğan Türkiye'nin Avrupa için ne olduğunu vurguladı?",
+      "options": [
+        "Hem pazar hem üretim merkezi",
+        "Yalnızca bir pazar",
+        "Yalnızca bir üretim merkezi",
+        "Ne pazar ne üretim merkezi"
+      ],
+      "answer": 0,
+      "explanation": "Türkiye'nin Avrupa için yalnızca bir pazar değil, üretim merkezi olduğu vurgulandı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html"
+    },
+    {
+      "question": "Kar nedeniyle eğitime ara verilen iller arasında hangisi vardır?",
+      "options": [
+        "İstanbul",
+        "İzmir",
+        "Antalya",
+        "Ordu"
+      ],
+      "answer": 3,
+      "explanation": "Ordu, kar nedeniyle eğitime ara verilen iller arasında sayıldı.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/egitime-kar-engeli-bazi-il-ve-ilcelerde-okullar-tatil-edildi-43416804"
+    },
+    {
+      "question": "Sivas il merkezinde taşımalı eğitime hangi gün ara verildi?",
+      "options": [
+        "19 Aralık Cumartesi",
+        "17 Aralık Perşembe",
+        "18 Aralık Cuma",
+        "16 Aralık Çarşamba"
+      ],
+      "answer": 1,
+      "explanation": "Sivas'ta taşımalı eğitime 17 Aralık Perşembe günü ara verildi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/egitime-kar-engeli-bazi-il-ve-ilcelerde-okullar-tatil-edildi-43416804"
+    },
+    {
+      "question": "CPJ raporuna göre Türkiye'de cezaevindeki gazeteci sayısı 2026 yılında kaça yükseldi?",
+      "options": [
         "8",
-        "5",
-        "10"
-      ],
-      "answer": 1,
-      "explanation": "Konya'da 8 ilçede eğitime bir gün ara verildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450"
-    },
-    {
-      "question": "Konya'da eğitime ara verilmesinin nedeni neydi?",
-      "options": [
-        "Elektrik kesintisi",
-        "Şiddetli deprem",
-        "Kar ve buzlanma",
-        "Sel baskını"
-      ],
-      "answer": 2,
-      "explanation": "Eğitime kar ve buzlanma nedeniyle bir gün ara verildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450"
-    },
-    {
-      "question": "2025 yılında vatandaşların cebinden yaptığı sağlık harcamaları yüzde kaç arttı?",
-      "options": [
-        "Yüzde 45",
-        "Yüzde 25",
-        "Yüzde 30",
-        "Yüzde 53"
-      ],
-      "answer": 3,
-      "explanation": "2025 yılında cepten sağlık harcamaları yüzde 53 arttı.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Sağlık harcamalarında payı düşen kurum hangisidir?",
-      "options": [
-        "Sigorta şirketleri",
-        "Belediyeler",
-        "Haneler",
-        "Sosyal Güvenlik Kurumu (SGK)"
-      ],
-      "answer": 3,
-      "explanation": "Hanelerin payı yükselirken Sosyal Güvenlik Kurumu'nun (SGK) payı düştü.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/türkiye-de-sağlık-harcamaları-artıyor-faturayı-kim-ödüyor/a-80230491?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Rojin Kabaiş soruşturmasında kaç yurt ve güvenlik görevlisi hakkında iddianame hazırlandı?",
-      "options": [
-        "5",
-        "11",
         "9",
-        "7"
+        "4",
+        "13"
       ],
-      "answer": 2,
-      "explanation": "İddianame 9 yurt ve güvenlik görevlisi hakkında hazırlandı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
+      "answer": 3,
+      "explanation": "Sayı 2025 yılında 8 iken 2026 yılında 13'e yükseldi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/cpj-türkiye-de-cezaevindeki-gazetecilerin-sayısı-artıyor/a-80241757?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "İddianamede görevliler için hangi ceza istendi?",
+      "question": "Türkiye dünya genelinde en çok gazeteci hapseden ülkeler listesinde kaçıncı sırada?",
       "options": [
-        "Para cezası",
-        "3 aydan 1 yıla kadar hapis",
-        "1 yıldan 3 yıla kadar hapis",
-        "6 aydan 2 yıla kadar hapis"
+        "4'üncü",
+        "13'üncü",
+        "8'inci",
+        "9'uncu"
       ],
-      "answer": 1,
-      "explanation": "Görevliler için \"görevi kötüye kullanmak\" suçundan 3 aydan 1 yıla kadar hapis istendi.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/rojin-kabais-sorusturmasinda-iddianame-hazirlandi-9-gorevliye-hapis-istemi-43415492"
+      "answer": 3,
+      "explanation": "Türkiye listede 9'uncu sırada yer alıyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/cpj-türkiye-de-cezaevindeki-gazetecilerin-sayısı-artıyor/a-80241757?maca=tur-rss-tur-all-1495-rdf"
     }
   ]
 }
