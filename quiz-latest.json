@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-17",
-  "generated": "2026-12-17 07:35 JST",
+  "date": "2026-12-18",
+  "generated": "2026-12-18 07:21 JST",
   "questions": [
     {
-      "question": "私的な「訓練」が行われたのは、どこですか。",
+      "question": "非核三原則とは、核兵器をどうすることですか。",
       "options": [
-        "青森県弘前市の山中",
-        "長野県松本市の山中",
-        "東京都内の山中",
-        "兵庫県内の山中"
+        "持たず・作らず・売らず",
+        "作らず・使わず・見せない",
+        "持たず・作らず・持ち込ませず",
+        "持たず・買わず・捨てる"
       ],
-      "answer": 1,
-      "explanation": "訓練は長野県松本市の山中で9月に行われました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
+      "answer": 2,
+      "explanation": "非核三原則は、核兵器を「持たず・作らず・持ち込ませず」とすることです。",
+      "source": "TBS NEWS DIG",
+      "url": "https://news.yahoo.co.jp/articles/7f737ad6d03a1051f145fb76d08d3a276b757f4a"
     },
     {
-      "question": "長野県警が17日に逮捕したのは、合わせて何人ですか。",
+      "question": "原子力潜水艦の保有については、いつを目途に結論を得ると明記されましたか。",
       "options": [
-        "2人",
-        "4人",
-        "7人",
-        "5人"
+        "2027年度",
+        "2026年度",
+        "2030年度",
+        "決まっていない"
+      ],
+      "answer": 0,
+      "explanation": "原子力潜水艦の保有については、2027年度を目途に結論を得ると明記されました。",
+      "source": "TBS NEWS DIG",
+      "url": "https://news.yahoo.co.jp/articles/7f737ad6d03a1051f145fb76d08d3a276b757f4a"
+    },
+    {
+      "question": "日本銀行は政策金利を何%程度へ引き上げると決める見通しですか。",
+      "options": [
+        "0.5%程度",
+        "2%程度",
+        "1.5%程度",
+        "1.25%程度"
+      ],
+      "answer": 2,
+      "explanation": "政策金利を1.25%程度から1.5%程度へ引き上げると決める見通しです。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDK0SKXVDKULFA039M.html?ref=rss"
+    },
+    {
+      "question": "利上げが決まれば、年3回の利上げは何年ぶりとなりますか。",
+      "options": [
+        "10年ぶり",
+        "30年ぶり",
+        "37年ぶり",
+        "20年ぶり"
+      ],
+      "answer": 2,
+      "explanation": "年3回の利上げは1989年以来37年ぶりとなります。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDK0SKXVDKULFA039M.html?ref=rss"
+    },
+    {
+      "question": "北海道で猛吹雪となる見込みなのは、いつからいつにかけてですか。",
+      "options": [
+        "17日朝から18日朝にかけて",
+        "19日夜から20日にかけて",
+        "18日昼だけ",
+        "18日明け方から19日にかけて"
       ],
       "answer": 3,
-      "explanation": "訓練を企画した自衛隊出身者と現役隊員4人の計5人が逮捕されました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
-    },
-    {
-      "question": "安全保障関連3文書の改定原案で、非核三原則はどう記されましたか。",
-      "options": [
-        "政策上の方針として堅持すると明記した",
-        "来年決めると明記した",
-        "見直すと明記した",
-        "削除すると明記した"
-      ],
-      "answer": 0,
-      "explanation": "非核三原則は「政策上の方針として堅持する」と明記されました。",
-      "source": "時事通信",
-      "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119"
-    },
-    {
-      "question": "政府は新たな3文書をいつ閣議決定する方針ですか。",
-      "options": [
-        "17日",
-        "16日",
-        "18日",
-        "来月"
-      ],
-      "answer": 2,
-      "explanation": "政府は18日にも閣議決定する方針です。",
-      "source": "時事通信",
-      "url": "https://news.yahoo.co.jp/articles/32e40decd7a081591d7829232642c05106193119"
-    },
-    {
-      "question": "17日に会談するのは、誰と誰ですか。",
-      "options": [
-        "高市総理大臣と小池知事",
-        "高市総理大臣と松井監督",
-        "小池知事と植田総裁",
-        "高市総理大臣とGoogleの代表"
-      ],
-      "answer": 0,
-      "explanation": "高市総理大臣と東京都の小池知事が会談します。",
+      "explanation": "18日明け方から19日にかけて猛吹雪となる見込みです。",
       "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93205"
     },
     {
-      "question": "会談で話し合う見通しの税金は、どれですか。",
+      "question": "交通への影響などに警戒するよう呼びかけているのは、どこですか。",
       "options": [
-        "法人事業税",
-        "所得税",
-        "固定資産税",
-        "消費税"
+        "日本銀行",
+        "警視庁",
+        "札幌管区気象台",
+        "ソニー銀行"
       ],
-      "answer": 0,
-      "explanation": "法人事業税のうち地方に再び配分する割合などを話し合う見通しです。",
+      "answer": 2,
+      "explanation": "札幌管区気象台が交通への影響などに警戒するよう呼びかけています。",
       "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93205"
     },
     {
-      "question": "「Gemini Titanium」は、何に特化したAIモデルですか。",
+      "question": "ゴンドラが落下したタワーマンションは、何階建てですか。",
       "options": [
-        "翻訳",
-        "音楽作り",
-        "サイバー攻撃から守ること",
-        "天気予報"
+        "20階建て",
+        "6階建て",
+        "29階建て",
+        "50階建て"
       ],
       "answer": 2,
-      "explanation": "サイバー攻撃から守ることに特化したAIモデルです。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+      "explanation": "東京・江戸川区南小岩の29階建てタワーマンションで事故がありました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1173397"
     },
     {
-      "question": "先行テストでは、48時間で未知の弱点が何件を超えて見つかりましたか。",
+      "question": "ゴンドラは高所から何階部分に落下しましたか。",
       "options": [
-        "50件",
-        "1000件",
-        "100件",
-        "10件"
+        "10階部分",
+        "3階部分",
+        "1階部分",
+        "6階部分"
       ],
-      "answer": 2,
-      "explanation": "48時間で100件を超える未知の弱点が見つかりました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+      "answer": 3,
+      "explanation": "ゴンドラは高所から6階部分に落下しました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1173397"
     },
     {
-      "question": "織田翔希投手が入団する決断に近づいている球団は、どこですか。",
+      "question": "ソニー銀行で個人情報が漏れたのは、顧客何人分ですか。",
       "options": [
-        "巨人",
-        "松井監督の母校",
-        "アメリカの球団",
-        "横浜高校"
-      ],
-      "answer": 0,
-      "explanation": "織田投手は巨人に入団する決断に近づいています。",
-      "source": "日刊スポーツ",
-      "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4"
-    },
-    {
-      "question": "織田投手が14日に直接話したのは、誰ですか。",
-      "options": [
-        "松井秀喜監督",
-        "小池知事",
-        "Googleの代表",
-        "高市総理大臣"
+        "121人分",
+        "1000人分",
+        "3人分",
+        "12人分"
       ],
       "answer": 0,
-      "explanation": "14日に松井秀喜監督と直接話しました。",
-      "source": "日刊スポーツ",
-      "url": "https://news.yahoo.co.jp/articles/98a53a4167d563a94803bdd6cecd01e9d2d37da4"
+      "explanation": "顧客121人分の個人情報が漏れたと発表されました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/"
+    },
+    {
+      "question": "漏れた情報に含まれていないものは、どれですか。",
+      "options": [
+        "住所",
+        "口座番号",
+        "漢字の氏名",
+        "パスワード"
+      ],
+      "answer": 3,
+      "explanation": "パスワードやデビットカード番号は含まれていません。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/"
     }
   ]
 }
