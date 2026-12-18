@@ -1,50 +1,51 @@
 {
-  "date": "2026-12-17",
-  "updated": "2026-12-17 02:42 TSİ",
+  "date": "2026-12-18",
+  "updated": "2026-12-18 02:44 TSİ",
   "articles": [
     {
-      "cat": "🌍 Dünya",
-      "time": "16 Aralık 23:46",
-      "title": "Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi",
-      "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'nin güneyindeki Birleşmiş Milletler Ateşkes Gözlem Gücü'ne (UNDOF) ait gözlem noktasını hedef alan saldırısının, uluslararası hukuku hiçe sayan eylemlerin yeni bir örneği olduğunu belirtti. Saldırıda hayatını kaybeden Nepalli barış gücü personeli için Nepal hükümetine ve BM'ye başsağlığı dilendi. Türkiye, İsrail'in Suriye topraklarından çekilmesini ve 1974 anlaşmasına uymasını istedi.",
-      "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/16/thumbs_b_c_b043b10780d60783d1c7c488cc915654.jpg"
-    },
-    {
-      "cat": "🚨 Gündem",
-      "time": "16 Aralık 19:14",
-      "title": "Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor",
-      "summary": "Gazeteci ve yazar Hrant Dink'in 19 Ocak 2007'de öldürülmesine ilişkin yeni bulgular içeren iki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu. Dink ailesi, avukatları ve bağımsız araştırma kuruluşlarının yöneticileri raporlara ilişkin basın toplantısı düzenledi. Raporlar, silah atışlarının tamamından Ogün Samast'ın tek başına sorumlu olmayabileceğini ve olayda başka bir kişinin de ateş etmiş olabileceğini gündeme getiriyor.",
-      "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png"
-    },
-    {
       "cat": "💹 Ekonomi",
-      "time": "16 Aralık 17:00",
-      "title": "Cumhurbaşkanı Erdoğan: Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Avrupa Birliği'nin 'Made in EU' tasarısının Gümrük Birliği'nin esasına, ekonomik gerçeklere ve ortaklık hukukuna aykırı olduğunu söyledi. Erdoğan, konunun Türkiye için olduğu kadar Avrupa Birliği üyesi ülkeler için de önemli olduğunu belirterek, Türkiye'yi dışlayan hiçbir politikanın Avrupa'da başarılı olamayacağını ifade etti. Türkiye'nin Avrupa için yalnızca bir pazar değil, üretim merkezi olduğunu vurguladı.",
-      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
+      "time": "18 Aralık 00:21",
+      "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
+      "summary": "BDDK, dönem borcu kısmen ya da tamamen ödenmemiş bireysel kredi kartları ile ödemesi 30 günden fazla gecikmiş ihtiyaç kredilerinin, kredili mevduat hesapları dahil, yeniden yapılandırılabilmesine karar verdi. Yararlanmak isteyenlerin karar tarihinden itibaren 3 ay içinde başvurması gerekecek ve yapılandırma azami 48 ay vadeyle yapılabilecek.",
+      "url": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
       "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509307.jpg"
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2468000/kredi-karti-2468564.jpg"
+    },
+    {
+      "cat": "🏛️ Siyaset",
+      "time": "17 Aralık 14:46",
+      "title": "'Made in EU' yasasında müzakere yetkisine onay verildi",
+      "summary": "Avrupa Parlamentosu, Sanayi Hızlandırma Yasası için üye devletlerle müzakere yetkisini 185 hayır oyuna karşı 318 evet oyuyla kabul etti; 20 milletvekili çekimser kaldı. Düzenleme, kamu ihalelerinde ve devlet desteklerinde AB üretimi ürünlere öncelik tanıyor. Cumhurbaşkanı Erdoğan, Türkiye'nin Gümrük Birliği üyesi olduğunu hatırlatarak tasarıya tepki gösterdi. Metin nihai değil; Türkiye'ye ilişkin hükümler müzakerelerde değişebilir.",
+      "url": "https://www.milliyet.com.tr/dunya/son-dakika-avrupadan-kritik-hamle-made-in-eu-yasasinin-muzakere-yetkisine-onay-7723720",
+      "source": "Milliyet",
+      "img": "https://image.milimaj.com/i/milliyet/75/0x0/6b23cbd41f0ca03add049f3c.jpg"
+    },
+    {
+      "cat": "🌍 Dünya",
+      "time": "17 Aralık 12:55",
+      "title": "ABD'nin yeni Doğu Akdeniz hamlesi: Türkiye nasıl dışarıda bırakıldı?",
+      "summary": "ABD Temsilciler Meclisi, Doğu Akdeniz'i Amerikan dış politikasında öncelikli bölge yapmayı ve seçilen ortaklarla enerji, savunma ve diplomasi işbirliğini derinleştirmeyi öngören Doğu Akdeniz Geçidi Yasa Tasarısı'nı kabul etti. Tasarıdaki Doğu Akdeniz ülkeleri tanımı yalnızca Yunanistan, Güney Kıbrıs, İsrail ve Mısır'ı kapsıyor; Türkiye yer almıyor. Yasalaşması için Senato onayı ve ABD Başkanı Donald Trump'ın imzası gerekiyor.",
+      "url": "https://www.cumhuriyet.com.tr/dunya/abd-nin-yeni-dogu-akdeniz-hamlesi-turkiye-nasil-disarida-birakildi-2565726",
+      "source": "Cumhuriyet",
+      "img": "https://media.cumhuriyet.com.tr/Archive/4111d9a8-b299-4f47-a499-ccdb4b7a6972.jpg"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "16 Aralık 23:26",
-      "title": "Eğitime kar engeli... Bazı il ve ilçelerde okullar tatil edildi",
-      "summary": "Ordu, Hakkari, Sivas, Elazığ, Samsun ve Giresun'da kar yağışı ve olumsuz hava koşulları nedeniyle eğitime ara verildi. Ordu'da bazı ilçelerde okulların tamamında, bazı ilçelerde ise belirli okullarda eğitim durduruldu. Sivas il merkezinde taşımalı eğitime 17 Aralık Perşembe günü bir gün ara verilirken, Elazığ il merkezindeki resmi ve özel okullarda da eğitime ara verildiği duyuruldu.",
-      "url": "https://www.hurriyet.com.tr/gundem/egitime-kar-engeli-bazi-il-ve-ilcelerde-okullar-tatil-edildi-43416804",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22f3ea9a7be0d9c9fabf49.jpg"
+      "time": "18 Aralık 00:03",
+      "title": "Elazığ ve Sivas'ta taşımalı eğitime 1 gün ara verildi",
+      "summary": "Elazığ'da kent merkezi ile Sivrice ve Baskil ilçelerinde, Sivas il merkezinde ise taşımalı eğitime olumsuz hava koşulları nedeniyle 18 Aralık Cuma günü bir gün ara verildi. Valilikler, yoğun buzlanma ve don riskine dikkat çekti. Sivas'ta taşımalı eğitim kapsamında olmayan öğrenciler için eğitim öğretimin normal düzeninde süreceği belirtildi.",
+      "url": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/18/thumbs_b_c_d9b6a62f2971784b82452c663742a888.jpg"
     },
     {
-      "cat": "🚨 Gündem",
-      "time": "16 Aralık 17:47",
-      "title": "CPJ: Türkiye'de cezaevindeki gazetecilerin sayısı artıyor",
-      "summary": "Gazetecileri Koruma Komitesi'nin (CPJ) raporuna göre Türkiye'de cezaevindeki gazetecilerin sayısı 2025 yılında 8 iken 2026 yılında 13'e yükseldi. Türkiye, dünya genelinde en çok gazeteci hapseden ülkeler listesinde 9'uncu sırada yer alıyor. Raporda Türkiye, Avrupa ve Orta Asya bölgesinde Rusya, Azerbaycan ve Belarus'tan sonra en çok gazeteciyi hapseden dördüncü ülke olarak gösteriliyor.",
-      "url": "https://www.dw.com/tr/cpj-türkiye-de-cezaevindeki-gazetecilerin-sayısı-artıyor/a-80241757?maca=tur-rss-tur-all-1495-rdf",
-      "source": "DW Türkçe"
+      "cat": "⚽ Spor",
+      "time": "18 Aralık 02:02",
+      "title": "Tim Jabol-Folcarelli: 'Buraya ilk 8 için gelmiştik, bunu başardık'",
+      "summary": "Trabzonspor, Kızılyıldız'a 2-1 yenilmesine karşın UEFA Konferans Ligi'nde ilk 8'de bitirerek son 16 turuna adını yazdırdı. Sidny Lopes Cabral, zeminin çok kaygan olduğunu ve ilk yarıda yakaladıkları pozisyonları değerlendiremediklerini söyledi. Tim Jabol-Folcarelli ise ilk 8 için geldiklerini, 7. sırada bitirmeyi başardıkları için mutlu olduklarını belirtti.",
+      "url": "https://www.hurriyet.com.tr/sporarena/tim-jabol-folcarelli-buraya-ilk-8-icin-gelmistik-bunu-basardik-43418158",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2469f8052c311acfb5ebe9.jpg"
     }
   ]
 }

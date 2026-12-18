@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-17",
-  "generated": "2026-12-17 08:43 JST",
+  "date": "2026-12-18",
+  "generated": "2026-12-18 08:45 JST",
   "questions": [
     {
-      "question": "Dışişleri Bakanlığı saldırının neyin yeni bir örneği olduğunu belirtti?",
+      "question": "BDDK düzenlemesine göre borç yapılandırması en fazla kaç ay vadeyle yapılabilecek?",
       "options": [
-        "Uluslararası hukuku hiçe sayan eylemlerin",
-        "Barış gücü işbirliğinin",
-        "Ateşkes anlaşmasına uyulmasının",
-        "Suriye'den çekilmenin"
+        "48 ay",
+        "36 ay",
+        "24 ay",
+        "12 ay"
       ],
       "answer": 0,
-      "explanation": "Bakanlık, saldırının uluslararası hukuku hiçe sayan eylemlerin yeni bir örneği olduğunu belirtti.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007"
+      "explanation": "Özete göre yapılandırma azami 48 ay vadeyle yapılabilecek.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html"
     },
     {
-      "question": "Saldırıda hayatını kaybeden barış gücü personeli hangi ülkedendi?",
+      "question": "Yapılandırmadan yararlanmak isteyenlerin karar tarihinden itibaren ne kadar süre içinde başvurması gerekiyor?",
       "options": [
-        "İsrail",
-        "Suriye",
-        "Nepal",
-        "Türkiye"
+        "6 ay",
+        "12 ay",
+        "1 ay",
+        "3 ay"
+      ],
+      "answer": 3,
+      "explanation": "Özete göre başvurunun karar tarihinden itibaren 3 ay içinde yapılması gerekiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html"
+    },
+    {
+      "question": "Avrupa Parlamentosu müzakere yetkisini kaç evet oyuyla kabul etti?",
+      "options": [
+        "318",
+        "185",
+        "20",
+        "250"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre yetki, 185 hayır oyuna karşı 318 evet oyuyla kabul edildi.",
+      "source": "Milliyet",
+      "url": "https://www.milliyet.com.tr/dunya/son-dakika-avrupadan-kritik-hamle-made-in-eu-yasasinin-muzakere-yetkisine-onay-7723720"
+    },
+    {
+      "question": "Cumhurbaşkanı Erdoğan tasarıya tepki gösterirken Türkiye'nin ne olduğunu hatırlattı?",
+      "options": [
+        "Gümrük Birliği üyesi olduğunu",
+        "NATO üyesi olmadığını",
+        "AB üyesi olduğunu",
+        "Avrupa Konseyi üyesi olduğunu"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre Erdoğan, Türkiye'nin Gümrük Birliği üyesi olduğunu hatırlattı.",
+      "source": "Milliyet",
+      "url": "https://www.milliyet.com.tr/dunya/son-dakika-avrupadan-kritik-hamle-made-in-eu-yasasinin-muzakere-yetkisine-onay-7723720"
+    },
+    {
+      "question": "Tasarıdaki Doğu Akdeniz ülkeleri tanımında hangisi yer almıyor?",
+      "options": [
+        "Mısır",
+        "Yunanistan",
+        "Türkiye",
+        "İsrail"
       ],
       "answer": 2,
-      "explanation": "Nepalli barış gücü personeli için Nepal hükümetine ve BM'ye başsağlığı dilendi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007"
+      "explanation": "Özete göre tanım Yunanistan, Güney Kıbrıs, İsrail ve Mısır'ı kapsıyor; Türkiye yer almıyor.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/dunya/abd-nin-yeni-dogu-akdeniz-hamlesi-turkiye-nasil-disarida-birakildi-2565726"
     },
     {
-      "question": "Hrant Dink hangi tarihte öldürülmüştü?",
+      "question": "Doğu Akdeniz Geçidi Yasa Tasarısı'nın yasalaşması için ne gerekiyor?",
       "options": [
-        "17 Aralık 2026",
-        "16 Aralık 2026",
-        "19 Ocak 2017",
-        "19 Ocak 2007"
-      ],
-      "answer": 3,
-      "explanation": "Özete göre Hrant Dink 19 Ocak 2007'de öldürülmüştü.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "İki uzman raporu nereye sunuldu?",
-      "options": [
-        "Ankara Cumhuriyet Başsavcılığı'na",
-        "Avrupa Birliği'ne",
-        "Birleşmiş Milletler'e",
-        "İstanbul Cumhuriyet Başsavcılığı'na"
-      ],
-      "answer": 3,
-      "explanation": "İki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Erdoğan'a göre 'Made in EU' tasarısı neye aykırıdır?",
-      "options": [
-        "Avrupa Birliği üyeliğine",
-        "Türkiye'nin üretim merkezlerine",
-        "Ortaklık dışındaki ticarete",
-        "Gümrük Birliği'nin esasına"
-      ],
-      "answer": 3,
-      "explanation": "Erdoğan tasarının Gümrük Birliği'nin esasına aykırı olduğunu söyledi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html"
-    },
-    {
-      "question": "Erdoğan Türkiye'nin Avrupa için ne olduğunu vurguladı?",
-      "options": [
-        "Hem pazar hem üretim merkezi",
-        "Yalnızca bir pazar",
-        "Yalnızca bir üretim merkezi",
-        "Ne pazar ne üretim merkezi"
-      ],
-      "answer": 0,
-      "explanation": "Türkiye'nin Avrupa için yalnızca bir pazar değil, üretim merkezi olduğu vurgulandı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html"
-    },
-    {
-      "question": "Kar nedeniyle eğitime ara verilen iller arasında hangisi vardır?",
-      "options": [
-        "İstanbul",
-        "İzmir",
-        "Antalya",
-        "Ordu"
-      ],
-      "answer": 3,
-      "explanation": "Ordu, kar nedeniyle eğitime ara verilen iller arasında sayıldı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/egitime-kar-engeli-bazi-il-ve-ilcelerde-okullar-tatil-edildi-43416804"
-    },
-    {
-      "question": "Sivas il merkezinde taşımalı eğitime hangi gün ara verildi?",
-      "options": [
-        "19 Aralık Cumartesi",
-        "17 Aralık Perşembe",
-        "18 Aralık Cuma",
-        "16 Aralık Çarşamba"
+        "Türkiye'nin onayı",
+        "Senato onayı ve Donald Trump'ın imzası",
+        "Yalnızca Temsilciler Meclisi onayı",
+        "Avrupa Parlamentosu onayı"
       ],
       "answer": 1,
-      "explanation": "Sivas'ta taşımalı eğitime 17 Aralık Perşembe günü ara verildi.",
+      "explanation": "Özete göre yasalaşması için Senato onayı ve ABD Başkanı Donald Trump'ın imzası gerekiyor.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/dunya/abd-nin-yeni-dogu-akdeniz-hamlesi-turkiye-nasil-disarida-birakildi-2565726"
+    },
+    {
+      "question": "Taşımalı eğitime bir gün ara verilen iller hangileridir?",
+      "options": [
+        "Sivas ve Kayseri",
+        "Elazığ ve Malatya",
+        "Baskil ve Sivrice",
+        "Elazığ ve Sivas"
+      ],
+      "answer": 3,
+      "explanation": "Özete göre Elazığ ve Sivas'ta taşımalı eğitime bir gün ara verildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244"
+    },
+    {
+      "question": "Sivas'ta taşımalı eğitim kapsamında olmayan öğrenciler için ne belirtildi?",
+      "options": [
+        "Eğitim öğretimin normal düzeninde süreceği",
+        "Eğitimin tamamen duracağı",
+        "Derslerin uzaktan yapılacağı",
+        "Okulların bir hafta kapanacağı"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre Sivas'ta taşımalı eğitim kapsamında olmayan öğrenciler için eğitim öğretim normal düzeninde sürecek.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244"
+    },
+    {
+      "question": "Trabzonspor Kızılyıldız maçını hangi skorla kaybetti?",
+      "options": [
+        "3-1",
+        "2-1",
+        "2-0",
+        "1-0"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre Trabzonspor, Kızılyıldız'a 2-1 yenilmesine karşın son 16 turuna kaldı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/egitime-kar-engeli-bazi-il-ve-ilcelerde-okullar-tatil-edildi-43416804"
+      "url": "https://www.hurriyet.com.tr/sporarena/tim-jabol-folcarelli-buraya-ilk-8-icin-gelmistik-bunu-basardik-43418158"
     },
     {
-      "question": "CPJ raporuna göre Türkiye'de cezaevindeki gazeteci sayısı 2026 yılında kaça yükseldi?",
+      "question": "Tim Jabol-Folcarelli, Trabzonspor'un ligi kaçıncı sırada bitirdiğini söyledi?",
       "options": [
-        "8",
-        "9",
-        "4",
-        "13"
+        "6. sırada",
+        "7. sırada",
+        "8. sırada",
+        "5. sırada"
       ],
-      "answer": 3,
-      "explanation": "Sayı 2025 yılında 8 iken 2026 yılında 13'e yükseldi.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/cpj-türkiye-de-cezaevindeki-gazetecilerin-sayısı-artıyor/a-80241757?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Türkiye dünya genelinde en çok gazeteci hapseden ülkeler listesinde kaçıncı sırada?",
-      "options": [
-        "4'üncü",
-        "13'üncü",
-        "8'inci",
-        "9'uncu"
-      ],
-      "answer": 3,
-      "explanation": "Türkiye listede 9'uncu sırada yer alıyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/cpj-türkiye-de-cezaevindeki-gazetecilerin-sayısı-artıyor/a-80241757?maca=tur-rss-tur-all-1495-rdf"
+      "answer": 1,
+      "explanation": "Özete göre Folcarelli, 7. sırada bitirmeyi başardıkları için mutlu olduklarını belirtti.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/tim-jabol-folcarelli-buraya-ilk-8-icin-gelmistik-bunu-basardik-43418158"
     }
   ]
 }
