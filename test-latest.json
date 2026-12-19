@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-19",
-  "generated": "2026-12-19 08:47 JST",
+  "date": "2026-12-20",
+  "generated": "2026-12-20 08:44 JST",
   "questions": [
     {
-      "question": "Kredi kartı ve ihtiyaç kredisi borçları en fazla kaç aya kadar yapılandırılabilecek?",
+      "question": "Van'daki deprem hangi ilçede meydana geldi?",
       "options": [
-        "24 ay",
-        "36 ay",
-        "48 ay",
-        "60 ay"
+        "Başkale",
+        "Çaldıran",
+        "Erciş",
+        "Muradiye"
+      ],
+      "answer": 3,
+      "explanation": "Deprem Van'ın Muradiye ilçesinde meydana geldi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html"
+    },
+    {
+      "question": "İçişleri Bakanı Mustafa Çiftçi kaç artçı sarsıntı yaşandığını açıkladı?",
+      "options": [
+        "26",
+        "36",
+        "16",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "Çiftçi, 26 artçı sarsıntı yaşandığını ve 27 ihbar alındığını açıkladı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html"
+    },
+    {
+      "question": "Romanya açıklarında kaç kargo gemisine İHA saldırısı düzenlendi?",
+      "options": [
+        "Beş",
+        "Dört",
+        "İki",
+        "Üç"
+      ],
+      "answer": 3,
+      "explanation": "Saldırılarda hedef alınan gemi sayısının üç olduğu belirtildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Kayıp olduğu bildirilen kaptan hangi ülkenin vatandaşıdır?",
+      "options": [
+        "Ukrayna",
+        "Rusya",
+        "Türkiye",
+        "Romanya"
       ],
       "answer": 2,
-      "explanation": "Düzenlemeyle kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yeniden yapılandırma imkanı getirildi.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website"
+      "explanation": "Gemilerden birinin kaptanının Türk olduğu ve halen kayıp olduğu bildirildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Borç dilimi sınırları 1 Ocak 2027'den itibaren hangi tutarlara yükselecek?",
+      "question": "Özgür Özel, yeni cumhurbaşkanı adayının nasıl belirlenmesini tercih ettiğini söyledi?",
       "options": [
-        "30 bin ve 180 bin lira",
-        "40 bin ve 180 bin lira",
-        "50 bin ve 250 bin lira",
-        "40 bin ve 200 bin lira"
-      ],
-      "answer": 3,
-      "explanation": "30 bin ve 180 bin lira olan sınırlar, 1 Ocak 2027'den itibaren 40 bin ve 200 bin liraya yükselecek.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website"
-    },
-    {
-      "question": "Milli Savunma Bakanı Yaşar Güler, S-400 sistemleriyle ilgili ne yapmak istediklerini söyledi?",
-      "options": [
-        "Başka ihtiyaçlarla değiştirmek ve elden çıkarmak",
-        "Sistemleri depoda tutmak",
-        "Yeni S-400 sistemleri almak",
-        "Sistemleri başka bir ülkeye kiralamak"
-      ],
-      "answer": 0,
-      "explanation": "Güler, S-400 sistemlerini başka ihtiyaçlarla değiştirmek ve elden çıkarmak istediklerini söyledi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
-    },
-    {
-      "question": "Güler'in istediği sağlık sistemi neye benzeyecek?",
-      "options": [
-        "Özel bir hastaneye",
-        "Bir şehir hastanesine",
-        "Bir üniversite hastanesine",
-        "GATA'ya"
-      ],
-      "answer": 3,
-      "explanation": "Güler, Türk Silahlı Kuvvetlerine ait, tıp fakültesini de içeren GATA benzeri bir sağlık sistemi istediklerini kaydetti.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
-    },
-    {
-      "question": "\"Made in EU\" görüşmelerinde ortak tutum belirlenemeyen toplantı kaçıncı toplantıydı?",
-      "options": [
-        "Üçüncü",
-        "İkinci",
-        "Birinci",
-        "Dördüncü"
-      ],
-      "answer": 0,
-      "explanation": "Avrupa Birliği üyesi 27 ülkenin daimi temsilcileri, Brüksel'deki üçüncü toplantıda da ortak tutum belirleyemedi.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164"
-    },
-    {
-      "question": "İrlanda'nın uzlaşı metninde otomotivde kapsam dışında kalan ülkeler hangileridir?",
-      "options": [
-        "Türkiye, Fransa ve Almanya",
-        "Türkiye, Fas ve Sırbistan",
-        "Türkiye, Japonya ve Güney Kore",
-        "Fas, İspanya ve Sırbistan"
+        "Tek başına kendisinin kararıyla",
+        "Büyük bir toplumsal katılımla",
+        "Anket yapılmadan",
+        "Kapalı bir toplantıda"
       ],
       "answer": 1,
-      "explanation": "Uzlaşı metninde Türkiye, Fas ve Sırbistan otomotivde kapsam dışında kalmaya devam ediyor.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164"
+      "explanation": "Özel, yeni adayın büyük bir toplumsal katılımla belirlenmesini tercih ettiğini söyledi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "Yasa dışı bahis soruşturmasında kaç şüpheli tutuklandı?",
+      "question": "Özgür Özel seçimlerin ne zaman yapılmasını beklediğini söyledi?",
       "options": [
-        "39 şüpheli",
-        "10 şüpheli",
-        "35 şüpheli",
-        "25 şüpheli"
-      ],
-      "answer": 3,
-      "explanation": "Yakalanan şüphelilerden 25'i tutuklandı, 10'u adli kontrol şartıyla serbest bırakıldı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188"
-    },
-    {
-      "question": "Operasyonlar Ankara merkezli kaç ilde düzenlendi?",
-      "options": [
-        "7 ilde",
-        "12 ilde",
-        "5 ilde",
-        "9 ilde"
-      ],
-      "answer": 0,
-      "explanation": "Ankara merkezli 7 ilde düzenlenen operasyonlarda 35 şüpheli yakalandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188"
-    },
-    {
-      "question": "Bayraktar TB2 toplam kaç uçuş saatini aştı?",
-      "options": [
-        "1 milyon",
-        "500 bin",
-        "2 milyon",
-        "1.5 milyon"
-      ],
-      "answer": 3,
-      "explanation": "Bayraktar TB2, toplam 1.5 milyon uçuş saatini aştı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
-    },
-    {
-      "question": "Bayraktar TB2 hangi yıl envantere girdi?",
-      "options": [
-        "2010 yılında",
-        "2020 yılında",
-        "2014 yılında",
-        "2018 yılında"
+        "2029 yılının mart ayında",
+        "2028 yılının eylül ayında",
+        "2028 yılının mart ya da nisan ayında",
+        "2027 yılının mart ya da nisan ayında"
       ],
       "answer": 2,
-      "explanation": "Bayraktar TB2, 2014 yılında envantere girdi ve geçen 12 yılda rekor uçuş süresine ulaştı.",
+      "explanation": "Özel, seçimlerin 2028 yılının mart ya da nisan ayında yapılmasını beklediğini söyledi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Yasa dışı bahis operasyonlarında gözaltına alınan şüphelilerden kaçı tutuklandı?",
+      "options": [
+        "1105",
+        "1196",
+        "781",
+        "324"
+      ],
+      "answer": 2,
+      "explanation": "Gözaltına alınan 1196 şüpheliden 781'i tutuklandı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573"
+    },
+    {
+      "question": "Operasyonlar kaç ile genişletildi?",
+      "options": [
+        "70 ile",
+        "75 ile",
+        "66 ile",
+        "60 ile"
+      ],
+      "answer": 0,
+      "explanation": "Çalışmaların 70 ile genişletildiği operasyonlarda 7 bin 211 jandarma personeli görev aldı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573"
+    },
+    {
+      "question": "Yağışların gece ve pazar sabahı nerede yer yer kuvvetli olması bekleniyor?",
+      "options": [
+        "İç Anadolu'da",
+        "Balıkesir'in batısında",
+        "Doğu kesimlerde",
+        "İstanbul'da"
+      ],
+      "answer": 1,
+      "explanation": "Yağışların gece ve pazar sabahı Balıkesir'in batısında yer yer kuvvetli olması bekleniyor.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
+      "url": "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-20-aralik-hava-nasil-olacak-hafta-sonu-yagmur-ve-kar-yagacak-mi-meteoroloji-ve-43420241"
+    },
+    {
+      "question": "İstanbul'da yağmurun hangi gün yağması bekleniyor?",
+      "options": [
+        "20 Aralık Pazar",
+        "23 Aralık Çarşamba",
+        "22 Aralık Salı",
+        "21 Aralık Pazartesi"
+      ],
+      "answer": 2,
+      "explanation": "İstanbul'da yağmurun 22 Aralık Salı günü yağması bekleniyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-20-aralik-hava-nasil-olacak-hafta-sonu-yagmur-ve-kar-yagacak-mi-meteoroloji-ve-43420241"
     }
   ]
 }

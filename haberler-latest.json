@@ -1,51 +1,50 @@
 {
-  "date": "2026-12-19",
-  "updated": "2026-12-19 02:46 TSİ",
+  "date": "2026-12-20",
+  "updated": "2026-12-20 02:43 TSİ",
   "articles": [
     {
-      "cat": "💹 Ekonomi",
-      "time": "19 Aralık 00:09",
-      "title": "Kredi kartı ve ihtiyaç kredisi borçlarına 48 aya kadar yapılandırma",
-      "summary": "Resmi Gazete'de yayımlanan düzenlemelerle kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yeniden yapılandırma imkanı getirildi. Merkez Bankası, kredi kartı azami faiz oranlarında kullanılan borç dilimlerini de değiştirdi; 30 bin ve 180 bin lira olan sınırlar 1 Ocak 2027'den itibaren 40 bin ve 200 bin liraya yükselecek. Yapılandırmada aylık akdi faiz, yüzde 2,94'lük referans oranla sınırlandırıldı.",
-      "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website",
-      "source": "Habertürk",
-      "img": "https://static.domer.tr/100/2026-12-18/3935871_0ef3d76dcaaf49c96998de94de9ac736/c0r1o810p456/1200x628"
-    },
-    {
-      "cat": "🏛️ Siyaset",
-      "time": "18 Aralık 22:59",
-      "title": "Bakan Güler'den S-400 açıklaması: Başka ihtiyaçlarla değiştirmek istiyoruz",
-      "summary": "Milli Savunma Bakanı Yaşar Güler, TBMM Genel Kurulu'nda S-400 hava savunma sistemlerine ilişkin soruyu yanıtladı. Güler, sistemlerin ülkenin ihtiyacı olduğu dönemde alındığını belirterek, şimdi bunları başka ihtiyaçlarla değiştirmek ve elden çıkarmak istediklerini söyledi. Güler ayrıca, Türk Silahlı Kuvvetlerine ait, tıp fakültesini de içeren GATA benzeri bir sağlık sistemi istediklerini ve çalışmaların sürdüğünü kaydetti.",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
+      "cat": "🌧️ Hava/Afet",
+      "time": "20 Aralık 00:49",
+      "title": "Van'da 5,7 büyüklüğünde deprem",
+      "summary": "Van'ın Muradiye ilçesinde 5,7 büyüklüğünde deprem meydana geldi. AFAD, sarsıntının 10,16 kilometre derinlikte kaydedildiğini bildirdi. İçişleri Bakanı Mustafa Çiftçi, depremin Van, Ağrı, Iğdır, Hakkari ve Bitlis'te hissedildiğini, 26 artçı sarsıntı yaşandığını ve 27 ihbar alındığını açıkladı. Ekipler bölgede saha tarama çalışmalarını sürdürürken Van Valisi Ozan Balcı, kendilerine yansıyan bir olumsuzluk olmadığını söyledi.",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
       "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/yasar-guleraa-2511999.jpg"
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-depremdha-2512057.jpg"
     },
     {
       "cat": "🌍 Dünya",
-      "time": "18 Aralık 15:35",
-      "title": "Avrupa Birliği'nde \"Made in EU\" görüşmeleri askıya alındı",
-      "summary": "Avrupa Birliği üyesi 27 ülkenin daimi temsilcileri, Brüksel'de yaptıkları üçüncü toplantıda da \"Made in EU\" kriterlerini içeren Sanayi Hızlandırma Yasası'nda ortak tutum belirleyemedi. İrlanda'nın uzlaşı metninde Türkiye, Fas ve Sırbistan otomotivde kapsam dışında kalmaya devam ediyor. Ticaret Bakanlığı, nihai kararın en erken 2027 yılının ilk yarısında çıkabileceğini bildirdi.",
-      "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164",
-      "source": "NTV Haber",
-      "img": "https://images.ntv.com.tr/images/2026-12-16T115658Z_509194647_RC2ONFAOXNLY_RTRMADP_3_EU-STATE-AID-RULES-996415.jpg?format=webp&amp;width=1200&amp;height=630"
+      "time": "19 Aralık 19:18",
+      "title": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı, Türk kaptan kayıp",
+      "summary": "Romanya Devlet Başkanı Nicușor Dan, Romanya açıklarında üç kargo gemisine düzenlenen insansız hava aracı saldırılarından Rusya'yı sorumlu tuttu. Gemilerden birinin kaptanının Türk olduğu ve halen kayıp olduğu bildirildi. Karadeniz'de meydana gelen saldırılarda hedef alınan gemi sayısının üç olduğu belirtilirken, kayıp Türk kaptanın durumu haberde öne çıkan başlıklardan biri oldu.",
+      "url": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+    },
+    {
+      "cat": "🏛️ Siyaset",
+      "time": "19 Aralık 18:03",
+      "title": "Özgür Özel: Devlet Bey keşke ani bir çıkış yapsa",
+      "summary": "Yeni Parti Genel Başkanı Özgür Özel, DW Türkçe'ye verdiği söyleşide, Ekrem İmamoğlu ve Mansur Yavaş'ın aday olamaması hâlinde yeni cumhurbaşkanı adayının büyük bir toplumsal katılımla belirlenmesini tercih ettiğini söyledi. Özel, kendi siyasi kariyer planlamasında cumhurbaşkanı adaylığı olmadığını belirtti. Seçimlerin 2028 yılının mart ya da nisan ayında yapılmasını beklediğini söyleyen Özel, Devlet Bahçeli'ye erken seçim çağrısı yaptı.",
+      "url": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
     },
     {
       "cat": "🚨 Gündem",
-      "time": "18 Aralık 21:40",
-      "title": "Ankara'daki yasa dışı bahis soruşturmasında 25 şüpheli tutuklandı",
-      "summary": "Ankara Cumhuriyet Başsavcılığının yasa dışı bahis soruşturmasında 15 Aralık'ta 39 şüpheli hakkında gözaltı kararı verildi. Ankara merkezli 7 ilde düzenlenen operasyonlarda 35 şüpheli yakalandı; bunlardan 25'i tutuklandı, 10'u adli kontrol şartıyla serbest bırakıldı. Soruşturmada, 27 şüphelinin banka hesaplarında son 5 ayda 897 milyon 197 bin 171 lira işlem hacmi belirlendi.",
-      "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188",
+      "time": "19 Aralık 14:49",
+      "title": "Jandarmanın yasa dışı bahis operasyonlarında yakalanan 781 zanlı tutuklandı",
+      "summary": "Jandarmanın 15 Aralık'tan bu yana yasa dışı bahis ve kumara yönelik düzenlediği operasyonlarda gözaltına alınan 1196 şüpheliden 781'i tutuklandı, 324'ü hakkında adli kontrol tedbiri uygulandı. Çalışmaların 70 ile genişletildiği operasyonlarda 7 bin 211 jandarma personeli görev aldı. Kapatılması sağlanan yasa dışı bahis ve kumar sitesi sayısı 1105 olurken, el konulan mal varlığının değerinin yaklaşık 25 milyon lira olduğu belirtildi.",
+      "url": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573",
       "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/18/thumbs_b_c_452f5d740e57976e77268b6697ef177f.jpg"
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_4838e203c0b69c8e8fef58aa3ca55807.jpg"
     },
     {
-      "cat": "🔬 Teknoloji",
-      "time": "18 Aralık 17:55",
-      "title": "Bayraktar TB2 1.5 milyon uçuş saatini aştı",
-      "summary": "Türkiye'nin ilk milli SİHA'sı Bayraktar TB2, 2014 yılında envantere girmesinden bu yana geçen 12 yılda toplam 1.5 milyon uçuş saatini aştı. Baykar tarafından geliştirilen TB2, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü ve MİT tarafından operasyonel olarak kullanılıyor. Farklı coğrafyalarda ve zorlu harekat koşullarında görev yapan SİHA, ulaştığı uçuş süresiyle Türk havacılık tarihinde yeni bir rekora imza attı.",
-      "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105",
+      "cat": "🌧️ Hava/Afet",
+      "time": "19 Aralık 21:01",
+      "title": "Meteoroloji ve AKOM'dan sağanak uyarısı: İstanbul'a yağmur salı günü geliyor",
+      "summary": "Meteoroloji, Kıyı Ege ile Edirne, Kırklareli ve Çanakkale çevreleri ve Balıkesir'in batı ilçelerinde yağmur ve sağanak beklendiğini bildirdi. Yağışların gece ve pazar sabahı Balıkesir'in batısında yer yer kuvvetli olması bekleniyor. Marmara'nın batısı ve Kuzey Ege kıyılarında rüzgarın 40-60 kilometre hızla eseceği, iç ve doğu kesimlerde pus, sis, buzlanma ve don görüleceği belirtildi. İstanbul'da yağmurun 22 Aralık Salı günü yağması bekleniyor.",
+      "url": "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-20-aralik-hava-nasil-olacak-hafta-sonu-yagmur-ve-kar-yagacak-mi-meteoroloji-ve-43420241",
       "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2548d69a7be0d9c9faca11.jpg"
+      "img": "https://image.hurimg.com/i/hurriyet/90/0x0/6b26c64a9a7be0d9c9faceab.jpg"
     }
   ]
 }
