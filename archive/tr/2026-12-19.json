@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-19",
+  "news": {
+    "date": "2026-12-19",
+    "updated": "2026-12-19 02:46 TSİ",
+    "articles": [
+      {
+        "cat": "💹 Ekonomi",
+        "time": "19 Aralık 00:09",
+        "title": "Kredi kartı ve ihtiyaç kredisi borçlarına 48 aya kadar yapılandırma",
+        "summary": "Resmi Gazete'de yayımlanan düzenlemelerle kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yeniden yapılandırma imkanı getirildi. Merkez Bankası, kredi kartı azami faiz oranlarında kullanılan borç dilimlerini de değiştirdi; 30 bin ve 180 bin lira olan sınırlar 1 Ocak 2027'den itibaren 40 bin ve 200 bin liraya yükselecek. Yapılandırmada aylık akdi faiz, yüzde 2,94'lük referans oranla sınırlandırıldı.",
+        "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website",
+        "source": "Habertürk",
+        "img": "https://static.domer.tr/100/2026-12-18/3935871_0ef3d76dcaaf49c96998de94de9ac736/c0r1o810p456/1200x628"
+      },
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "18 Aralık 22:59",
+        "title": "Bakan Güler'den S-400 açıklaması: Başka ihtiyaçlarla değiştirmek istiyoruz",
+        "summary": "Milli Savunma Bakanı Yaşar Güler, TBMM Genel Kurulu'nda S-400 hava savunma sistemlerine ilişkin soruyu yanıtladı. Güler, sistemlerin ülkenin ihtiyacı olduğu dönemde alındığını belirterek, şimdi bunları başka ihtiyaçlarla değiştirmek ve elden çıkarmak istediklerini söyledi. Güler ayrıca, Türk Silahlı Kuvvetlerine ait, tıp fakültesini de içeren GATA benzeri bir sağlık sistemi istediklerini ve çalışmaların sürdüğünü kaydetti.",
+        "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/yasar-guleraa-2511999.jpg"
+      },
+      {
+        "cat": "🌍 Dünya",
+        "time": "18 Aralık 15:35",
+        "title": "Avrupa Birliği'nde \"Made in EU\" görüşmeleri askıya alındı",
+        "summary": "Avrupa Birliği üyesi 27 ülkenin daimi temsilcileri, Brüksel'de yaptıkları üçüncü toplantıda da \"Made in EU\" kriterlerini içeren Sanayi Hızlandırma Yasası'nda ortak tutum belirleyemedi. İrlanda'nın uzlaşı metninde Türkiye, Fas ve Sırbistan otomotivde kapsam dışında kalmaya devam ediyor. Ticaret Bakanlığı, nihai kararın en erken 2027 yılının ilk yarısında çıkabileceğini bildirdi.",
+        "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164",
+        "source": "NTV Haber",
+        "img": "https://images.ntv.com.tr/images/2026-12-16T115658Z_509194647_RC2ONFAOXNLY_RTRMADP_3_EU-STATE-AID-RULES-996415.jpg?format=webp&amp;width=1200&amp;height=630"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "time": "18 Aralık 21:40",
+        "title": "Ankara'daki yasa dışı bahis soruşturmasında 25 şüpheli tutuklandı",
+        "summary": "Ankara Cumhuriyet Başsavcılığının yasa dışı bahis soruşturmasında 15 Aralık'ta 39 şüpheli hakkında gözaltı kararı verildi. Ankara merkezli 7 ilde düzenlenen operasyonlarda 35 şüpheli yakalandı; bunlardan 25'i tutuklandı, 10'u adli kontrol şartıyla serbest bırakıldı. Soruşturmada, 27 şüphelinin banka hesaplarında son 5 ayda 897 milyon 197 bin 171 lira işlem hacmi belirlendi.",
+        "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/18/thumbs_b_c_452f5d740e57976e77268b6697ef177f.jpg"
+      },
+      {
+        "cat": "🔬 Teknoloji",
+        "time": "18 Aralık 17:55",
+        "title": "Bayraktar TB2 1.5 milyon uçuş saatini aştı",
+        "summary": "Türkiye'nin ilk milli SİHA'sı Bayraktar TB2, 2014 yılında envantere girmesinden bu yana geçen 12 yılda toplam 1.5 milyon uçuş saatini aştı. Baykar tarafından geliştirilen TB2, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü ve MİT tarafından operasyonel olarak kullanılıyor. Farklı coğrafyalarda ve zorlu harekat koşullarında görev yapan SİHA, ulaştığı uçuş süresiyle Türk havacılık tarihinde yeni bir rekora imza attı.",
+        "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2548d69a7be0d9c9faca11.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-19",
+    "generated": "2026-12-19 08:47 JST",
+    "questions": [
+      {
+        "question": "Kredi kartı ve ihtiyaç kredisi borçları en fazla kaç aya kadar yapılandırılabilecek?",
+        "options": [
+          "24 ay",
+          "36 ay",
+          "48 ay",
+          "60 ay"
+        ],
+        "answer": 2,
+        "explanation": "Düzenlemeyle kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yeniden yapılandırma imkanı getirildi.",
+        "source": "Habertürk",
+        "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website"
+      },
+      {
+        "question": "Borç dilimi sınırları 1 Ocak 2027'den itibaren hangi tutarlara yükselecek?",
+        "options": [
+          "30 bin ve 180 bin lira",
+          "40 bin ve 180 bin lira",
+          "50 bin ve 250 bin lira",
+          "40 bin ve 200 bin lira"
+        ],
+        "answer": 3,
+        "explanation": "30 bin ve 180 bin lira olan sınırlar, 1 Ocak 2027'den itibaren 40 bin ve 200 bin liraya yükselecek.",
+        "source": "Habertürk",
+        "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website"
+      },
+      {
+        "question": "Milli Savunma Bakanı Yaşar Güler, S-400 sistemleriyle ilgili ne yapmak istediklerini söyledi?",
+        "options": [
+          "Başka ihtiyaçlarla değiştirmek ve elden çıkarmak",
+          "Sistemleri depoda tutmak",
+          "Yeni S-400 sistemleri almak",
+          "Sistemleri başka bir ülkeye kiralamak"
+        ],
+        "answer": 0,
+        "explanation": "Güler, S-400 sistemlerini başka ihtiyaçlarla değiştirmek ve elden çıkarmak istediklerini söyledi.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
+      },
+      {
+        "question": "Güler'in istediği sağlık sistemi neye benzeyecek?",
+        "options": [
+          "Özel bir hastaneye",
+          "Bir şehir hastanesine",
+          "Bir üniversite hastanesine",
+          "GATA'ya"
+        ],
+        "answer": 3,
+        "explanation": "Güler, Türk Silahlı Kuvvetlerine ait, tıp fakültesini de içeren GATA benzeri bir sağlık sistemi istediklerini kaydetti.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
+      },
+      {
+        "question": "\"Made in EU\" görüşmelerinde ortak tutum belirlenemeyen toplantı kaçıncı toplantıydı?",
+        "options": [
+          "Üçüncü",
+          "İkinci",
+          "Birinci",
+          "Dördüncü"
+        ],
+        "answer": 0,
+        "explanation": "Avrupa Birliği üyesi 27 ülkenin daimi temsilcileri, Brüksel'deki üçüncü toplantıda da ortak tutum belirleyemedi.",
+        "source": "NTV Haber",
+        "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164"
+      },
+      {
+        "question": "İrlanda'nın uzlaşı metninde otomotivde kapsam dışında kalan ülkeler hangileridir?",
+        "options": [
+          "Türkiye, Fransa ve Almanya",
+          "Türkiye, Fas ve Sırbistan",
+          "Türkiye, Japonya ve Güney Kore",
+          "Fas, İspanya ve Sırbistan"
+        ],
+        "answer": 1,
+        "explanation": "Uzlaşı metninde Türkiye, Fas ve Sırbistan otomotivde kapsam dışında kalmaya devam ediyor.",
+        "source": "NTV Haber",
+        "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164"
+      },
+      {
+        "question": "Yasa dışı bahis soruşturmasında kaç şüpheli tutuklandı?",
+        "options": [
+          "39 şüpheli",
+          "10 şüpheli",
+          "35 şüpheli",
+          "25 şüpheli"
+        ],
+        "answer": 3,
+        "explanation": "Yakalanan şüphelilerden 25'i tutuklandı, 10'u adli kontrol şartıyla serbest bırakıldı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188"
+      },
+      {
+        "question": "Operasyonlar Ankara merkezli kaç ilde düzenlendi?",
+        "options": [
+          "7 ilde",
+          "12 ilde",
+          "5 ilde",
+          "9 ilde"
+        ],
+        "answer": 0,
+        "explanation": "Ankara merkezli 7 ilde düzenlenen operasyonlarda 35 şüpheli yakalandı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188"
+      },
+      {
+        "question": "Bayraktar TB2 toplam kaç uçuş saatini aştı?",
+        "options": [
+          "1 milyon",
+          "500 bin",
+          "2 milyon",
+          "1.5 milyon"
+        ],
+        "answer": 3,
+        "explanation": "Bayraktar TB2, toplam 1.5 milyon uçuş saatini aştı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
+      },
+      {
+        "question": "Bayraktar TB2 hangi yıl envantere girdi?",
+        "options": [
+          "2010 yılında",
+          "2020 yılında",
+          "2014 yılında",
+          "2018 yılında"
+        ],
+        "answer": 2,
+        "explanation": "Bayraktar TB2, 2014 yılında envantere girdi ve geçen 12 yılda rekor uçuş süresine ulaştı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
+      }
+    ]
+  }
+}

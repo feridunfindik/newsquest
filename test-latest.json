@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-18",
-  "generated": "2026-12-18 08:45 JST",
+  "date": "2026-12-19",
+  "generated": "2026-12-19 08:47 JST",
   "questions": [
     {
-      "question": "BDDK düzenlemesine göre borç yapılandırması en fazla kaç ay vadeyle yapılabilecek?",
+      "question": "Kredi kartı ve ihtiyaç kredisi borçları en fazla kaç aya kadar yapılandırılabilecek?",
       "options": [
-        "48 ay",
-        "36 ay",
         "24 ay",
-        "12 ay"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre yapılandırma azami 48 ay vadeyle yapılabilecek.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html"
-    },
-    {
-      "question": "Yapılandırmadan yararlanmak isteyenlerin karar tarihinden itibaren ne kadar süre içinde başvurması gerekiyor?",
-      "options": [
-        "6 ay",
-        "12 ay",
-        "1 ay",
-        "3 ay"
-      ],
-      "answer": 3,
-      "explanation": "Özete göre başvurunun karar tarihinden itibaren 3 ay içinde yapılması gerekiyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html"
-    },
-    {
-      "question": "Avrupa Parlamentosu müzakere yetkisini kaç evet oyuyla kabul etti?",
-      "options": [
-        "318",
-        "185",
-        "20",
-        "250"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre yetki, 185 hayır oyuna karşı 318 evet oyuyla kabul edildi.",
-      "source": "Milliyet",
-      "url": "https://www.milliyet.com.tr/dunya/son-dakika-avrupadan-kritik-hamle-made-in-eu-yasasinin-muzakere-yetkisine-onay-7723720"
-    },
-    {
-      "question": "Cumhurbaşkanı Erdoğan tasarıya tepki gösterirken Türkiye'nin ne olduğunu hatırlattı?",
-      "options": [
-        "Gümrük Birliği üyesi olduğunu",
-        "NATO üyesi olmadığını",
-        "AB üyesi olduğunu",
-        "Avrupa Konseyi üyesi olduğunu"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre Erdoğan, Türkiye'nin Gümrük Birliği üyesi olduğunu hatırlattı.",
-      "source": "Milliyet",
-      "url": "https://www.milliyet.com.tr/dunya/son-dakika-avrupadan-kritik-hamle-made-in-eu-yasasinin-muzakere-yetkisine-onay-7723720"
-    },
-    {
-      "question": "Tasarıdaki Doğu Akdeniz ülkeleri tanımında hangisi yer almıyor?",
-      "options": [
-        "Mısır",
-        "Yunanistan",
-        "Türkiye",
-        "İsrail"
+        "36 ay",
+        "48 ay",
+        "60 ay"
       ],
       "answer": 2,
-      "explanation": "Özete göre tanım Yunanistan, Güney Kıbrıs, İsrail ve Mısır'ı kapsıyor; Türkiye yer almıyor.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/dunya/abd-nin-yeni-dogu-akdeniz-hamlesi-turkiye-nasil-disarida-birakildi-2565726"
+      "explanation": "Düzenlemeyle kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yeniden yapılandırma imkanı getirildi.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website"
     },
     {
-      "question": "Doğu Akdeniz Geçidi Yasa Tasarısı'nın yasalaşması için ne gerekiyor?",
+      "question": "Borç dilimi sınırları 1 Ocak 2027'den itibaren hangi tutarlara yükselecek?",
       "options": [
-        "Türkiye'nin onayı",
-        "Senato onayı ve Donald Trump'ın imzası",
-        "Yalnızca Temsilciler Meclisi onayı",
-        "Avrupa Parlamentosu onayı"
-      ],
-      "answer": 1,
-      "explanation": "Özete göre yasalaşması için Senato onayı ve ABD Başkanı Donald Trump'ın imzası gerekiyor.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/dunya/abd-nin-yeni-dogu-akdeniz-hamlesi-turkiye-nasil-disarida-birakildi-2565726"
-    },
-    {
-      "question": "Taşımalı eğitime bir gün ara verilen iller hangileridir?",
-      "options": [
-        "Sivas ve Kayseri",
-        "Elazığ ve Malatya",
-        "Baskil ve Sivrice",
-        "Elazığ ve Sivas"
+        "30 bin ve 180 bin lira",
+        "40 bin ve 180 bin lira",
+        "50 bin ve 250 bin lira",
+        "40 bin ve 200 bin lira"
       ],
       "answer": 3,
-      "explanation": "Özete göre Elazığ ve Sivas'ta taşımalı eğitime bir gün ara verildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244"
+      "explanation": "30 bin ve 180 bin lira olan sınırlar, 1 Ocak 2027'den itibaren 40 bin ve 200 bin liraya yükselecek.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/bilgi/foto/kredi-kartinda-yeni-donem-resmi-gazete-de-yayimlandi-borclara-48-ay-yapilandirma-faiz-ve-limit-degisikligi-3935871/9?utm_source=facebook&utm_medium=articleshare&utm_campaign=website"
     },
     {
-      "question": "Sivas'ta taşımalı eğitim kapsamında olmayan öğrenciler için ne belirtildi?",
+      "question": "Milli Savunma Bakanı Yaşar Güler, S-400 sistemleriyle ilgili ne yapmak istediklerini söyledi?",
       "options": [
-        "Eğitim öğretimin normal düzeninde süreceği",
-        "Eğitimin tamamen duracağı",
-        "Derslerin uzaktan yapılacağı",
-        "Okulların bir hafta kapanacağı"
+        "Başka ihtiyaçlarla değiştirmek ve elden çıkarmak",
+        "Sistemleri depoda tutmak",
+        "Yeni S-400 sistemleri almak",
+        "Sistemleri başka bir ülkeye kiralamak"
       ],
       "answer": 0,
-      "explanation": "Özete göre Sivas'ta taşımalı eğitim kapsamında olmayan öğrenciler için eğitim öğretim normal düzeninde sürecek.",
+      "explanation": "Güler, S-400 sistemlerini başka ihtiyaçlarla değiştirmek ve elden çıkarmak istediklerini söyledi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
+    },
+    {
+      "question": "Güler'in istediği sağlık sistemi neye benzeyecek?",
+      "options": [
+        "Özel bir hastaneye",
+        "Bir şehir hastanesine",
+        "Bir üniversite hastanesine",
+        "GATA'ya"
+      ],
+      "answer": 3,
+      "explanation": "Güler, Türk Silahlı Kuvvetlerine ait, tıp fakültesini de içeren GATA benzeri bir sağlık sistemi istediklerini kaydetti.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
+    },
+    {
+      "question": "\"Made in EU\" görüşmelerinde ortak tutum belirlenemeyen toplantı kaçıncı toplantıydı?",
+      "options": [
+        "Üçüncü",
+        "İkinci",
+        "Birinci",
+        "Dördüncü"
+      ],
+      "answer": 0,
+      "explanation": "Avrupa Birliği üyesi 27 ülkenin daimi temsilcileri, Brüksel'deki üçüncü toplantıda da ortak tutum belirleyemedi.",
+      "source": "NTV Haber",
+      "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164"
+    },
+    {
+      "question": "İrlanda'nın uzlaşı metninde otomotivde kapsam dışında kalan ülkeler hangileridir?",
+      "options": [
+        "Türkiye, Fransa ve Almanya",
+        "Türkiye, Fas ve Sırbistan",
+        "Türkiye, Japonya ve Güney Kore",
+        "Fas, İspanya ve Sırbistan"
+      ],
+      "answer": 1,
+      "explanation": "Uzlaşı metninde Türkiye, Fas ve Sırbistan otomotivde kapsam dışında kalmaya devam ediyor.",
+      "source": "NTV Haber",
+      "url": "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164"
+    },
+    {
+      "question": "Yasa dışı bahis soruşturmasında kaç şüpheli tutuklandı?",
+      "options": [
+        "39 şüpheli",
+        "10 şüpheli",
+        "35 şüpheli",
+        "25 şüpheli"
+      ],
+      "answer": 3,
+      "explanation": "Yakalanan şüphelilerden 25'i tutuklandı, 10'u adli kontrol şartıyla serbest bırakıldı.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/elazig-ve-sivasta-tasimali-egitime-1-gun-ara-verildi/4163244"
+      "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188"
     },
     {
-      "question": "Trabzonspor Kızılyıldız maçını hangi skorla kaybetti?",
+      "question": "Operasyonlar Ankara merkezli kaç ilde düzenlendi?",
       "options": [
-        "3-1",
-        "2-1",
-        "2-0",
-        "1-0"
+        "7 ilde",
+        "12 ilde",
+        "5 ilde",
+        "9 ilde"
       ],
-      "answer": 1,
-      "explanation": "Özete göre Trabzonspor, Kızılyıldız'a 2-1 yenilmesine karşın son 16 turuna kaldı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/tim-jabol-folcarelli-buraya-ilk-8-icin-gelmistik-bunu-basardik-43418158"
+      "answer": 0,
+      "explanation": "Ankara merkezli 7 ilde düzenlenen operasyonlarda 35 şüpheli yakalandı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188"
     },
     {
-      "question": "Tim Jabol-Folcarelli, Trabzonspor'un ligi kaçıncı sırada bitirdiğini söyledi?",
+      "question": "Bayraktar TB2 toplam kaç uçuş saatini aştı?",
       "options": [
-        "6. sırada",
-        "7. sırada",
-        "8. sırada",
-        "5. sırada"
+        "1 milyon",
+        "500 bin",
+        "2 milyon",
+        "1.5 milyon"
       ],
-      "answer": 1,
-      "explanation": "Özete göre Folcarelli, 7. sırada bitirmeyi başardıkları için mutlu olduklarını belirtti.",
+      "answer": 3,
+      "explanation": "Bayraktar TB2, toplam 1.5 milyon uçuş saatini aştı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/tim-jabol-folcarelli-buraya-ilk-8-icin-gelmistik-bunu-basardik-43418158"
+      "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
+    },
+    {
+      "question": "Bayraktar TB2 hangi yıl envantere girdi?",
+      "options": [
+        "2010 yılında",
+        "2020 yılında",
+        "2014 yılında",
+        "2018 yılında"
+      ],
+      "answer": 2,
+      "explanation": "Bayraktar TB2, 2014 yılında envantere girdi ve geçen 12 yılda rekor uçuş süresine ulaştı.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
     }
   ]
 }
