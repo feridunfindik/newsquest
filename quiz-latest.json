@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-19",
-  "generated": "2026-12-19 08:05 JST",
+  "date": "2026-12-20",
+  "generated": "2026-12-20 07:44 JST",
   "questions": [
     {
-      "question": "18日午後10時前に起きた地震のマグニチュードはいくつでしたか？",
+      "question": "東京23区では、どれくらいの降雪が予想されていますか。",
       "options": [
-        "7.4",
-        "6.4",
-        "5.4",
-        "8.4"
+        "5cm",
+        "15cm",
+        "50cm",
+        "25cm"
       ],
       "answer": 0,
-      "explanation": "北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道で震度5強の揺れを観測しました。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
-    },
-    {
-      "question": "後発地震注意情報の対象は、合わせて何自治体ですか？",
-      "options": [
-        "82自治体",
-        "282自治体",
-        "182自治体",
-        "18自治体"
-      ],
-      "answer": 2,
-      "explanation": "対象は北海道・東北・関東の7道県にある182自治体です。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
-    },
-    {
-      "question": "政府が閣議決定したのは、何に関する3文書ですか？",
-      "options": [
-        "安全保障",
-        "観光",
-        "農業",
-        "教育"
-      ],
-      "answer": 0,
-      "explanation": "政府は、外交・安全保障や防衛力整備の基本方針となる新たな安全保障関連3文書を閣議決定しました。",
-      "source": "テレビ朝日 news",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/000556241.html"
-    },
-    {
-      "question": "原子力を動力とする潜水艦の導入について、結論を得るめどはいつですか？",
-      "options": [
-        "2030年度中",
-        "結論は出さない",
-        "2026年度中",
-        "2027年度中"
-      ],
-      "answer": 3,
-      "explanation": "原子力を動力とする潜水艦の導入は、検討のうえ2027年度中をめどに結論を得るとしています。",
-      "source": "テレビ朝日 news",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/000556241.html"
-    },
-    {
-      "question": "日本銀行は政策金利を何％へ引き上げることを決めましたか？",
-      "options": [
-        "1.25％",
-        "2.5％",
-        "0.5％",
-        "1.5％"
-      ],
-      "answer": 3,
-      "explanation": "日本銀行は、政策金利を1.25％から1.5％へ引き上げることを決めました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3167940"
-    },
-    {
-      "question": "1年で3回の利上げは、何年ぶりですか？",
-      "options": [
-        "57年ぶり",
-        "17年ぶり",
-        "37年ぶり",
-        "7年ぶり"
-      ],
-      "answer": 2,
-      "explanation": "1年で3回の利上げは、バブル期の1989年以来、37年ぶりとなります。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3167940"
-    },
-    {
-      "question": "20日正午からの24時間降雪量は、東京23区で多い所で何センチと予想されていますか？",
-      "options": [
-        "30センチ",
-        "10センチ",
-        "5センチ",
-        "3センチ"
-      ],
-      "answer": 3,
-      "explanation": "24時間降雪量は多い所で、東京23区で3センチ、関東地方南部の平地で5センチと予想されています。",
+      "explanation": "東京23区でも5cmの降雪が予想されています。",
       "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1174104"
+      "url": "https://www.fnn.jp/articles/-/1174894"
     },
     {
-      "question": "関東甲信地方で大雪となる所があると見込まれているのは、いつ頃ですか？",
+      "question": "東京都心では、いつ雪に変わる予想ですか。",
       "options": [
-        "12月25日から26日頃",
-        "12月20日から21日頃",
-        "1月1日から2日頃",
-        "12月18日から19日頃"
+        "夜",
+        "朝",
+        "翌週",
+        "昼"
+      ],
+      "answer": 0,
+      "explanation": "東京都心では夜には雪へと変わり、積雪となるおそれがあります。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1174894"
+    },
+    {
+      "question": "「私的な訓練」が行われたのはどこですか。",
+      "options": [
+        "兵庫県尼崎市",
+        "東京都新宿区",
+        "長野県松本市",
+        "青森県弘前市"
+      ],
+      "answer": 2,
+      "explanation": "訓練は長野県松本市で行われました。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3169372"
+    },
+    {
+      "question": "逮捕されたのは何人ですか。",
+      "options": [
+        "8人",
+        "2人",
+        "3人",
+        "5人"
+      ],
+      "answer": 3,
+      "explanation": "傷害の疑いで逮捕されたのは元自衛官ら5人です。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3169372"
+    },
+    {
+      "question": "ノジマで漏えいした顧客情報は最大で約何件ですか。",
+      "options": [
+        "約1848万件",
+        "約1万件",
+        "約18万件",
+        "約184万件"
+      ],
+      "answer": 0,
+      "explanation": "顧客情報が最大約1848万件漏えいしたと発表されました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
+    },
+    {
+      "question": "漏えいした情報に含まれないものはどれですか。",
+      "options": [
+        "生年月日",
+        "クレジットカード情報",
+        "郵便番号",
+        "メールアドレス"
       ],
       "answer": 1,
-      "explanation": "関東甲信地方では12月20日から21日頃にかけて、山沿いや山地を中心に大雪となる所がある見込みです。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1174104"
+      "explanation": "クレジットカード情報は含まないということです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
     },
     {
-      "question": "メルカリで流出した可能性がある顧客情報は、何人分ですか？",
+      "question": "佐賀県知事選で4選をめざす現職は誰ですか。",
       "options": [
-        "721人分",
-        "216人分",
-        "72160人分",
-        "7216人分"
+        "山口ゆかり氏",
+        "山口祥義氏",
+        "吉田ゆかり氏",
+        "吉田祥義氏"
       ],
-      "answer": 3,
-      "explanation": "対象には顧客7216人分の氏名や住所、電話番号などが含まれます。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/"
+      "answer": 1,
+      "explanation": "4選をめざす現職は山口祥義氏です。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDM3TJJVDMTTHB00LM.html?ref=rss"
     },
     {
-      "question": "顧客情報が流出した可能性がある原因は何ですか？",
+      "question": "期日前投票などは、18日時点で有権者の何％でしたか。",
       "options": [
-        "社員の紛失",
-        "停電",
-        "地震",
-        "APIの設定不備"
+        "54.61%",
+        "8.44%",
+        "33.28%",
+        "21.15%"
       ],
       "answer": 3,
-      "explanation": "APIの設定不備が原因で、顧客情報が流出した可能性があります。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/"
+      "explanation": "有権者の21.15%が期日前投票などを済ませました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDM3TJJVDMTTHB00LM.html?ref=rss"
+    },
+    {
+      "question": "生活保護の申請件数は、5年前と比べてどれくらい増えましたか。",
+      "options": [
+        "6.4%",
+        "16.4%",
+        "26.4%",
+        "30%"
+      ],
+      "answer": 1,
+      "explanation": "申請件数は5年前と比べて16.4%増えました。",
+      "source": "NEWSjp（共同通信）",
+      "url": "https://news.jp/i/1507110871661592819"
+    },
+    {
+      "question": "生活保護を受ける人の半数を占めるのは誰ですか。",
+      "options": [
+        "高齢者",
+        "子ども",
+        "学生",
+        "会社員"
+      ],
+      "answer": 0,
+      "explanation": "生活保護を受ける人の半数は高齢者が占めています。",
+      "source": "NEWSjp（共同通信）",
+      "url": "https://news.jp/i/1507110871661592819"
     }
   ]
 }
