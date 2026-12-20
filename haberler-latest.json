@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20 02:43 TSİ",
+  "date": "2026-12-21",
+  "updated": "2026-12-21 02:45 TSİ",
   "articles": [
     {
+      "cat": "🏛️ Siyaset",
+      "time": "21 Aralık 00:33",
+      "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
+      "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulu'nda ayrı ayrı yapılan oylamalarda kabul edildi. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, iki ayı aşkın yoğun mesainin ardından tamamlanan bütçeyi \"Dayanıklılık, Refah ve Dönüşüm Bütçesi\" olarak tanımladı. TBMM Başkanı Numan Kurtulmuş, oylamanın ardından birleşimi salı günü saat 15.00'te toplanmak üzere kapattı.",
+      "url": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_b58faf38e7cf02fd1b832cd16c42ba45.jpg"
+    },
+    {
       "cat": "🌧️ Hava/Afet",
-      "time": "20 Aralık 00:49",
-      "title": "Van'da 5,7 büyüklüğünde deprem",
-      "summary": "Van'ın Muradiye ilçesinde 5,7 büyüklüğünde deprem meydana geldi. AFAD, sarsıntının 10,16 kilometre derinlikte kaydedildiğini bildirdi. İçişleri Bakanı Mustafa Çiftçi, depremin Van, Ağrı, Iğdır, Hakkari ve Bitlis'te hissedildiğini, 26 artçı sarsıntı yaşandığını ve 27 ihbar alındığını açıkladı. Ekipler bölgede saha tarama çalışmalarını sürdürürken Van Valisi Ozan Balcı, kendilerine yansıyan bir olumsuzluk olmadığını söyledi.",
-      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+      "time": "20 Aralık 22:29",
+      "title": "Van'da depremin ardından 248 artçı sarsıntı kaydedildi",
+      "summary": "AFAD, Van'ın Muradiye ilçesinde saat 00.36'da meydana gelen 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildiğini açıkladı. Bölgede 813 personel ve 192 araç görev yaparken toplam 343 ihbara müdahale edildi. Depremden etkilenen 558 vatandaşa barınma hizmeti sağlandı, bölgeye 24 yaşam konteyneri ile 52 çadır sevk edildi. AFAD, can kaybı olmadığını, yaralanan 5 kişiden 2'sinin tedavisinin sürdüğünü bildirdi.",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-depremin-ardindan-248-artci-sarsinti-kaydedildi-967259.html",
       "source": "TRT Haber",
       "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-depremdha-2512057.jpg"
     },
     {
-      "cat": "🌍 Dünya",
-      "time": "19 Aralık 19:18",
-      "title": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı, Türk kaptan kayıp",
-      "summary": "Romanya Devlet Başkanı Nicușor Dan, Romanya açıklarında üç kargo gemisine düzenlenen insansız hava aracı saldırılarından Rusya'yı sorumlu tuttu. Gemilerden birinin kaptanının Türk olduğu ve halen kayıp olduğu bildirildi. Karadeniz'de meydana gelen saldırılarda hedef alınan gemi sayısının üç olduğu belirtilirken, kayıp Türk kaptanın durumu haberde öne çıkan başlıklardan biri oldu.",
-      "url": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+      "cat": "💹 Ekonomi",
+      "time": "21 Aralık 01:42",
+      "title": "Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan'dan refah payı açıklaması",
+      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenleme için çalışmaların Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın koordinasyonunda sürdüğünü söyledi. Işıkhan, düzenlemenin netleştiğinde kamuoyuyla paylaşılacağını belirtti. Kanun teklifinin ocak ayında sunulup sunulmayacağı sorusuna ise en kısa sürede hazırlayıp Meclise sunacakları yanıtını verdi.",
+      "url": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2859a3640bbb504c80e5ab.jpg"
     },
     {
       "cat": "🏛️ Siyaset",
-      "time": "19 Aralık 18:03",
-      "title": "Özgür Özel: Devlet Bey keşke ani bir çıkış yapsa",
-      "summary": "Yeni Parti Genel Başkanı Özgür Özel, DW Türkçe'ye verdiği söyleşide, Ekrem İmamoğlu ve Mansur Yavaş'ın aday olamaması hâlinde yeni cumhurbaşkanı adayının büyük bir toplumsal katılımla belirlenmesini tercih ettiğini söyledi. Özel, kendi siyasi kariyer planlamasında cumhurbaşkanı adaylığı olmadığını belirtti. Seçimlerin 2028 yılının mart ya da nisan ayında yapılmasını beklediğini söyleyen Özel, Devlet Bahçeli'ye erken seçim çağrısı yaptı.",
-      "url": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf",
+      "time": "20 Aralık 20:42",
+      "title": "CHP lideri Kemal Kılıçdaroğlu Diyarbakır'da hangi mesajları verdi?",
+      "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, mutlak butlan kararıyla yeniden döndüğü parti liderliğinde ilk kez Diyarbakır'a gitti. Büyükşehir Belediyesindeki kapalı toplantıda Kürt sorununun çözümü, yerel demokrasi ve kayyum atamaları ele alındı. Kılıçdaroğlu, \"Adalet, Özgürlük, Vicdan Buluşması\"nda Yeni Parti'nin çözüm sürecine ilişkin komisyona üye vermemesini eleştirdi ve kayyum uygulamasına karşı olduğunu söyledi.",
+      "url": "https://www.bbc.com/turkce/articles/c60rrw5wkg22o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c89/live/a0e632c0-fc9a-11f1-8610-e764a7a3660d.png"
+    },
+    {
+      "cat": "🌍 Dünya",
+      "time": "20 Aralık 14:44",
+      "title": "ABD istihbaratı: Sırbistan'daki patlamanın arkasında Rusya var",
+      "summary": "New York Times, ABD istihbaratının Sırbistan'da en az 16 kişinin öldüğü fabrika patlamasından Rus askeri istihbaratını sorumlu tuttuğunu bildirdi. Patlama, 12 Aralık'ta Belgrad'ın yaklaşık 30 kilometre güneybatısındaki Baric'te bulunan Prva Iskra fabrikasında meydana geldi ve 1800'den fazla kişi yaralandı. Sırbistan soruşturma için uluslararası destek ararken Rusya iddialara tepki gösterdi.",
+      "url": "https://www.dw.com/tr/abd-istihbaratı-sırbistan-daki-patlamanın-arkasında-rusya-var/a-80267769?maca=tur-rss-tur-all-1495-rdf",
       "source": "DW Türkçe"
-    },
-    {
-      "cat": "🚨 Gündem",
-      "time": "19 Aralık 14:49",
-      "title": "Jandarmanın yasa dışı bahis operasyonlarında yakalanan 781 zanlı tutuklandı",
-      "summary": "Jandarmanın 15 Aralık'tan bu yana yasa dışı bahis ve kumara yönelik düzenlediği operasyonlarda gözaltına alınan 1196 şüpheliden 781'i tutuklandı, 324'ü hakkında adli kontrol tedbiri uygulandı. Çalışmaların 70 ile genişletildiği operasyonlarda 7 bin 211 jandarma personeli görev aldı. Kapatılması sağlanan yasa dışı bahis ve kumar sitesi sayısı 1105 olurken, el konulan mal varlığının değerinin yaklaşık 25 milyon lira olduğu belirtildi.",
-      "url": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_4838e203c0b69c8e8fef58aa3ca55807.jpg"
-    },
-    {
-      "cat": "🌧️ Hava/Afet",
-      "time": "19 Aralık 21:01",
-      "title": "Meteoroloji ve AKOM'dan sağanak uyarısı: İstanbul'a yağmur salı günü geliyor",
-      "summary": "Meteoroloji, Kıyı Ege ile Edirne, Kırklareli ve Çanakkale çevreleri ve Balıkesir'in batı ilçelerinde yağmur ve sağanak beklendiğini bildirdi. Yağışların gece ve pazar sabahı Balıkesir'in batısında yer yer kuvvetli olması bekleniyor. Marmara'nın batısı ve Kuzey Ege kıyılarında rüzgarın 40-60 kilometre hızla eseceği, iç ve doğu kesimlerde pus, sis, buzlanma ve don görüleceği belirtildi. İstanbul'da yağmurun 22 Aralık Salı günü yağması bekleniyor.",
-      "url": "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-20-aralik-hava-nasil-olacak-hafta-sonu-yagmur-ve-kar-yagacak-mi-meteoroloji-ve-43420241",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/0x0/6b26c64a9a7be0d9c9faceab.jpg"
     }
   ]
 }

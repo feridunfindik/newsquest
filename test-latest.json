@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-20 08:44 JST",
+  "date": "2026-12-21",
+  "generated": "2026-12-21 08:45 JST",
   "questions": [
     {
-      "question": "Van'daki deprem hangi ilçede meydana geldi?",
+      "question": "TBMM Genel Kurulu'nda kabul edilen bütçe teklifi hangi yıla aittir?",
       "options": [
-        "Başkale",
-        "Çaldıran",
-        "Erciş",
-        "Muradiye"
+        "2027",
+        "2025",
+        "2028",
+        "2026"
       ],
-      "answer": 3,
-      "explanation": "Deprem Van'ın Muradiye ilçesinde meydana geldi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html"
+      "answer": 0,
+      "explanation": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438"
     },
     {
-      "question": "İçişleri Bakanı Mustafa Çiftçi kaç artçı sarsıntı yaşandığını açıkladı?",
+      "question": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz bütçeyi nasıl tanımladı?",
       "options": [
-        "26",
-        "36",
+        "Dayanıklılık, Refah ve Dönüşüm Bütçesi",
+        "Üretim ve İhracat Bütçesi",
+        "Savunma ve Güvenlik Bütçesi",
+        "Tasarruf ve Denge Bütçesi"
+      ],
+      "answer": 0,
+      "explanation": "Cevdet Yılmaz bütçeyi \"Dayanıklılık, Refah ve Dönüşüm Bütçesi\" olarak tanımladı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438"
+    },
+    {
+      "question": "Van'daki depremin ardından kaç artçı sarsıntı kaydedildi?",
+      "options": [
+        "148",
+        "343",
+        "558",
+        "248"
+      ],
+      "answer": 3,
+      "explanation": "AFAD, depremin ardından 248 artçı sarsıntı kaydedildiğini açıkladı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-depremin-ardindan-248-artci-sarsinti-kaydedildi-967259.html"
+    },
+    {
+      "question": "AFAD'a göre depremde can kaybı durumu nedir?",
+      "options": [
+        "5 kişi hayatını kaybetti",
+        "2 kişi hayatını kaybetti",
+        "Can kaybı yok ve yaralanan da yok",
+        "Can kaybı yok, yaralanan 5 kişiden 2'sinin tedavisi sürüyor"
+      ],
+      "answer": 3,
+      "explanation": "AFAD can kaybı olmadığını, yaralanan 5 kişiden 2'sinin tedavisinin sürdüğünü bildirdi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-depremin-ardindan-248-artci-sarsinti-kaydedildi-967259.html"
+    },
+    {
+      "question": "Emekli aylıklarına refah payı düzenlemesi kimin koordinasyonunda yürütülüyor?",
+      "options": [
+        "Cevdet Yılmaz",
+        "Numan Kurtulmuş",
+        "Vedat Işıkhan",
+        "Kemal Kılıçdaroğlu"
+      ],
+      "answer": 0,
+      "explanation": "Çalışmalar Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın koordinasyonunda sürüyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222"
+    },
+    {
+      "question": "Bakan Işıkhan, refah payı kanun teklifinin ne zaman sunulacağını söyledi?",
+      "options": [
+        "Ocak ayında",
+        "Yıl sonunda",
+        "Bütçe görüşmelerinden önce",
+        "En kısa sürede"
+      ],
+      "answer": 3,
+      "explanation": "Işıkhan, teklifi en kısa sürede hazırlayıp Meclise sunacaklarını söyledi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222"
+    },
+    {
+      "question": "Kemal Kılıçdaroğlu, yeniden parti liderliğine döndükten sonra ilk kez hangi ile gitti?",
+      "options": [
+        "Diyarbakır",
+        "Mardin",
+        "Ankara",
+        "Van"
+      ],
+      "answer": 0,
+      "explanation": "Kılıçdaroğlu, yeniden döndüğü parti liderliğinde ilk kez Diyarbakır'a gitti.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c60rrw5wkg22o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Kılıçdaroğlu Diyarbakır'da hangi uygulamaya karşı olduğunu söyledi?",
+      "options": [
+        "Komisyon çalışmalarına",
+        "Kayyum uygulamasına",
+        "Yerel demokrasiye",
+        "Çözüm sürecine"
+      ],
+      "answer": 1,
+      "explanation": "Kılıçdaroğlu kayyum uygulamasına karşı olduğunu söyledi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c60rrw5wkg22o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "New York Times'a göre ABD istihbaratı Sırbistan'daki patlamadan kimi sorumlu tutuyor?",
+      "options": [
+        "Fabrika yönetimini",
+        "Sırbistan ordusunu",
+        "Belgrad belediyesini",
+        "Rus askeri istihbaratını"
+      ],
+      "answer": 3,
+      "explanation": "ABD istihbaratı patlamadan Rus askeri istihbaratını sorumlu tutuyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/abd-istihbaratı-sırbistan-daki-patlamanın-arkasında-rusya-var/a-80267769?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Sırbistan'daki fabrika patlamasında en az kaç kişi öldü?",
+      "options": [
         "16",
-        "27"
+        "52",
+        "12",
+        "30"
       ],
       "answer": 0,
-      "explanation": "Çiftçi, 26 artçı sarsıntı yaşandığını ve 27 ihbar alındığını açıkladı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html"
-    },
-    {
-      "question": "Romanya açıklarında kaç kargo gemisine İHA saldırısı düzenlendi?",
-      "options": [
-        "Beş",
-        "Dört",
-        "İki",
-        "Üç"
-      ],
-      "answer": 3,
-      "explanation": "Saldırılarda hedef alınan gemi sayısının üç olduğu belirtildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Kayıp olduğu bildirilen kaptan hangi ülkenin vatandaşıdır?",
-      "options": [
-        "Ukrayna",
-        "Rusya",
-        "Türkiye",
-        "Romanya"
-      ],
-      "answer": 2,
-      "explanation": "Gemilerden birinin kaptanının Türk olduğu ve halen kayıp olduğu bildirildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Özgür Özel, yeni cumhurbaşkanı adayının nasıl belirlenmesini tercih ettiğini söyledi?",
-      "options": [
-        "Tek başına kendisinin kararıyla",
-        "Büyük bir toplumsal katılımla",
-        "Anket yapılmadan",
-        "Kapalı bir toplantıda"
-      ],
-      "answer": 1,
-      "explanation": "Özel, yeni adayın büyük bir toplumsal katılımla belirlenmesini tercih ettiğini söyledi.",
+      "explanation": "Patlamada en az 16 kişi öldü.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Özgür Özel seçimlerin ne zaman yapılmasını beklediğini söyledi?",
-      "options": [
-        "2029 yılının mart ayında",
-        "2028 yılının eylül ayında",
-        "2028 yılının mart ya da nisan ayında",
-        "2027 yılının mart ya da nisan ayında"
-      ],
-      "answer": 2,
-      "explanation": "Özel, seçimlerin 2028 yılının mart ya da nisan ayında yapılmasını beklediğini söyledi.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/özgür-özel-devlet-bey-keşke-ani-bir-çıkış-yapsa/a-80265573?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Yasa dışı bahis operasyonlarında gözaltına alınan şüphelilerden kaçı tutuklandı?",
-      "options": [
-        "1105",
-        "1196",
-        "781",
-        "324"
-      ],
-      "answer": 2,
-      "explanation": "Gözaltına alınan 1196 şüpheliden 781'i tutuklandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573"
-    },
-    {
-      "question": "Operasyonlar kaç ile genişletildi?",
-      "options": [
-        "70 ile",
-        "75 ile",
-        "66 ile",
-        "60 ile"
-      ],
-      "answer": 0,
-      "explanation": "Çalışmaların 70 ile genişletildiği operasyonlarda 7 bin 211 jandarma personeli görev aldı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/jandarmanin-yasa-disi-bahis-operasyonlarinda-yakalanan-781-zanli-tutuklandi/4164573"
-    },
-    {
-      "question": "Yağışların gece ve pazar sabahı nerede yer yer kuvvetli olması bekleniyor?",
-      "options": [
-        "İç Anadolu'da",
-        "Balıkesir'in batısında",
-        "Doğu kesimlerde",
-        "İstanbul'da"
-      ],
-      "answer": 1,
-      "explanation": "Yağışların gece ve pazar sabahı Balıkesir'in batısında yer yer kuvvetli olması bekleniyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-20-aralik-hava-nasil-olacak-hafta-sonu-yagmur-ve-kar-yagacak-mi-meteoroloji-ve-43420241"
-    },
-    {
-      "question": "İstanbul'da yağmurun hangi gün yağması bekleniyor?",
-      "options": [
-        "20 Aralık Pazar",
-        "23 Aralık Çarşamba",
-        "22 Aralık Salı",
-        "21 Aralık Pazartesi"
-      ],
-      "answer": 2,
-      "explanation": "İstanbul'da yağmurun 22 Aralık Salı günü yağması bekleniyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-20-aralik-hava-nasil-olacak-hafta-sonu-yagmur-ve-kar-yagacak-mi-meteoroloji-ve-43420241"
+      "url": "https://www.dw.com/tr/abd-istihbaratı-sırbistan-daki-patlamanın-arkasında-rusya-var/a-80267769?maca=tur-rss-tur-all-1495-rdf"
     }
   ]
 }
