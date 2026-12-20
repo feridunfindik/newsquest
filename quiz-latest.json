@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-20 07:44 JST",
+  "date": "2026-12-21",
+  "generated": "2026-12-21 07:15 JST",
   "questions": [
     {
-      "question": "東京23区では、どれくらいの降雪が予想されていますか。",
+      "question": "20日に東京の都心など各地で観測されたのは何ですか。",
       "options": [
-        "5cm",
-        "15cm",
-        "50cm",
-        "25cm"
+        "初雪",
+        "大雨",
+        "強風",
+        "初霜"
       ],
       "answer": 0,
-      "explanation": "東京23区でも5cmの降雪が予想されています。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1174894"
+      "explanation": "20日は東京の都心など各地で初雪が観測されました。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94758"
     },
     {
-      "question": "東京都心では、いつ雪に変わる予想ですか。",
+      "question": "雪のピークが過ぎた後も注意が必要なのは何ですか。",
       "options": [
-        "夜",
-        "朝",
-        "翌週",
-        "昼"
-      ],
-      "answer": 0,
-      "explanation": "東京都心では夜には雪へと変わり、積雪となるおそれがあります。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1174894"
-    },
-    {
-      "question": "「私的な訓練」が行われたのはどこですか。",
-      "options": [
-        "兵庫県尼崎市",
-        "東京都新宿区",
-        "長野県松本市",
-        "青森県弘前市"
+        "川の増水",
+        "黄砂",
+        "路面の凍結や交通への影響",
+        "猛暑"
       ],
       "answer": 2,
-      "explanation": "訓練は長野県松本市で行われました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3169372"
+      "explanation": "厳しい冷え込みで路面が凍結している可能性があり、交通への影響にも注意が必要です。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94758"
     },
     {
-      "question": "逮捕されたのは何人ですか。",
+      "question": "佐賀県知事選挙で4回目の当選を果たしたのは誰ですか。",
       "options": [
-        "8人",
-        "2人",
-        "3人",
-        "5人"
-      ],
-      "answer": 3,
-      "explanation": "傷害の疑いで逮捕されたのは元自衛官ら5人です。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3169372"
-    },
-    {
-      "question": "ノジマで漏えいした顧客情報は最大で約何件ですか。",
-      "options": [
-        "約1848万件",
-        "約1万件",
-        "約18万件",
-        "約184万件"
-      ],
-      "answer": 0,
-      "explanation": "顧客情報が最大約1848万件漏えいしたと発表されました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
-    },
-    {
-      "question": "漏えいした情報に含まれないものはどれですか。",
-      "options": [
-        "生年月日",
-        "クレジットカード情報",
-        "郵便番号",
-        "メールアドレス"
-      ],
-      "answer": 1,
-      "explanation": "クレジットカード情報は含まないということです。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
-    },
-    {
-      "question": "佐賀県知事選で4選をめざす現職は誰ですか。",
-      "options": [
-        "山口ゆかり氏",
-        "山口祥義氏",
         "吉田ゆかり氏",
-        "吉田祥義氏"
-      ],
-      "answer": 1,
-      "explanation": "4選をめざす現職は山口祥義氏です。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDM3TJJVDMTTHB00LM.html?ref=rss"
-    },
-    {
-      "question": "期日前投票などは、18日時点で有権者の何％でしたか。",
-      "options": [
-        "54.61%",
-        "8.44%",
-        "33.28%",
-        "21.15%"
+        "片山財務相",
+        "ニール・ナンダ氏",
+        "山口祥義氏"
       ],
       "answer": 3,
-      "explanation": "有権者の21.15%が期日前投票などを済ませました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDM3TJJVDMTTHB00LM.html?ref=rss"
+      "explanation": "現職の山口祥義氏が4回目の当選を果たしました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1175344"
     },
     {
-      "question": "生活保護の申請件数は、5年前と比べてどれくらい増えましたか。",
+      "question": "山口祥義氏が獲得した票数はどれですか。",
       "options": [
-        "6.4%",
-        "16.4%",
-        "26.4%",
-        "30%"
+        "18万4424票",
+        "18万0675票",
+        "14万4424票",
+        "14万0675票"
       ],
       "answer": 1,
-      "explanation": "申請件数は5年前と比べて16.4%増えました。",
-      "source": "NEWSjp（共同通信）",
-      "url": "https://news.jp/i/1507110871661592819"
+      "explanation": "山口氏は18万0675票を獲得しました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1175344"
     },
     {
-      "question": "生活保護を受ける人の半数を占めるのは誰ですか。",
+      "question": "日本政府が追加支援を決めた相手はどこですか。",
       "options": [
-        "高齢者",
-        "子ども",
-        "学生",
-        "会社員"
+        "京都市",
+        "ウクライナ",
+        "関東甲信",
+        "佐賀県"
+      ],
+      "answer": 1,
+      "explanation": "日本政府はウクライナへの追加支援を決めました。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/international/0c80592ed3a240d587fa5ac79a3dec86"
+    },
+    {
+      "question": "追加支援の金額はどれですか。",
+      "options": [
+        "19億ドル、約3500億円",
+        "35億円、約5600万ドル",
+        "35億ドル、約5600億円",
+        "17億ドル、約5600億円"
+      ],
+      "answer": 2,
+      "explanation": "追加支援は35億ドル、約5600億円です。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/international/0c80592ed3a240d587fa5ac79a3dec86"
+    },
+    {
+      "question": "全国高校駅伝の女子で優勝したのはどこですか。",
+      "options": [
+        "佐久長聖",
+        "神村学園",
+        "長野東",
+        "埼玉栄"
+      ],
+      "answer": 2,
+      "explanation": "女子は長野東が大会新記録で優勝しました。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261220-4IT47QURKVLOFM4CSRX2TO74XM/"
+    },
+    {
+      "question": "男子で39年ぶり2度目の優勝を果たしたのはどこですか。",
+      "options": [
+        "埼玉栄",
+        "大阪薫英女学院",
+        "長野東",
+        "佐久長聖"
       ],
       "answer": 0,
-      "explanation": "生活保護を受ける人の半数は高齢者が占めています。",
-      "source": "NEWSjp（共同通信）",
-      "url": "https://news.jp/i/1507110871661592819"
+      "explanation": "男子は埼玉栄が39年ぶり2度目の優勝を果たしました。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261220-4IT47QURKVLOFM4CSRX2TO74XM/"
+    },
+    {
+      "question": "退社を発表したニール・ナンダ氏が率いてきたチームは何を解明していましたか。",
+      "options": [
+        "駅伝の記録",
+        "AIの内部動作",
+        "選挙の票数",
+        "雪の仕組み"
+      ],
+      "answer": 1,
+      "explanation": "ニール・ナンダ氏はAIの内部動作を解明するチームを率いてきました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+    },
+    {
+      "question": "ニール・ナンダ氏が今後参加するのはどこですか。",
+      "options": [
+        "Google DeepMind",
+        "AIリスク評価の非営利組織METR",
+        "サガテレビ",
+        "世界銀行"
+      ],
+      "answer": 1,
+      "explanation": "今後はAIリスク評価の非営利組織METRに参加します。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
     }
   ]
 }
