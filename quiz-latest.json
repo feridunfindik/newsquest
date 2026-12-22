@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-22 07:25 JST",
+  "date": "2026-12-23",
+  "generated": "2026-12-23 07:03 JST",
   "questions": [
     {
-      "question": "来年度予算案の一般会計総額は、どの規模で調整されていますか。",
+      "question": "衆院比例代表の定数は何減らす法案ですか。",
       "options": [
-        "100兆円を超える規模",
-        "90兆円を超える規模",
-        "143兆円ちょうど",
-        "150兆円を超える規模"
-      ],
-      "answer": 3,
-      "explanation": "来年度予算案の一般会計総額は150兆円を超える規模で調整されています。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3173177"
-    },
-    {
-      "question": "来年度の防衛費は、どのくらいになる見通しですか。",
-      "options": [
-        "143兆円",
-        "およそ9兆円",
-        "10兆円を超える規模",
-        "13兆円を超える規模"
-      ],
-      "answer": 3,
-      "explanation": "防衛費は今年度のおよそ9兆円から、来年度は13兆円を超える見通しです。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3173177"
-    },
-    {
-      "question": "関西経済界の代表団は、北京で誰と会談しましたか。",
-      "options": [
-        "高市総理大臣",
-        "関西経済連合会の代表",
-        "何立峰副首相",
-        "大阪商工会議所の代表"
+        "41",
+        "11",
+        "31",
+        "21"
       ],
       "answer": 2,
-      "explanation": "代表団は北京の人民大会堂で何立峰副首相と会談しました。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1176040"
+      "explanation": "法案は衆院比例代表の定数を31減らす内容です。",
+      "source": "毎日新聞（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7"
     },
     {
-      "question": "代表団が期待を伝えたものはどれですか。",
+      "question": "比例定数は176からいくつに減りますか。",
       "options": [
-        "新しい空港の建設",
-        "レアアースの輸出規制の強化",
-        "航空便の減便",
-        "パンダの再来日"
+        "135",
+        "165",
+        "155",
+        "145"
       ],
       "answer": 3,
-      "explanation": "代表団は航空便の回復やパンダの再来日への期待も伝えました。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1176040"
+      "explanation": "比例定数は176から145に減り、総定数は434になります。",
+      "source": "毎日新聞（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7"
     },
     {
-      "question": "トンネル火災で病院に搬送された人は何人でしたか。",
+      "question": "介護報酬は来年度の改定で何％引き上げる方針ですか。",
       "options": [
-        "2人",
-        "62人",
-        "30人",
-        "39人"
-      ],
-      "answer": 3,
-      "explanation": "62人が体調不良を訴え、39人が病院に搬送されました。",
-      "source": "テレビ山口（Yahoo!ニュース）",
-      "url": "https://news.yahoo.co.jp/articles/25ae02acc52df5e0389f47cbfa2f928ffd04ee74"
-    },
-    {
-      "question": "火が出たのはどこですか。",
-      "options": [
-        "北陸の日本海側",
-        "北京の人民大会堂",
-        "山口県防府市の防府第3トンネル",
-        "関西と中国を結ぶ航空便"
-      ],
-      "answer": 2,
-      "explanation": "山口県防府市の国道2号・防府第3トンネルで大型トラックから火が出ました。",
-      "source": "テレビ山口（Yahoo!ニュース）",
-      "url": "https://news.yahoo.co.jp/articles/25ae02acc52df5e0389f47cbfa2f928ffd04ee74"
-    },
-    {
-      "question": "損害保険ジャパンで漏えいした可能性がある顧客情報などは、最大で何件ですか。",
-      "options": [
-        "最大39件",
-        "最大96万件",
-        "最大約2757万件",
-        "最大62件"
-      ],
-      "answer": 2,
-      "explanation": "最大約2757万件の顧客情報などが漏えいした可能性があると発表されました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
-    },
-    {
-      "question": "不正アクセスを受けたのは、どのシステムですか。",
-      "options": [
-        "外部委託先のアンケートシステム",
-        "トンネルの管理システム",
-        "航空便の予約システム",
-        "気象庁の天気システム"
+        "3.71％",
+        "2.71％",
+        "3.17％",
+        "4.71％"
       ],
       "answer": 0,
-      "explanation": "外部委託先のアンケートシステムが不正アクセスを受けました。",
+      "explanation": "介護報酬は3.71％引き上げる方針です。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3176511"
+    },
+    {
+      "question": "公費を上乗せした実質の引き上げ率はどれですか。",
+      "options": [
+        "7.08％",
+        "5.08％",
+        "6.80％",
+        "6.08％"
+      ],
+      "answer": 3,
+      "explanation": "補助金などの公費を上乗せして実質6.08％引き上げる方針です。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3176511"
+    },
+    {
+      "question": "西日本で警報級の大雪となる可能性があるのはいつですか。",
+      "options": [
+        "23日から24日",
+        "28日から29日",
+        "26日から27日",
+        "24日から25日"
+      ],
+      "answer": 2,
+      "explanation": "26日から27日にかけて西日本で警報級の大雪となる可能性があります。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+    },
+    {
+      "question": "25日のクリスマスは広い範囲で何が降る見込みですか。",
+      "options": [
+        "雨",
+        "雪",
+        "ひょう",
+        "霧"
+      ],
+      "answer": 0,
+      "explanation": "25日のクリスマスは広い範囲で雨が降る見込みです。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+    },
+    {
+      "question": "Museから出品できるようになったアプリはどれですか。",
+      "options": [
+        "ラクマ",
+        "メルカリ",
+        "ヤフオク",
+        "ジモティー"
+      ],
+      "answer": 1,
+      "explanation": "MetaのAIエージェント「Muse」からフリマアプリ「メルカリ」へ出品できるようになりました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
     },
     {
-      "question": "気象庁が発表した情報の名前はどれですか。",
+      "question": "Museによる価格の変更は現在の価格の上下何％以内ですか。",
       "options": [
-        "地震に関する早期天候情報",
-        "台風に関する早期天候情報",
-        "大雨に関する早期天候情報",
-        "大雪に関する早期天候情報"
+        "30％",
+        "10％",
+        "20％",
+        "50％"
       ],
-      "answer": 3,
-      "explanation": "気象庁は「大雪に関する早期天候情報」を発表しました。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/weather/59b451c3f02b4b248435c7a29ce09919"
+      "answer": 2,
+      "explanation": "価格の変更は現在の価格の上下20％以内に制限されます。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
     },
     {
-      "question": "降雪量がかなり多くなる可能性があるのは、いつごろからですか。",
+      "question": "政府が世界遺産登録を目指す城はどれですか。",
       "options": [
-        "来年度から",
-        "22日ごろから",
-        "21日ごろから",
-        "27日ごろから"
+        "松本城",
+        "大阪城",
+        "彦根城",
+        "姫路城"
       ],
-      "answer": 3,
-      "explanation": "27日ごろから北海道から西日本の日本海側を中心に降雪量がかなり多くなる可能性があります。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/weather/59b451c3f02b4b248435c7a29ce09919"
+      "answer": 2,
+      "explanation": "政府は滋賀県の彦根城の世界遺産登録を目指しています。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss"
+    },
+    {
+      "question": "推薦書はいつまでに提出しますか。",
+      "options": [
+        "2027年2月1日まで",
+        "2027年3月1日まで",
+        "2026年12月31日まで",
+        "2028年2月1日まで"
+      ],
+      "answer": 0,
+      "explanation": "推薦書は2027年2月1日までに提出します。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss"
     }
   ]
 }

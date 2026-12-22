@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-23",
+  "news": {
+    "date": "2026-12-23",
+    "updated": "2026-12-23 07:01 JST",
+    "articles": [
+      {
+        "cat": "🌏 世界・政治",
+        "time": "12月22日 19:41",
+        "title": "衆院定数31削減法案、23日に成立の公算大　臨時国会会期末",
+        "summary": "衆院比例代表の定数を31減らす選挙制度改革法案が22日、参院の特別委員会で審議入りしました。自民党、日本維新の会、国民民主党の3党は23日に採決を目指し、3党で参院の過半数を確保しているため、採決されれば成立する公算が大きいとされています。比例定数は176から145に減り、総定数は434になります。",
+        "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7",
+        "source": "毎日新聞（Yahoo!ニュース）",
+        "img": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000058-mai-000-2-view.jpg?exp=10800"
+      },
+      {
+        "cat": "🏠 くらし・健康",
+        "time": "12月22日 22:20",
+        "title": "介護報酬　公費上乗せで実質6.08％引き上げへ　改定率は+3.71％　過去最大",
+        "summary": "政府は、介護事業所の収入源である介護報酬について、来年度の改定で3.71％引き上げ、補助金などの公費（国などのお金）を上乗せして実質6.08％引き上げる方針を固めました。引き上げ幅は過去最大です。介護報酬は、国が原則3年に1回見直す仕組みです。",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3176511",
+        "source": "TBS NEWS DIG",
+        "img": "https://newsdig.ismcdn.jp/mwimgs/c/6/1200w/img_c6789983b9e71744551bd37a84d4e31b158201.jpg"
+      },
+      {
+        "cat": "🌦️ 天気・防災",
+        "time": "12月22日 17:38",
+        "title": "クリスマス後に年末寒波　26日～27日は西日本で警報級の大雪か　帰省に影響も",
+        "summary": "25日のクリスマスは広い範囲で雨が降り、その後は年末寒波が来る見込みです。26日から27日にかけては中国地方や近畿北部など西日本で警報級の大雪となる可能性があり、関東でも雪の降る所がありそうです。帰省や旅行の時期と重なるため、積雪や路面の凍結による交通への影響に注意が必要です。",
+        "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html",
+        "source": "日本気象協会 tenki.jp",
+        "img": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/417/41732/main/20261222173016/large.jpg"
+      },
+      {
+        "cat": "🛡️ テクノロジー・科学",
+        "time": "12月22日 20:26",
+        "title": "メルカリの出品を「Muse」へお願いできるように　価格変更も20％以内ならお任せ可能",
+        "summary": "メルカリは22日、MetaのAIエージェント「Muse」からフリマアプリ「メルカリ」へ商品を出品したり、出品を管理したりできるようになったと発表しました。写真や情報を送るとAIが出品内容の下書きを作り、ユーザーの承認を経て出品まで進めます。価格の変更は、現在の価格の上下20％以内に制限されます。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004308/10015673/2048"
+      },
+      {
+        "cat": "🎬 文化",
+        "time": "12月22日 20:38",
+        "title": "彦根城の世界遺産推薦を閣議了解　「大名統治」の価値示せるかが焦点",
+        "summary": "政府は22日、滋賀県の彦根城の世界遺産登録を目指し、ユネスコに正式な推薦書を提出することを閣議了解しました。推薦書は2027年2月1日までに提出し、2028年夏ごろの世界遺産委員会での審議が見込まれます。政府は、大名が重臣を城内に集めて領地を治めた江戸時代の仕組みを伝える点に価値があるとしています。",
+        "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss",
+        "source": "朝日新聞",
+        "img": "https://imgopt.asahi.com/ogp/AS20261222004393_comm.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-23",
+    "generated": "2026-12-23 07:03 JST",
+    "questions": [
+      {
+        "question": "衆院比例代表の定数は何減らす法案ですか。",
+        "options": [
+          "41",
+          "11",
+          "31",
+          "21"
+        ],
+        "answer": 2,
+        "explanation": "法案は衆院比例代表の定数を31減らす内容です。",
+        "source": "毎日新聞（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7"
+      },
+      {
+        "question": "比例定数は176からいくつに減りますか。",
+        "options": [
+          "135",
+          "165",
+          "155",
+          "145"
+        ],
+        "answer": 3,
+        "explanation": "比例定数は176から145に減り、総定数は434になります。",
+        "source": "毎日新聞（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7"
+      },
+      {
+        "question": "介護報酬は来年度の改定で何％引き上げる方針ですか。",
+        "options": [
+          "3.71％",
+          "2.71％",
+          "3.17％",
+          "4.71％"
+        ],
+        "answer": 0,
+        "explanation": "介護報酬は3.71％引き上げる方針です。",
+        "source": "TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3176511"
+      },
+      {
+        "question": "公費を上乗せした実質の引き上げ率はどれですか。",
+        "options": [
+          "7.08％",
+          "5.08％",
+          "6.80％",
+          "6.08％"
+        ],
+        "answer": 3,
+        "explanation": "補助金などの公費を上乗せして実質6.08％引き上げる方針です。",
+        "source": "TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3176511"
+      },
+      {
+        "question": "西日本で警報級の大雪となる可能性があるのはいつですか。",
+        "options": [
+          "23日から24日",
+          "28日から29日",
+          "26日から27日",
+          "24日から25日"
+        ],
+        "answer": 2,
+        "explanation": "26日から27日にかけて西日本で警報級の大雪となる可能性があります。",
+        "source": "日本気象協会 tenki.jp",
+        "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+      },
+      {
+        "question": "25日のクリスマスは広い範囲で何が降る見込みですか。",
+        "options": [
+          "雨",
+          "雪",
+          "ひょう",
+          "霧"
+        ],
+        "answer": 0,
+        "explanation": "25日のクリスマスは広い範囲で雨が降る見込みです。",
+        "source": "日本気象協会 tenki.jp",
+        "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+      },
+      {
+        "question": "Museから出品できるようになったアプリはどれですか。",
+        "options": [
+          "ラクマ",
+          "メルカリ",
+          "ヤフオク",
+          "ジモティー"
+        ],
+        "answer": 1,
+        "explanation": "MetaのAIエージェント「Muse」からフリマアプリ「メルカリ」へ出品できるようになりました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
+      },
+      {
+        "question": "Museによる価格の変更は現在の価格の上下何％以内ですか。",
+        "options": [
+          "30％",
+          "10％",
+          "20％",
+          "50％"
+        ],
+        "answer": 2,
+        "explanation": "価格の変更は現在の価格の上下20％以内に制限されます。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
+      },
+      {
+        "question": "政府が世界遺産登録を目指す城はどれですか。",
+        "options": [
+          "松本城",
+          "大阪城",
+          "彦根城",
+          "姫路城"
+        ],
+        "answer": 2,
+        "explanation": "政府は滋賀県の彦根城の世界遺産登録を目指しています。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss"
+      },
+      {
+        "question": "推薦書はいつまでに提出しますか。",
+        "options": [
+          "2027年2月1日まで",
+          "2027年3月1日まで",
+          "2026年12月31日まで",
+          "2028年2月1日まで"
+        ],
+        "answer": 0,
+        "explanation": "推薦書は2027年2月1日までに提出します。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss"
+      }
+    ]
+  }
+}
