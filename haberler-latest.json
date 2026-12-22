@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22 02:44 TSİ",
   "articles": [
     {
-      "cat": "🚨 Gündem",
-      "time": "22 Aralık 00:10",
-      "title": "Konya'da 6 katlı bir bina kısmen çöktü",
-      "summary": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'ndeki 6 katlı bina saat 23.30 sıralarında kısmen çöktü. Vali İbrahim Akın, 6 kişinin sağ çıkarılarak hastaneye sevk edildiğini, enkaz altında temas kurulan 2 kişiye ulaşmak için çalışmaların sürdüğünü söyledi. Sağlık Bakanı Kemal Memişoğlu, 1 kişinin hayatını kaybettiğini bildirdi. Binanın güçlendirme ruhsatı aldığı ve büyük kısmının boşaltıldığı belirtildi.",
-      "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
+      "cat": "💹 Ekonomi",
       "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_737fccce363de50bf5bc701c48a2a4fe.jpg"
+      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027'den itibaren geçerli olacak asgari ücretin net 36 bin 521 lira olarak belirlendiğini açıkladı. Yeni ücret bir önceki döneme göre yaklaşık yüzde 30 arttı. Brüt asgari ücret 42 bin 966 lira olurken, devletin işverenlere verdiği asgari ücret desteği de aylık 1270 liradan 2 bin 270 liraya çıkarıldı.",
+      "time": "22 Aralık 16:51",
+      "title": "Asgari ücret 2027 yılı için net 36 bin 521 lira olarak belirlendi",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b1b4944cb00c2d3f1eacb9e075fef43f.jpg"
+    },
+    {
+      "cat": "🚨 Gündem",
+      "source": "Hürriyet",
+      "summary": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'nde güçlendirme çalışması yapılan 6 katlı binanın kısmen çökmesinin ardından arama-kurtarma çalışmaları sona erdi. İçişleri Bakanı Mustafa Çiftçi, 11 kişinin enkazdan sağ çıkarıldığını, 2 kişinin hayatını kaybettiğini bildirdi. Sağlık Bakanı Kemal Memişoğlu, 11 yaralıdan 2'sinin durumunun ağır olduğunu, 1 kişinin taburcu edildiğini açıkladı.",
+      "time": "22 Aralık 16:00",
+      "title": "Konya'da çöken 6 katlı binada can kaybı 2'ye çıktı",
+      "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258",
+      "img": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2a6814640bbb504c80ec99.jpg"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "21 Aralık 15:48",
-      "title": "Van'da 5,4 büyüklüğünde deprem",
-      "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. AFAD'a göre 13,73 kilometre derinlikteki sarsıntı Ağrı, Iğdır, Hakkari ve Bitlis'te de hissedildi. İçişleri Bakanı Mustafa Çiftçi, 112 Acil Çağrı Merkezine 166 ihbar alındığını açıkladı. Bakan Murat Kurum, 7 bağımsız bölümün yıkıldığını, 103 bağımsız bölümün ağır hasarlı olduğunu bildirdi. Muradiye'de okullarda eğitime hafta boyunca ara verildi.",
-      "url": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
-      "source": "NTV Haber",
-      "img": "https://images.ntv.com.tr/images/AA-20261221-43417954-43417949-VANDA_54_BUYUKLUGUNDE_DEPREM-649406.jpg?format=webp&amp;width=1200&amp;height=630"
+      "source": "Meteoroloji Genel Müdürlüğü (MGM)",
+      "summary": "Meteoroloji Genel Müdürlüğü, Marmara'nın batısı ile Kıyı Ege'de devam eden sağanak yağışların bugün öğle saatlerinden itibaren Çanakkale'nin batı kesimlerinde, akşam saatlerinden sonra ise Kırklareli ile Edirne çevrelerinde yer yer kuvvetli olacağını bildirdi. Metrekareye 21-50 kilogram yağış beklenirken sel, su baskını, yıldırım ve ulaşımda aksamalara karşı dikkatli olunması istendi. Uyarı 24 Aralık saat 18.00'e kadar geçerli.",
+      "time": "22 Aralık 14:00",
+      "title": "Marmara'nın batısında kuvvetli yağış bekleniyor",
+      "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010675y",
+      "img": "https://www.mgm.gov.tr/FILES/gorsel/dmilogo/uyaripaylas.png"
+    },
+    {
+      "cat": "⚽ Spor",
+      "source": "TRT Haber",
+      "summary": "Türkiye Futbol Federasyonu Tahkim Kurulu, bahis eylemi sebebiyle PFDK'ye sevk edilen 448 kişiden 447'sini cezalandırdı. Kurul, daha önce 45 gün hak mahrumiyeti verilen 147 isimden 68'inin cezasını onadı, 79 kişinin cezasını ise 60 ila 135 gün olarak belirledi. Daha önce ceza almayan 301 isimden 300'üne de 45 ila 75 gün hak mahrumiyeti cezası verildi. Sevk edilenlerden yalnızca Manisa FK İdarecisi Serkan İşyapan ceza almadı.",
+      "time": "23 Aralık 00:27",
+      "title": "TFF Tahkim Kurulu, bahis nedeniyle sevk edilen 447 kişiyi cezalandırdı",
+      "url": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1494000/tff-1495403.jpg"
     },
     {
       "cat": "🏛️ Siyaset",
-      "time": "21 Aralık 21:47",
-      "title": "İBB'ye yönelik 'yolsuzluk' davasında mütalaa açıklandı... İmamoğlu için istenen ceza belli oldu",
-      "summary": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada Cumhuriyet savcısı, esas hakkındaki 1234 sayfalık mütalaasını dosyaya sundu. Mütalaada 155 eylem yer aldı. Savcı, tutuklu sanık Ekrem İmamoğlu'nun 136 eylemde 126 yıl 7 ay 15 günden 377 yıl 9 aya kadar hapisle cezalandırılmasını istedi. Davanın duruşması 4 Ocak 2027'de Marmara Kapalı Ceza İnfaz Kurumu karşısındaki salonda devam edecek.",
-      "url": "https://www.hurriyet.com.tr/gundem/son-dakika-ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-imamoglu-icin-istenen-ceza-belli-oldu-43422185",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2974609a7be0d9c9fad77c.jpg"
-    },
-    {
-      "cat": "🌍 Dünya",
-      "time": "21 Aralık 19:20",
-      "title": "Cumhurbaşkanı Erdoğan: Yanlışta ısrar edilirse kendimize yeni bir rota çizeriz",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 2026 yılının son Kabine Toplantısı'nın ardından \"Made in Europe\" konusuna değindi. Erdoğan, Avrupa Birliği Sanayi Hızlandırma Yasası Taslağı'nda Gümrük Birliği'ne uygun değişiklikler yapılmaması durumunda herkesin olumsuz etkileneceğini söyledi. Türkiye'yi dışlayan yaklaşımın siyasi bir tasarruf olduğunu belirten Erdoğan, yanlışta ısrar edilirse haklarını korumakta tereddüt etmeyeceklerini ifade etti.",
-      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-kabine-aa-2512372.jpg"
-    },
-    {
-      "cat": "🌧️ Hava/Afet",
-      "time": "21 Aralık 13:59",
-      "title": "Meteoroloji'den 6 il için kuvvetli yağış uyarısı! Sel, hortum ve fırtına riski var",
-      "summary": "Meteoroloji Genel Müdürlüğü, 22 Aralık Salı günü Edirne'nin güneyi, Çanakkale, Balıkesir'in batısı, İzmir, Manisa'nın batısı ve Aydın'ın kıyı ilçelerinde kuvvetli yağış beklendiğini duyurdu. Yağışın 21 ila 50 kilogram/metrekare arasında olacağı, saat 06.00'da başlayıp 23.59'a kadar süreceği tahmin ediliyor. Sel, su baskını, yıldırım, heyelan, kuvvetli rüzgâr, yerel dolu ve kıyı kesimlerde hortum riskine karşı dikkatli olunması istendi.",
-      "url": "https://www.milliyet.com.tr/gundem/meteorolojiden-6-il-icin-kuvvetli-yagis-uyarisi-sel-hortum-ve-firtina-riski-var-7726215",
-      "source": "Milliyet",
-      "img": "https://image.milimaj.com/i/milliyet/75/0x0/6b29066ac4502d1018d94963.jpg"
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad10/live/0dec22f0-f2f3-11f1-9540-23dedee026a3.jpg",
+      "source": "BBC Türkçe",
+      "summary": "Yeni Parti Genel Başkanı Özgür Özel ile Yeni Partili milletvekilleri Veli Ağbaba ve Umut Akdoğan'ın ve Bağımsız Milletvekili Mustafa Sarıgül'ün dokunulmazlıklarının kaldırılmasına ilişkin fezlekeler TBMM'ye ulaştı. Dört milletvekili hakkındaki dosyalar, Meclis'te Karma Komisyona havale edildi. Böylece dokunulmazlıkların kaldırılması istemiyle hazırlanan fezlekeler için Meclis süreci başlamış oldu.",
+      "time": "22 Aralık 17:40",
+      "title": "Özgür Özel dahil dört milletvekilinin dokunulmazlık dosyası Meclis'te",
+      "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
     }
-  ]
+  ],
+  "date": "2026-12-23",
+  "updated": "2026-12-23 01:23 TSİ"
 }

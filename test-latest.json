@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-22 08:45 JST",
+  "date": "2026-12-23",
+  "generated": "2026-12-23 07:25 JST",
   "questions": [
     {
-      "question": "Kısmen çöken 6 katlı bina Konya'nın hangi ilçesindedir?",
+      "question": "2027 yılı için net asgari ücret kaç lira olarak belirlendi?",
       "options": [
-        "Muradiye",
-        "Kalenderhane",
-        "Karatay",
-        "Marmara"
+        "28 bin 521 lira",
+        "36 bin 521 lira",
+        "36 bin 251 lira",
+        "42 bin 966 lira"
       ],
-      "answer": 2,
-      "explanation": "Bina, Konya'nın Karatay ilçesi Kalenderhane Mahallesi'ndedir.",
+      "answer": 1,
+      "explanation": "Bakan Vedat Işıkhan, net asgari ücretin 36 bin 521 lira olarak belirlendiğini açıkladı.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588"
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
     },
     {
-      "question": "Sağlık Bakanı Kemal Memişoğlu kaç kişinin hayatını kaybettiğini bildirdi?",
+      "question": "Yeni asgari ücret hangi tarihten itibaren geçerli olacak?",
       "options": [
-        "7",
-        "2",
-        "6",
-        "1"
+        "1 Şubat 2027",
+        "1 Ocak 2027",
+        "1 Aralık 2026",
+        "31 Aralık 2027"
       ],
-      "answer": 3,
-      "explanation": "Sağlık Bakanı Kemal Memişoğlu, 1 kişinin hayatını kaybettiğini bildirdi.",
+      "answer": 1,
+      "explanation": "Yeni asgari ücret 1 Ocak 2027'den itibaren geçerli olacak.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588"
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
     },
     {
-      "question": "Van'ın Muradiye ilçesindeki depremin büyüklüğü kaçtı?",
+      "question": "Konya'da kısmen çöken bina kaç katlıydı?",
       "options": [
-        "5,4",
-        "13,73",
-        "3,9",
-        "5,7"
+        "6 katlı",
+        "4 katlı",
+        "5 katlı",
+        "8 katlı"
       ],
       "answer": 0,
-      "explanation": "Muradiye ilçesinde 5,4 büyüklüğünde deprem meydana geldi.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592"
-    },
-    {
-      "question": "Deprem Van dışında hangi illerde hissedildi?",
-      "options": [
-        "Ağrı, Iğdır, Hakkari ve Bitlis",
-        "Edirne, Çanakkale, İzmir ve Aydın",
-        "Konya, Ankara, İstanbul ve İzmir",
-        "Balıkesir, Manisa, Aydın ve Edirne"
-      ],
-      "answer": 0,
-      "explanation": "Sarsıntı Ağrı, Iğdır, Hakkari ve Bitlis'te de hissedildi.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592"
-    },
-    {
-      "question": "Davada kaç sanık yargılanmaktadır?",
-      "options": [
-        "155",
-        "37",
-        "436",
-        "136"
-      ],
-      "answer": 2,
-      "explanation": "Davada 37'si tutuklu 436 sanık yargılanmaktadır.",
+      "explanation": "Kısmen çöken bina 6 katlıydı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/son-dakika-ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-imamoglu-icin-istenen-ceza-belli-oldu-43422185"
+      "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258"
     },
     {
-      "question": "Savcı, Ekrem İmamoğlu için en fazla kaç yıl hapis cezası istedi?",
+      "question": "Enkazdan kaç kişi sağ çıkarıldı?",
       "options": [
-        "155 yıl",
-        "126 yıl",
-        "377 yıl 9 ay",
-        "436 yıl"
-      ],
-      "answer": 2,
-      "explanation": "Savcı, Ekrem İmamoğlu'nun 377 yıl 9 aya kadar hapisle cezalandırılmasını istedi.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/son-dakika-ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-imamoglu-icin-istenen-ceza-belli-oldu-43422185"
-    },
-    {
-      "question": "Cumhurbaşkanı Erdoğan hangi toplantının ardından \"Made in Europe\" konusuna değindi?",
-      "options": [
-        "Kabine Toplantısı",
-        "Büyükelçiler Konferansı",
-        "Asgari Ücret Tespit Komisyonu",
-        "TBMM Genel Kurulu"
-      ],
-      "answer": 0,
-      "explanation": "Erdoğan, Kabine Toplantısı'nın ardından \"Made in Europe\" konusuna değindi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html"
-    },
-    {
-      "question": "Erdoğan'a göre Türkiye'yi dışlayan yaklaşım nasıl bir tasarruftur?",
-      "options": [
-        "Teknik bir tasarruf",
-        "Geçici bir tasarruf",
-        "Ekonomik bir tasarruf",
-        "Siyasi bir tasarruf"
+        "6 kişi",
+        "2 kişi",
+        "17 kişi",
+        "11 kişi"
       ],
       "answer": 3,
-      "explanation": "Erdoğan, Türkiye'yi dışlayan yaklaşımın siyasi bir tasarruf olduğunu belirtti.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html"
+      "explanation": "İçişleri Bakanı Mustafa Çiftçi, 11 kişinin enkazdan sağ çıkarıldığını bildirdi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258"
     },
     {
-      "question": "Kuvvetli yağış hangi gün bekleniyor?",
+      "question": "Kuvvetli yağışın bugün öğle saatlerinden itibaren nerede etkili olması bekleniyor?",
       "options": [
-        "4 Ocak 2027",
-        "21 Aralık Pazartesi",
-        "23 Aralık Çarşamba",
-        "22 Aralık Salı"
-      ],
-      "answer": 3,
-      "explanation": "Kuvvetli yağış 22 Aralık Salı günü bekleniyor.",
-      "source": "Milliyet",
-      "url": "https://www.milliyet.com.tr/gundem/meteorolojiden-6-il-icin-kuvvetli-yagis-uyarisi-sel-hortum-ve-firtina-riski-var-7726215"
-    },
-    {
-      "question": "Yağış miktarının hangi aralıkta olacağı tahmin ediliyor?",
-      "options": [
-        "6 ila 8 kilogram/metrekare",
-        "50 ila 75 kilogram/metrekare",
-        "21 ila 50 kilogram/metrekare",
-        "3 ila 7 kilogram/metrekare"
+        "Kırklareli çevrelerinde",
+        "Edirne çevrelerinde",
+        "Çanakkale'nin batı kesimlerinde",
+        "Kıyı Ege'nin tamamında"
       ],
       "answer": 2,
-      "explanation": "Yağışın 21 ila 50 kilogram/metrekare arasında olacağı tahmin ediliyor.",
-      "source": "Milliyet",
-      "url": "https://www.milliyet.com.tr/gundem/meteorolojiden-6-il-icin-kuvvetli-yagis-uyarisi-sel-hortum-ve-firtina-riski-var-7726215"
+      "explanation": "Yağışların bugün öğle saatlerinden itibaren Çanakkale'nin batı kesimlerinde kuvvetli olması bekleniyor.",
+      "source": "Meteoroloji Genel Müdürlüğü (MGM)",
+      "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010675y"
+    },
+    {
+      "question": "Meteoroloji uyarısı ne zamana kadar geçerli?",
+      "options": [
+        "25 Aralık saat 18.00'e kadar",
+        "23 Aralık saat 12.00'ye kadar",
+        "24 Aralık saat 18.00'e kadar",
+        "24 Aralık saat 12.00'ye kadar"
+      ],
+      "answer": 2,
+      "explanation": "Uyarı 24 Aralık saat 18.00'e kadar geçerli.",
+      "source": "Meteoroloji Genel Müdürlüğü (MGM)",
+      "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010675y"
+    },
+    {
+      "question": "TFF Tahkim Kurulu, sevk edilen kaç kişiyi cezalandırdı?",
+      "options": [
+        "147 kişiyi",
+        "301 kişiyi",
+        "447 kişiyi",
+        "448 kişiyi"
+      ],
+      "answer": 2,
+      "explanation": "Kurul, sevk edilen 448 kişiden 447'sini cezalandırdı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html"
+    },
+    {
+      "question": "Sevk edilenlerden ceza almayan tek kişi kimdi?",
+      "options": [
+        "Serkan İşyapan",
+        "Kemal Memişoğlu",
+        "Mustafa Çiftçi",
+        "Vedat Işıkhan"
+      ],
+      "answer": 0,
+      "explanation": "Sevk edilenlerden yalnızca Manisa FK İdarecisi Serkan İşyapan ceza almadı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html"
+    },
+    {
+      "question": "Dokunulmazlık dosyaları Meclis'te hangi komisyona havale edildi?",
+      "options": [
+        "Adalet Komisyonuna",
+        "İçişleri Komisyonuna",
+        "Karma Komisyona",
+        "Bütçe Komisyonuna"
+      ],
+      "answer": 2,
+      "explanation": "Dört milletvekili hakkındaki dosyalar Karma Komisyona havale edildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Hangi milletvekilinin dokunulmazlık dosyası Meclis'e ulaşanlar arasında yer aldı?",
+      "options": [
+        "Mustafa Çiftçi",
+        "Serkan İşyapan",
+        "Mustafa Sarıgül",
+        "Vedat Işıkhan"
+      ],
+      "answer": 2,
+      "explanation": "Bağımsız Milletvekili Mustafa Sarıgül'ün dokunulmazlığının kaldırılmasına ilişkin fezleke TBMM'ye ulaştı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
