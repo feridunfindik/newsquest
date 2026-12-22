@@ -1,50 +1,51 @@
 {
-  "date": "2026-12-21",
-  "updated": "2026-12-21 02:45 TSİ",
+  "date": "2026-12-22",
+  "updated": "2026-12-22 02:44 TSİ",
   "articles": [
     {
-      "cat": "🏛️ Siyaset",
-      "time": "21 Aralık 00:33",
-      "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
-      "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulu'nda ayrı ayrı yapılan oylamalarda kabul edildi. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, iki ayı aşkın yoğun mesainin ardından tamamlanan bütçeyi \"Dayanıklılık, Refah ve Dönüşüm Bütçesi\" olarak tanımladı. TBMM Başkanı Numan Kurtulmuş, oylamanın ardından birleşimi salı günü saat 15.00'te toplanmak üzere kapattı.",
-      "url": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438",
+      "cat": "🚨 Gündem",
+      "time": "22 Aralık 00:10",
+      "title": "Konya'da 6 katlı bir bina kısmen çöktü",
+      "summary": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'ndeki 6 katlı bina saat 23.30 sıralarında kısmen çöktü. Vali İbrahim Akın, 6 kişinin sağ çıkarılarak hastaneye sevk edildiğini, enkaz altında temas kurulan 2 kişiye ulaşmak için çalışmaların sürdüğünü söyledi. Sağlık Bakanı Kemal Memişoğlu, 1 kişinin hayatını kaybettiğini bildirdi. Binanın güçlendirme ruhsatı aldığı ve büyük kısmının boşaltıldığı belirtildi.",
+      "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
       "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_b58faf38e7cf02fd1b832cd16c42ba45.jpg"
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_737fccce363de50bf5bc701c48a2a4fe.jpg"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "20 Aralık 22:29",
-      "title": "Van'da depremin ardından 248 artçı sarsıntı kaydedildi",
-      "summary": "AFAD, Van'ın Muradiye ilçesinde saat 00.36'da meydana gelen 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildiğini açıkladı. Bölgede 813 personel ve 192 araç görev yaparken toplam 343 ihbara müdahale edildi. Depremden etkilenen 558 vatandaşa barınma hizmeti sağlandı, bölgeye 24 yaşam konteyneri ile 52 çadır sevk edildi. AFAD, can kaybı olmadığını, yaralanan 5 kişiden 2'sinin tedavisinin sürdüğünü bildirdi.",
-      "url": "https://www.trthaber.com/haber/turkiye/vanda-depremin-ardindan-248-artci-sarsinti-kaydedildi-967259.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-depremdha-2512057.jpg"
-    },
-    {
-      "cat": "💹 Ekonomi",
-      "time": "21 Aralık 01:42",
-      "title": "Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan'dan refah payı açıklaması",
-      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenleme için çalışmaların Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın koordinasyonunda sürdüğünü söyledi. Işıkhan, düzenlemenin netleştiğinde kamuoyuyla paylaşılacağını belirtti. Kanun teklifinin ocak ayında sunulup sunulmayacağı sorusuna ise en kısa sürede hazırlayıp Meclise sunacakları yanıtını verdi.",
-      "url": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2859a3640bbb504c80e5ab.jpg"
+      "time": "21 Aralık 15:48",
+      "title": "Van'da 5,4 büyüklüğünde deprem",
+      "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. AFAD'a göre 13,73 kilometre derinlikteki sarsıntı Ağrı, Iğdır, Hakkari ve Bitlis'te de hissedildi. İçişleri Bakanı Mustafa Çiftçi, 112 Acil Çağrı Merkezine 166 ihbar alındığını açıkladı. Bakan Murat Kurum, 7 bağımsız bölümün yıkıldığını, 103 bağımsız bölümün ağır hasarlı olduğunu bildirdi. Muradiye'de okullarda eğitime hafta boyunca ara verildi.",
+      "url": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
+      "source": "NTV Haber",
+      "img": "https://images.ntv.com.tr/images/AA-20261221-43417954-43417949-VANDA_54_BUYUKLUGUNDE_DEPREM-649406.jpg?format=webp&amp;width=1200&amp;height=630"
     },
     {
       "cat": "🏛️ Siyaset",
-      "time": "20 Aralık 20:42",
-      "title": "CHP lideri Kemal Kılıçdaroğlu Diyarbakır'da hangi mesajları verdi?",
-      "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, mutlak butlan kararıyla yeniden döndüğü parti liderliğinde ilk kez Diyarbakır'a gitti. Büyükşehir Belediyesindeki kapalı toplantıda Kürt sorununun çözümü, yerel demokrasi ve kayyum atamaları ele alındı. Kılıçdaroğlu, \"Adalet, Özgürlük, Vicdan Buluşması\"nda Yeni Parti'nin çözüm sürecine ilişkin komisyona üye vermemesini eleştirdi ve kayyum uygulamasına karşı olduğunu söyledi.",
-      "url": "https://www.bbc.com/turkce/articles/c60rrw5wkg22o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c89/live/a0e632c0-fc9a-11f1-8610-e764a7a3660d.png"
+      "time": "21 Aralık 21:47",
+      "title": "İBB'ye yönelik 'yolsuzluk' davasında mütalaa açıklandı... İmamoğlu için istenen ceza belli oldu",
+      "summary": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada Cumhuriyet savcısı, esas hakkındaki 1234 sayfalık mütalaasını dosyaya sundu. Mütalaada 155 eylem yer aldı. Savcı, tutuklu sanık Ekrem İmamoğlu'nun 136 eylemde 126 yıl 7 ay 15 günden 377 yıl 9 aya kadar hapisle cezalandırılmasını istedi. Davanın duruşması 4 Ocak 2027'de Marmara Kapalı Ceza İnfaz Kurumu karşısındaki salonda devam edecek.",
+      "url": "https://www.hurriyet.com.tr/gundem/son-dakika-ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-imamoglu-icin-istenen-ceza-belli-oldu-43422185",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2974609a7be0d9c9fad77c.jpg"
     },
     {
       "cat": "🌍 Dünya",
-      "time": "20 Aralık 14:44",
-      "title": "ABD istihbaratı: Sırbistan'daki patlamanın arkasında Rusya var",
-      "summary": "New York Times, ABD istihbaratının Sırbistan'da en az 16 kişinin öldüğü fabrika patlamasından Rus askeri istihbaratını sorumlu tuttuğunu bildirdi. Patlama, 12 Aralık'ta Belgrad'ın yaklaşık 30 kilometre güneybatısındaki Baric'te bulunan Prva Iskra fabrikasında meydana geldi ve 1800'den fazla kişi yaralandı. Sırbistan soruşturma için uluslararası destek ararken Rusya iddialara tepki gösterdi.",
-      "url": "https://www.dw.com/tr/abd-istihbaratı-sırbistan-daki-patlamanın-arkasında-rusya-var/a-80267769?maca=tur-rss-tur-all-1495-rdf",
-      "source": "DW Türkçe"
+      "time": "21 Aralık 19:20",
+      "title": "Cumhurbaşkanı Erdoğan: Yanlışta ısrar edilirse kendimize yeni bir rota çizeriz",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 2026 yılının son Kabine Toplantısı'nın ardından \"Made in Europe\" konusuna değindi. Erdoğan, Avrupa Birliği Sanayi Hızlandırma Yasası Taslağı'nda Gümrük Birliği'ne uygun değişiklikler yapılmaması durumunda herkesin olumsuz etkileneceğini söyledi. Türkiye'yi dışlayan yaklaşımın siyasi bir tasarruf olduğunu belirten Erdoğan, yanlışta ısrar edilirse haklarını korumakta tereddüt etmeyeceklerini ifade etti.",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-kabine-aa-2512372.jpg"
+    },
+    {
+      "cat": "🌧️ Hava/Afet",
+      "time": "21 Aralık 13:59",
+      "title": "Meteoroloji'den 6 il için kuvvetli yağış uyarısı! Sel, hortum ve fırtına riski var",
+      "summary": "Meteoroloji Genel Müdürlüğü, 22 Aralık Salı günü Edirne'nin güneyi, Çanakkale, Balıkesir'in batısı, İzmir, Manisa'nın batısı ve Aydın'ın kıyı ilçelerinde kuvvetli yağış beklendiğini duyurdu. Yağışın 21 ila 50 kilogram/metrekare arasında olacağı, saat 06.00'da başlayıp 23.59'a kadar süreceği tahmin ediliyor. Sel, su baskını, yıldırım, heyelan, kuvvetli rüzgâr, yerel dolu ve kıyı kesimlerde hortum riskine karşı dikkatli olunması istendi.",
+      "url": "https://www.milliyet.com.tr/gundem/meteorolojiden-6-il-icin-kuvvetli-yagis-uyarisi-sel-hortum-ve-firtina-riski-var-7726215",
+      "source": "Milliyet",
+      "img": "https://image.milimaj.com/i/milliyet/75/0x0/6b29066ac4502d1018d94963.jpg"
     }
   ]
 }
