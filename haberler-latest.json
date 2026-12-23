@@ -1,51 +1,50 @@
 {
+  "date": "2026-12-24",
+  "updated": "2026-12-24 01:38 TSİ",
   "articles": [
     {
-      "cat": "💹 Ekonomi",
-      "source": "Anadolu Ajansı",
-      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027'den itibaren geçerli olacak asgari ücretin net 36 bin 521 lira olarak belirlendiğini açıkladı. Yeni ücret bir önceki döneme göre yaklaşık yüzde 30 arttı. Brüt asgari ücret 42 bin 966 lira olurken, devletin işverenlere verdiği asgari ücret desteği de aylık 1270 liradan 2 bin 270 liraya çıkarıldı.",
-      "time": "22 Aralık 16:51",
-      "title": "Asgari ücret 2027 yılı için net 36 bin 521 lira olarak belirlendi",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_b1b4944cb00c2d3f1eacb9e075fef43f.jpg"
-    },
-    {
-      "cat": "🚨 Gündem",
-      "source": "Hürriyet",
-      "summary": "Konya'nın Karatay ilçesi Kalenderhane Mahallesi'nde güçlendirme çalışması yapılan 6 katlı binanın kısmen çökmesinin ardından arama-kurtarma çalışmaları sona erdi. İçişleri Bakanı Mustafa Çiftçi, 11 kişinin enkazdan sağ çıkarıldığını, 2 kişinin hayatını kaybettiğini bildirdi. Sağlık Bakanı Kemal Memişoğlu, 11 yaralıdan 2'sinin durumunun ağır olduğunu, 1 kişinin taburcu edildiğini açıkladı.",
-      "time": "22 Aralık 16:00",
-      "title": "Konya'da çöken 6 katlı binada can kaybı 2'ye çıktı",
-      "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258",
-      "img": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2a6814640bbb504c80ec99.jpg"
+      "cat": "🏛️ Siyaset",
+      "time": "24 Aralık 01:24",
+      "title": "'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı",
+      "summary": "Ekrem İmamoğlu dahil dört kişinin \"siyasal casusluk\" suçlamasıyla yargılandığı davanın dördüncü duruşmasında gazeteci Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi. Necati Özkan, Ekrem İmamoğlu ve iş insanı Hüseyin Gün'ün ise tutukluluğuna devam kararı verildi. Böylece davada sanıklardan biri ev hapsine çıkarken diğer üç sanık tutuklu kaldı.",
+      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de5b/live/e11b13c0-ff0a-11f1-af64-9301bfc96556.png"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "source": "Meteoroloji Genel Müdürlüğü (MGM)",
-      "summary": "Meteoroloji Genel Müdürlüğü, Marmara'nın batısı ile Kıyı Ege'de devam eden sağanak yağışların bugün öğle saatlerinden itibaren Çanakkale'nin batı kesimlerinde, akşam saatlerinden sonra ise Kırklareli ile Edirne çevrelerinde yer yer kuvvetli olacağını bildirdi. Metrekareye 21-50 kilogram yağış beklenirken sel, su baskını, yıldırım ve ulaşımda aksamalara karşı dikkatli olunması istendi. Uyarı 24 Aralık saat 18.00'e kadar geçerli.",
-      "time": "22 Aralık 14:00",
-      "title": "Marmara'nın batısında kuvvetli yağış bekleniyor",
-      "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010675y",
-      "img": "https://www.mgm.gov.tr/FILES/gorsel/dmilogo/uyaripaylas.png"
+      "time": "23 Aralık 21:26",
+      "title": "AFAD: Van'daki depremlerin ardından 1601 personel müdahale ve iyileştirme çalışmaları yürütüyor",
+      "summary": "AFAD, Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde meydana gelen depremlerin ardından bölgede 1601 personel ve 584 araçla müdahale ve iyileştirme çalışmalarının sürdüğünü bildirdi. Bölgeye ilk etapta 205 yaşam konteyneri sevk edildi; 56'sı yerleştirilirken 149'unun kurulumu devam ediyor. Geçici barınma hizmetinden 732 vatandaş yararlanıyor.",
+      "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_5f1edfe28ebd688f119f6f153e663ed0.jpg"
     },
     {
-      "cat": "⚽ Spor",
+      "cat": "🚨 Gündem",
+      "time": "23 Aralık 11:08",
+      "title": "Konya'da çöken binada can kaybı 3'e yükseldi: Bilirkişi heyeti inceleme başlattı",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, Konya'nın Karatay ilçesinde kısmen çöken 6 katlı binada hayatını kaybedenlerin sayısının 3'e yükseldiğini açıkladı. Enkazdan yaralı çıkarılan 11 kişiden Mehmet Ortabakır da kurtarılamadı. Yaralılardan 4'ü taburcu edilirken diğerlerinin tedavisi sürüyor. Çöken binada bilirkişi heyeti ve kriminal ekip inceleme başlattı.",
+      "url": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-can-kaybi-3e-yukseldi-43423920",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b8312972beacfe6f4ebf8.jpg"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "time": "23 Aralık 15:37",
+      "title": "Yeni asgari ücret geçinmeye yetecek mi?",
+      "summary": "Türkiye'de asgari ücret yüzde 30 artırıldı ancak yeni ücret açlık sınırının altında kaldı. DW Türkçe, artışın çalışanların enflasyon karşısında yaşadığı kayıpları karşılayıp karşılamadığını ve diğer ücretleri nasıl etkileyeceğini ele alıyor. Haberde, yeni asgari ücretin geçinmeye yetip yetmeyeceği sorusu öne çıkıyor.",
+      "url": "https://www.dw.com/tr/yeni-asgari-ücret-geçinmeye-yetecek-mi/a-80286659?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
+    },
+    {
+      "cat": "🌍 Dünya",
+      "time": "24 Aralık 00:28",
+      "title": "Rusya ile Ukrayna arasında geçici ateşkes başladı",
+      "summary": "Rusya ile Ukrayna arasında Noel ve yılbaşı nedeniyle ilan edilen ilk geçici ateşkes yürürlüğe girdi. Rusya Savunma Bakanlığı, ateşkesin Moskova saatiyle 24 Aralık 00.01'den 26 Aralık 00.01'e kadar uygulanacağını duyurdu. Ukrayna Genelkurmay Başkanlığı da savunma kuvvetlerinin Noel ve yılbaşı tatili süresince sessizliği sağlayacağını açıkladı.",
+      "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html",
       "source": "TRT Haber",
-      "summary": "Türkiye Futbol Federasyonu Tahkim Kurulu, bahis eylemi sebebiyle PFDK'ye sevk edilen 448 kişiden 447'sini cezalandırdı. Kurul, daha önce 45 gün hak mahrumiyeti verilen 147 isimden 68'inin cezasını onadı, 79 kişinin cezasını ise 60 ila 135 gün olarak belirledi. Daha önce ceza almayan 301 isimden 300'üne de 45 ila 75 gün hak mahrumiyeti cezası verildi. Sevk edilenlerden yalnızca Manisa FK İdarecisi Serkan İşyapan ceza almadı.",
-      "time": "23 Aralık 00:27",
-      "title": "TFF Tahkim Kurulu, bahis nedeniyle sevk edilen 447 kişiyi cezalandırdı",
-      "url": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1494000/tff-1495403.jpg"
-    },
-    {
-      "cat": "🏛️ Siyaset",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad10/live/0dec22f0-f2f3-11f1-9540-23dedee026a3.jpg",
-      "source": "BBC Türkçe",
-      "summary": "Yeni Parti Genel Başkanı Özgür Özel ile Yeni Partili milletvekilleri Veli Ağbaba ve Umut Akdoğan'ın ve Bağımsız Milletvekili Mustafa Sarıgül'ün dokunulmazlıklarının kaldırılmasına ilişkin fezlekeler TBMM'ye ulaştı. Dört milletvekili hakkındaki dosyalar, Meclis'te Karma Komisyona havale edildi. Böylece dokunulmazlıkların kaldırılması istemiyle hazırlanan fezlekeler için Meclis süreci başlamış oldu.",
-      "time": "22 Aralık 17:40",
-      "title": "Özgür Özel dahil dört milletvekilinin dokunulmazlık dosyası Meclis'te",
-      "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1776000/ukrayna-rusya-1776282.jpg"
     }
-  ],
-  "date": "2026-12-23",
-  "updated": "2026-12-23 01:23 TSİ"
+  ]
 }

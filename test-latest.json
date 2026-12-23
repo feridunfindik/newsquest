@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23 07:25 JST",
+  "date": "2026-12-24",
+  "generated": "2026-12-24 07:39 JST",
   "questions": [
     {
-      "question": "2027 yılı için net asgari ücret kaç lira olarak belirlendi?",
+      "question": "\"Siyasal casusluk\" davasında kime ev hapsiyle tahliye kararı verildi?",
       "options": [
-        "28 bin 521 lira",
-        "36 bin 521 lira",
-        "36 bin 251 lira",
-        "42 bin 966 lira"
-      ],
-      "answer": 1,
-      "explanation": "Bakan Vedat Işıkhan, net asgari ücretin 36 bin 521 lira olarak belirlendiğini açıkladı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
-    },
-    {
-      "question": "Yeni asgari ücret hangi tarihten itibaren geçerli olacak?",
-      "options": [
-        "1 Şubat 2027",
-        "1 Ocak 2027",
-        "1 Aralık 2026",
-        "31 Aralık 2027"
-      ],
-      "answer": 1,
-      "explanation": "Yeni asgari ücret 1 Ocak 2027'den itibaren geçerli olacak.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
-    },
-    {
-      "question": "Konya'da kısmen çöken bina kaç katlıydı?",
-      "options": [
-        "6 katlı",
-        "4 katlı",
-        "5 katlı",
-        "8 katlı"
+        "Merdan Yanardağ",
+        "Hüseyin Gün",
+        "Necati Özkan",
+        "Ekrem İmamoğlu"
       ],
       "answer": 0,
-      "explanation": "Kısmen çöken bina 6 katlıydı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258"
+      "explanation": "Dördüncü duruşmada gazeteci Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Enkazdan kaç kişi sağ çıkarıldı?",
+      "question": "Davada kimlerin tutukluluğuna devam kararı verildi?",
       "options": [
-        "6 kişi",
-        "2 kişi",
-        "17 kişi",
-        "11 kişi"
+        "Yalnızca Merdan Yanardağ",
+        "Merdan Yanardağ ve Necati Özkan",
+        "Necati Özkan, Ekrem İmamoğlu ve Hüseyin Gün",
+        "Yalnızca Hüseyin Gün"
+      ],
+      "answer": 2,
+      "explanation": "Necati Özkan, Ekrem İmamoğlu ve Hüseyin Gün'ün tutukluluğuna devam kararı verildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "AFAD'a göre Van'da müdahale ve iyileştirme çalışmalarında kaç personel görev yapıyor?",
+      "options": [
+        "584",
+        "732",
+        "205",
+        "1601"
       ],
       "answer": 3,
-      "explanation": "İçişleri Bakanı Mustafa Çiftçi, 11 kişinin enkazdan sağ çıkarıldığını bildirdi.",
+      "explanation": "Bölgede 1601 personel ve 584 araçla çalışmalar sürüyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086"
+    },
+    {
+      "question": "Bölgeye ilk etapta kaç yaşam konteyneri sevk edildi?",
+      "options": [
+        "732",
+        "205",
+        "56",
+        "149"
+      ],
+      "answer": 1,
+      "explanation": "Bölgeye ilk etapta 205 yaşam konteyneri sevk edildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086"
+    },
+    {
+      "question": "Konya'da kısmen çöken binada hayatını kaybedenlerin sayısı kaça yükseldi?",
+      "options": [
+        "6",
+        "4",
+        "11",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "Sağlık Bakanı, hayatını kaybedenlerin sayısının 3'e yükseldiğini açıkladı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-konyada-5-katli-bina-coktu-43422258"
+      "url": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-can-kaybi-3e-yukseldi-43423920"
     },
     {
-      "question": "Kuvvetli yağışın bugün öğle saatlerinden itibaren nerede etkili olması bekleniyor?",
+      "question": "Yaralılardan kaçı taburcu edildi?",
       "options": [
-        "Kırklareli çevrelerinde",
-        "Edirne çevrelerinde",
-        "Çanakkale'nin batı kesimlerinde",
-        "Kıyı Ege'nin tamamında"
-      ],
-      "answer": 2,
-      "explanation": "Yağışların bugün öğle saatlerinden itibaren Çanakkale'nin batı kesimlerinde kuvvetli olması bekleniyor.",
-      "source": "Meteoroloji Genel Müdürlüğü (MGM)",
-      "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010675y"
-    },
-    {
-      "question": "Meteoroloji uyarısı ne zamana kadar geçerli?",
-      "options": [
-        "25 Aralık saat 18.00'e kadar",
-        "23 Aralık saat 12.00'ye kadar",
-        "24 Aralık saat 18.00'e kadar",
-        "24 Aralık saat 12.00'ye kadar"
-      ],
-      "answer": 2,
-      "explanation": "Uyarı 24 Aralık saat 18.00'e kadar geçerli.",
-      "source": "Meteoroloji Genel Müdürlüğü (MGM)",
-      "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010675y"
-    },
-    {
-      "question": "TFF Tahkim Kurulu, sevk edilen kaç kişiyi cezalandırdı?",
-      "options": [
-        "147 kişiyi",
-        "301 kişiyi",
-        "447 kişiyi",
-        "448 kişiyi"
-      ],
-      "answer": 2,
-      "explanation": "Kurul, sevk edilen 448 kişiden 447'sini cezalandırdı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html"
-    },
-    {
-      "question": "Sevk edilenlerden ceza almayan tek kişi kimdi?",
-      "options": [
-        "Serkan İşyapan",
-        "Kemal Memişoğlu",
-        "Mustafa Çiftçi",
-        "Vedat Işıkhan"
+        "4",
+        "6",
+        "3",
+        "11"
       ],
       "answer": 0,
-      "explanation": "Sevk edilenlerden yalnızca Manisa FK İdarecisi Serkan İşyapan ceza almadı.",
+      "explanation": "Yaralılardan 4'ü taburcu edilirken diğerlerinin tedavisi sürüyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-can-kaybi-3e-yukseldi-43423920"
+    },
+    {
+      "question": "Türkiye'de asgari ücret yüzde kaç artırıldı?",
+      "options": [
+        "Yüzde 40",
+        "Yüzde 30",
+        "Yüzde 10",
+        "Yüzde 20"
+      ],
+      "answer": 1,
+      "explanation": "Asgari ücret yüzde 30 artırıldı.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/yeni-asgari-ücret-geçinmeye-yetecek-mi/a-80286659?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Yeni asgari ücret, açlık sınırına göre nerede kaldı?",
+      "options": [
+        "Açlık sınırıyla aynı düzeyde",
+        "Açlık sınırının üstünde",
+        "Açlık sınırının iki katında",
+        "Açlık sınırının altında"
+      ],
+      "answer": 3,
+      "explanation": "Yeni ücret açlık sınırının altında kaldı.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/yeni-asgari-ücret-geçinmeye-yetecek-mi/a-80286659?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Rusya ile Ukrayna arasındaki geçici ateşkes hangi nedenle ilan edildi?",
+      "options": [
+        "Spor karşılaşması nedeniyle",
+        "Noel ve yılbaşı nedeniyle",
+        "Seçimler nedeniyle",
+        "Hava koşulları nedeniyle"
+      ],
+      "answer": 1,
+      "explanation": "İlk geçici ateşkes Noel ve yılbaşı nedeniyle ilan edildi.",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html"
+      "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html"
     },
     {
-      "question": "Dokunulmazlık dosyaları Meclis'te hangi komisyona havale edildi?",
+      "question": "Ateşkes Moskova saatiyle ne zamana kadar uygulanacak?",
       "options": [
-        "Adalet Komisyonuna",
-        "İçişleri Komisyonuna",
-        "Karma Komisyona",
-        "Bütçe Komisyonuna"
+        "2 Ocak 00.01'e kadar",
+        "31 Aralık 00.01'e kadar",
+        "26 Aralık 00.01'e kadar",
+        "24 Aralık 00.01'e kadar"
       ],
       "answer": 2,
-      "explanation": "Dört milletvekili hakkındaki dosyalar Karma Komisyona havale edildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Hangi milletvekilinin dokunulmazlık dosyası Meclis'e ulaşanlar arasında yer aldı?",
-      "options": [
-        "Mustafa Çiftçi",
-        "Serkan İşyapan",
-        "Mustafa Sarıgül",
-        "Vedat Işıkhan"
-      ],
-      "answer": 2,
-      "explanation": "Bağımsız Milletvekili Mustafa Sarıgül'ün dokunulmazlığının kaldırılmasına ilişkin fezleke TBMM'ye ulaştı.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss"
+      "explanation": "Ateşkesin 24 Aralık 00.01'den 26 Aralık 00.01'e kadar uygulanacağı duyuruldu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html"
     }
   ]
 }
