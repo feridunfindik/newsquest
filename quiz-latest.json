@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23 07:03 JST",
+  "date": "2026-12-24",
+  "generated": "2026-12-24 07:08 JST",
   "questions": [
     {
-      "question": "衆院比例代表の定数は何減らす法案ですか。",
+      "question": "2027年度予算案の一般会計総額は、どれくらいになる見込みですか。",
       "options": [
-        "41",
-        "11",
-        "31",
-        "21"
-      ],
-      "answer": 2,
-      "explanation": "法案は衆院比例代表の定数を31減らす内容です。",
-      "source": "毎日新聞（Yahoo!ニュース）",
-      "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7"
-    },
-    {
-      "question": "比例定数は176からいくつに減りますか。",
-      "options": [
-        "135",
-        "165",
-        "155",
-        "145"
-      ],
-      "answer": 3,
-      "explanation": "比例定数は176から145に減り、総定数は434になります。",
-      "source": "毎日新聞（Yahoo!ニュース）",
-      "url": "https://news.yahoo.co.jp/articles/47aad686ca77edcb70c5d211a036523d0987b7d7"
-    },
-    {
-      "question": "介護報酬は来年度の改定で何％引き上げる方針ですか。",
-      "options": [
-        "3.71％",
-        "2.71％",
-        "3.17％",
-        "4.71％"
+        "151兆7000億円",
+        "39兆5000億円",
+        "122兆3000億円",
+        "100兆円"
       ],
       "answer": 0,
-      "explanation": "介護報酬は3.71％引き上げる方針です。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3176511"
+      "explanation": "2027年度予算案の一般会計総額は、過去最大の151兆7000億円になる見込みです。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1177182"
     },
     {
-      "question": "公費を上乗せした実質の引き上げ率はどれですか。",
+      "question": "予算案はいつ閣議決定される予定ですか。",
       "options": [
-        "7.08％",
-        "5.08％",
-        "6.80％",
-        "6.08％"
+        "23日",
+        "24日",
+        "26日",
+        "25日"
       ],
       "answer": 3,
-      "explanation": "補助金などの公費を上乗せして実質6.08％引き上げる方針です。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3176511"
+      "explanation": "予算案は25日に閣議決定される予定です。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1177182"
     },
     {
-      "question": "西日本で警報級の大雪となる可能性があるのはいつですか。",
+      "question": "京成押上線の列車は、どこで脱線したとみられますか。",
       "options": [
-        "23日から24日",
-        "28日から29日",
-        "26日から27日",
-        "24日から25日"
-      ],
-      "answer": 2,
-      "explanation": "26日から27日にかけて西日本で警報級の大雪となる可能性があります。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
-    },
-    {
-      "question": "25日のクリスマスは広い範囲で何が降る見込みですか。",
-      "options": [
-        "雨",
-        "雪",
-        "ひょう",
-        "霧"
+        "押上駅から170メートルほど進んだトンネル内",
+        "押上駅のホームの中",
+        "京成曳舟駅のホームの中",
+        "京成曳舟駅から500メートル先"
       ],
       "answer": 0,
-      "explanation": "25日のクリスマスは広い範囲で雨が降る見込みです。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+      "explanation": "車両は押上駅から170メートルほど進んだトンネル内で脱線したとみられます。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/society/81a3b495120a4c72a8cbb04d08a968e8"
     },
     {
-      "question": "Museから出品できるようになったアプリはどれですか。",
+      "question": "この事故でけがをした人は何人ですか。",
       "options": [
-        "ラクマ",
-        "メルカリ",
-        "ヤフオク",
-        "ジモティー"
+        "40人",
+        "5人",
+        "4人",
+        "3人"
       ],
       "answer": 1,
-      "explanation": "MetaのAIエージェント「Muse」からフリマアプリ「メルカリ」へ出品できるようになりました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
+      "explanation": "20代から80代の男女5人がけがをしました。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/society/81a3b495120a4c72a8cbb04d08a968e8"
     },
     {
-      "question": "Museによる価格の変更は現在の価格の上下何％以内ですか。",
+      "question": "25日の天気はどうなる見込みですか。",
       "options": [
-        "30％",
-        "10％",
-        "20％",
-        "50％"
-      ],
-      "answer": 2,
-      "explanation": "価格の変更は現在の価格の上下20％以内に制限されます。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
-    },
-    {
-      "question": "政府が世界遺産登録を目指す城はどれですか。",
-      "options": [
-        "松本城",
-        "大阪城",
-        "彦根城",
-        "姫路城"
-      ],
-      "answer": 2,
-      "explanation": "政府は滋賀県の彦根城の世界遺産登録を目指しています。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss"
-    },
-    {
-      "question": "推薦書はいつまでに提出しますか。",
-      "options": [
-        "2027年2月1日まで",
-        "2027年3月1日まで",
-        "2026年12月31日まで",
-        "2028年2月1日まで"
+        "全国的に雨となる",
+        "全国的に晴れる",
+        "全国的に雪となる",
+        "全国的に曇る"
       ],
       "answer": 0,
-      "explanation": "推薦書は2027年2月1日までに提出します。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDQ3DKJVDQUCVL01KM.html?ref=rss"
+      "explanation": "25日は全国的に雨となり、その後は強い寒気が流れ込む見込みです。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3176639"
+    },
+    {
+      "question": "警報級の大雪となるおそれがあるのはいつごろですか。",
+      "options": [
+        "26日から27日ごろ",
+        "24日から25日ごろ",
+        "27日から28日ごろ",
+        "25日から26日ごろ"
+      ],
+      "answer": 0,
+      "explanation": "26日から27日ごろは警報級の大雪となるおそれがあります。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3176639"
+    },
+    {
+      "question": "ユナイテッドアローズで漏えいした個人情報は、約何人分ですか。",
+      "options": [
+        "約542万人",
+        "約142万人",
+        "約242万人",
+        "約442万人"
+      ],
+      "answer": 0,
+      "explanation": "計約542万人の個人情報が漏えいしたと発表されました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
+    },
+    {
+      "question": "漏えいの対象に含まれていないものはどれですか。",
+      "options": [
+        "住所",
+        "クレジットカード情報の一部",
+        "氏名",
+        "カード番号の全桁とセキュリティコード"
+      ],
+      "answer": 3,
+      "explanation": "カード番号の全桁とセキュリティコードは、漏えいの対象に含まれていないということです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
+    },
+    {
+      "question": "阿部慎之助前監督は、来季からどの立場で巨人に復帰しますか。",
+      "options": [
+        "編成部のフロント職",
+        "選手",
+        "コーチ",
+        "監督"
+      ],
+      "answer": 0,
+      "explanation": "阿部前監督は来季から編成部のフロント職で球団に復帰します。",
+      "source": "NEWSjp",
+      "url": "https://news.jp/i/1508561107426329431?c=516798125649773665?c=516798125649773665"
+    },
+    {
+      "question": "阿部前監督が支える新体制の監督は誰ですか。",
+      "options": [
+        "阿部慎之助監督",
+        "高橋監督",
+        "清水監督",
+        "松井秀喜監督"
+      ],
+      "answer": 3,
+      "explanation": "松井秀喜監督が率いる新体制を、選手編成の面から支えます。",
+      "source": "NEWSjp",
+      "url": "https://news.jp/i/1508561107426329431?c=516798125649773665?c=516798125649773665"
     }
   ]
 }
