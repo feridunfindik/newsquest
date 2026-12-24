@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-24",
-  "generated": "2026-12-24 07:39 JST",
+  "date": "2026-12-25",
+  "generated": "2026-12-25 08:43 JST",
   "questions": [
     {
-      "question": "\"Siyasal casusluk\" davasında kime ev hapsiyle tahliye kararı verildi?",
+      "question": "KAAN-1 ilk uçuşunu nerede başarıyla tamamladı?",
       "options": [
-        "Merdan Yanardağ",
-        "Hüseyin Gün",
-        "Necati Özkan",
-        "Ekrem İmamoğlu"
+        "Antalya çevresinde",
+        "Karadeniz kıyısında",
+        "Van'ın Muradiye ilçesinde",
+        "Mürted Hava Meydan Komutanlığında"
       ],
-      "answer": 0,
-      "explanation": "Dördüncü duruşmada gazeteci Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss"
+      "answer": 3,
+      "explanation": "KAAN-1, Mürted Hava Meydan Komutanlığındaki ilk uçuşunu başarıyla tamamladı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428"
     },
     {
-      "question": "Davada kimlerin tutukluluğuna devam kararı verildi?",
+      "question": "KAAN-1 hangi kuruluş tarafından geliştirildi?",
       "options": [
-        "Yalnızca Merdan Yanardağ",
-        "Merdan Yanardağ ve Necati Özkan",
-        "Necati Özkan, Ekrem İmamoğlu ve Hüseyin Gün",
-        "Yalnızca Hüseyin Gün"
+        "AFAD",
+        "Meteoroloji Genel Müdürlüğü",
+        "BDDK",
+        "TUSAŞ"
+      ],
+      "answer": 3,
+      "explanation": "Uçak, Hava Kuvvetlerinin tecrübe ve katkılarıyla TUSAŞ tarafından geliştirildi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428"
+    },
+    {
+      "question": "S-400 hava savunma sistemlerinin hangi ülkeye sevk edilmeye başlanması bekleniyor?",
+      "options": [
+        "ABD",
+        "Rusya",
+        "Endonezya",
+        "Türkiye"
       ],
       "answer": 2,
-      "explanation": "Necati Özkan, Ekrem İmamoğlu ve Hüseyin Gün'ün tutukluluğuna devam kararı verildi.",
+      "explanation": "Kaynaklar, sistemlerin önümüzdeki saatlerde Endonezya'ya sevk edilmeye başlanmasının beklendiğini söyledi.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "AFAD'a göre Van'da müdahale ve iyileştirme çalışmalarında kaç personel görev yapıyor?",
+      "question": "S-400 sistemleri hangi ülkenin yapımı olarak tanımlanıyor?",
       "options": [
-        "584",
-        "732",
-        "205",
-        "1601"
+        "Endonezya yapımı",
+        "Türk yapımı",
+        "ABD yapımı",
+        "Rus yapımı"
       ],
       "answer": 3,
-      "explanation": "Bölgede 1601 personel ve 584 araçla çalışmalar sürüyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086"
+      "explanation": "Özette S-400 hava savunma sistemleri Rus yapımı olarak tanımlanıyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Bölgeye ilk etapta kaç yaşam konteyneri sevk edildi?",
+      "question": "BDDK hangi hükümleri yürürlükten kaldırdı?",
       "options": [
-        "732",
-        "205",
-        "56",
-        "149"
-      ],
-      "answer": 1,
-      "explanation": "Bölgeye ilk etapta 205 yaşam konteyneri sevk edildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086"
-    },
-    {
-      "question": "Konya'da kısmen çöken binada hayatını kaybedenlerin sayısı kaça yükseldi?",
-      "options": [
-        "6",
-        "4",
-        "11",
-        "3"
-      ],
-      "answer": 3,
-      "explanation": "Sağlık Bakanı, hayatını kaybedenlerin sayısının 3'e yükseldiğini açıkladı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-can-kaybi-3e-yukseldi-43423920"
-    },
-    {
-      "question": "Yaralılardan kaçı taburcu edildi?",
-      "options": [
-        "4",
-        "6",
-        "3",
-        "11"
+        "Kullanılmayan kredi kartı limitlerinin azaltılmasına ilişkin hükümleri",
+        "Limit artışını zorunlu kılan hükümleri",
+        "Gelir belgesi istemeyi kaldıran hükümleri",
+        "Yeni kart verilmesini yasaklayan hükümleri"
       ],
       "answer": 0,
-      "explanation": "Yaralılardan 4'ü taburcu edilirken diğerlerinin tedavisi sürüyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-can-kaybi-3e-yukseldi-43423920"
+      "explanation": "BDDK, mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+      "source": "NTV Haber",
+      "url": "https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114"
     },
     {
-      "question": "Türkiye'de asgari ücret yüzde kaç artırıldı?",
+      "question": "Bankalara kredi kartı limitlerini belgelenebilir gelirle uyumlu hale getirmeleri için hangi tarihe kadar süre verildi?",
       "options": [
-        "Yüzde 40",
-        "Yüzde 30",
-        "Yüzde 10",
-        "Yüzde 20"
+        "21 Aralık",
+        "1 Temmuz 2027",
+        "25 Aralık Cuma",
+        "20 Aralık"
       ],
       "answer": 1,
-      "explanation": "Asgari ücret yüzde 30 artırıldı.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/yeni-asgari-ücret-geçinmeye-yetecek-mi/a-80286659?maca=tur-rss-tur-all-1495-rdf"
+      "explanation": "Bankalara bu uyum için 1 Temmuz 2027'ye kadar süre verildi.",
+      "source": "NTV Haber",
+      "url": "https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114"
     },
     {
-      "question": "Yeni asgari ücret, açlık sınırına göre nerede kaldı?",
+      "question": "Muğla'da metrekareye ne kadar yağış öngörülüyor?",
       "options": [
-        "Açlık sınırıyla aynı düzeyde",
-        "Açlık sınırının üstünde",
-        "Açlık sınırının iki katında",
-        "Açlık sınırının altında"
-      ],
-      "answer": 3,
-      "explanation": "Yeni ücret açlık sınırının altında kaldı.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/yeni-asgari-ücret-geçinmeye-yetecek-mi/a-80286659?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Rusya ile Ukrayna arasındaki geçici ateşkes hangi nedenle ilan edildi?",
-      "options": [
-        "Spor karşılaşması nedeniyle",
-        "Noel ve yılbaşı nedeniyle",
-        "Seçimler nedeniyle",
-        "Hava koşulları nedeniyle"
-      ],
-      "answer": 1,
-      "explanation": "İlk geçici ateşkes Noel ve yılbaşı nedeniyle ilan edildi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html"
-    },
-    {
-      "question": "Ateşkes Moskova saatiyle ne zamana kadar uygulanacak?",
-      "options": [
-        "2 Ocak 00.01'e kadar",
-        "31 Aralık 00.01'e kadar",
-        "26 Aralık 00.01'e kadar",
-        "24 Aralık 00.01'e kadar"
+        "5-8 kilogram",
+        "21-50 kilogram",
+        "21-75 kilogram",
+        "50-80 kilogram"
       ],
       "answer": 2,
-      "explanation": "Ateşkesin 24 Aralık 00.01'den 26 Aralık 00.01'e kadar uygulanacağı duyuruldu.",
+      "explanation": "Muğla'da metrekareye 21-75 kilogram yağış öngörülüyor.",
+      "source": "Halk TV",
+      "url": "https://halktv.com.tr/turkiye/bu-gece-saatlerinden-itibaren-basliyor-meteorolojiden-pes-pese-uyarilar-hem-kar-hem-firtina-hem-hortum-1066554h"
+    },
+    {
+      "question": "Karadeniz'de rüzgarın saatte hangi hızla fırtına şeklinde esmesi bekleniyor?",
+      "options": [
+        "5-8 kilometre",
+        "21-75 kilometre",
+        "50-80 kilometre",
+        "21-50 kilometre"
+      ],
+      "answer": 2,
+      "explanation": "Karadeniz'de rüzgarın saatte 50-80 kilometre hızla fırtına şeklinde esmesi bekleniyor.",
+      "source": "Halk TV",
+      "url": "https://halktv.com.tr/turkiye/bu-gece-saatlerinden-itibaren-basliyor-meteorolojiden-pes-pese-uyarilar-hem-kar-hem-firtina-hem-hortum-1066554h"
+    },
+    {
+      "question": "Van'ın Muradiye ilçesine kaç yaşam konteyneri sevk edildi?",
+      "options": [
+        "112",
+        "118",
+        "230",
+        "786"
+      ],
+      "answer": 2,
+      "explanation": "Bölgeye 230 yaşam konteyneri sevk edildi.",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html"
+      "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html"
+    },
+    {
+      "question": "Geçici barınma kapsamında kaç vatandaşa barınma hizmeti sağlandı?",
+      "options": [
+        "112",
+        "786",
+        "230",
+        "118"
+      ],
+      "answer": 1,
+      "explanation": "Geçici barınma kapsamında 786 vatandaşa barınma hizmeti sağlandı.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html"
     }
   ]
 }
