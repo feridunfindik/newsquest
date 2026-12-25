@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-25",
-  "generated": "2026-12-25 08:43 JST",
+  "date": "2026-12-26",
+  "generated": "2026-12-26 08:45 JST",
   "questions": [
     {
-      "question": "KAAN-1 ilk uçuşunu nerede başarıyla tamamladı?",
+      "question": "Reuters'ın iddiasına göre Türkiye S-400 sistemlerini hangi ülkeye göndermeye başlayacak?",
       "options": [
-        "Antalya çevresinde",
-        "Karadeniz kıyısında",
-        "Van'ın Muradiye ilçesinde",
-        "Mürted Hava Meydan Komutanlığında"
-      ],
-      "answer": 3,
-      "explanation": "KAAN-1, Mürted Hava Meydan Komutanlığındaki ilk uçuşunu başarıyla tamamladı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428"
-    },
-    {
-      "question": "KAAN-1 hangi kuruluş tarafından geliştirildi?",
-      "options": [
-        "AFAD",
-        "Meteoroloji Genel Müdürlüğü",
-        "BDDK",
-        "TUSAŞ"
-      ],
-      "answer": 3,
-      "explanation": "Uçak, Hava Kuvvetlerinin tecrübe ve katkılarıyla TUSAŞ tarafından geliştirildi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428"
-    },
-    {
-      "question": "S-400 hava savunma sistemlerinin hangi ülkeye sevk edilmeye başlanması bekleniyor?",
-      "options": [
+        "Cakarta dışında bir ülke",
         "ABD",
         "Rusya",
-        "Endonezya",
-        "Türkiye"
-      ],
-      "answer": 2,
-      "explanation": "Kaynaklar, sistemlerin önümüzdeki saatlerde Endonezya'ya sevk edilmeye başlanmasının beklendiğini söyledi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "S-400 sistemleri hangi ülkenin yapımı olarak tanımlanıyor?",
-      "options": [
-        "Endonezya yapımı",
-        "Türk yapımı",
-        "ABD yapımı",
-        "Rus yapımı"
+        "Endonezya"
       ],
       "answer": 3,
-      "explanation": "Özette S-400 hava savunma sistemleri Rus yapımı olarak tanımlanıyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss"
+      "explanation": "Reuters, Türkiye'nin S-400 sistemlerini önümüzdeki saatlerde Endonezya'ya göndermeye başlayacağını öne sürdü.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/dunya/s-400-ler-yilan-hikayesine-dondu-bu-kez-reuters-duyurdu-2567976"
     },
     {
-      "question": "BDDK hangi hükümleri yürürlükten kaldırdı?",
+      "question": "Milli Savunma Bakanlığı sistemlerin mülkiyetinden çıkılması sürecinin başlatıldığını ne zaman açıkladı?",
       "options": [
-        "Kullanılmayan kredi kartı limitlerinin azaltılmasına ilişkin hükümleri",
-        "Limit artışını zorunlu kılan hükümleri",
-        "Gelir belgesi istemeyi kaldıran hükümleri",
-        "Yeni kart verilmesini yasaklayan hükümleri"
+        "26 Aralık'ta",
+        "27 Aralık'ta",
+        "25 Aralık'ta",
+        "24 Aralık'ta"
+      ],
+      "answer": 3,
+      "explanation": "Milli Savunma Bakanlığı, 24 Aralık'ta sistemlerin mülkiyetinden çıkılması sürecinin başlatıldığını açıklamıştı.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/dunya/s-400-ler-yilan-hikayesine-dondu-bu-kez-reuters-duyurdu-2567976"
+    },
+    {
+      "question": "KAAN projesine hangi kurum liderlik ediyor?",
+      "options": [
+        "TÜBİTAK BİLGEM",
+        "TUSAŞ",
+        "TÜBİTAK SAGE",
+        "TÜBİTAK MAM"
+      ],
+      "answer": 1,
+      "explanation": "Projeye TUSAŞ liderlik ediyor; TÜBİTAK enstitüleri farklı kritik görevler üstleniyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html"
+    },
+    {
+      "question": "TÜBİTAK SAGE hangi alanda çalışıyor?",
+      "options": [
+        "Uçuş kontrol bilgisayarı",
+        "Yaşam destek sistemi",
+        "Gerçek zamanlı işletim sistemi",
+        "Mühimmat entegrasyonu"
+      ],
+      "answer": 3,
+      "explanation": "TÜBİTAK SAGE, GÖKDOĞAN, BOZDOĞAN, GÖKHAN ve SOM mühimmatlarının entegrasyonunda çalışıyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html"
+    },
+    {
+      "question": "Mersin'deki olay hangi ilçede yaşandı?",
+      "options": [
+        "Akdeniz",
+        "Toroslar",
+        "Yenişehir",
+        "Çamlıyayla"
+      ],
+      "answer": 3,
+      "explanation": "Olay, Mersin'in Çamlıyayla ilçesinde Gün ailesinin evinde yaşandı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
+    },
+    {
+      "question": "İlk bulgulara göre aile neyden zehirlendi?",
+      "options": [
+        "Sobadan sızan karbonmonoksit gazından",
+        "Doğal gazdan",
+        "Gıda zehirlenmesinden",
+        "İlaçtan"
       ],
       "answer": 0,
-      "explanation": "BDDK, mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114"
+      "explanation": "İlk bulgulara göre ailenin sobadan sızan karbonmonoksit gazından zehirlendiği değerlendiriliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
     },
     {
-      "question": "Bankalara kredi kartı limitlerini belgelenebilir gelirle uyumlu hale getirmeleri için hangi tarihe kadar süre verildi?",
+      "question": "Tahmine göre kaç ilde kar ve karla karışık yağmur bekleniyor?",
       "options": [
-        "21 Aralık",
-        "1 Temmuz 2027",
-        "25 Aralık Cuma",
-        "20 Aralık"
+        "28 ilde",
+        "24 ilde",
+        "53 ilde",
+        "12 ilde"
+      ],
+      "answer": 3,
+      "explanation": "Tahmine göre 12 ilde kar ve karla karışık yağmur, 53 ilde yağmur bekleniyor.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/bilgi/foto/kar-ve-saganak-yagis-geliyor-meteoroloji-il-il-uyardi-12-ilde-kar-bekleniyor-3937393"
+    },
+    {
+      "question": "26 Aralık Cumartesi Sivas çevresinde ne görülebilecek?",
+      "options": [
+        "Karla karışık yağmur ve kar",
+        "Sadece yağmur",
+        "Sis",
+        "Açık hava"
+      ],
+      "answer": 0,
+      "explanation": "Sivas çevresinde karla karışık yağmur ve kar görülebilecek.",
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/bilgi/foto/kar-ve-saganak-yagis-geliyor-meteoroloji-il-il-uyardi-12-ilde-kar-bekleniyor-3937393"
+    },
+    {
+      "question": "Fenerbahçe Tarfin yarı finalde hangi takımı mağlup etti?",
+      "options": [
+        "Nesibe Aydın Okulları'nı",
+        "Halkbank'ı",
+        "Çayırova Belediyesi'ni",
+        "Galatasaray Çağdaş Faktoring'i"
+      ],
+      "answer": 0,
+      "explanation": "Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 mağlup ederek finale yükseldi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350"
+    },
+    {
+      "question": "Fenerbahçe Tarfin finalde hangi takımla karşılaşacak?",
+      "options": [
+        "Halkbank",
+        "Galatasaray Çağdaş Faktoring",
+        "Nesibe Aydın Okulları",
+        "Çayırova Belediyesi"
       ],
       "answer": 1,
-      "explanation": "Bankalara bu uyum için 1 Temmuz 2027'ye kadar süre verildi.",
-      "source": "NTV Haber",
-      "url": "https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114"
-    },
-    {
-      "question": "Muğla'da metrekareye ne kadar yağış öngörülüyor?",
-      "options": [
-        "5-8 kilogram",
-        "21-50 kilogram",
-        "21-75 kilogram",
-        "50-80 kilogram"
-      ],
-      "answer": 2,
-      "explanation": "Muğla'da metrekareye 21-75 kilogram yağış öngörülüyor.",
-      "source": "Halk TV",
-      "url": "https://halktv.com.tr/turkiye/bu-gece-saatlerinden-itibaren-basliyor-meteorolojiden-pes-pese-uyarilar-hem-kar-hem-firtina-hem-hortum-1066554h"
-    },
-    {
-      "question": "Karadeniz'de rüzgarın saatte hangi hızla fırtına şeklinde esmesi bekleniyor?",
-      "options": [
-        "5-8 kilometre",
-        "21-75 kilometre",
-        "50-80 kilometre",
-        "21-50 kilometre"
-      ],
-      "answer": 2,
-      "explanation": "Karadeniz'de rüzgarın saatte 50-80 kilometre hızla fırtına şeklinde esmesi bekleniyor.",
-      "source": "Halk TV",
-      "url": "https://halktv.com.tr/turkiye/bu-gece-saatlerinden-itibaren-basliyor-meteorolojiden-pes-pese-uyarilar-hem-kar-hem-firtina-hem-hortum-1066554h"
-    },
-    {
-      "question": "Van'ın Muradiye ilçesine kaç yaşam konteyneri sevk edildi?",
-      "options": [
-        "112",
-        "118",
-        "230",
-        "786"
-      ],
-      "answer": 2,
-      "explanation": "Bölgeye 230 yaşam konteyneri sevk edildi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html"
-    },
-    {
-      "question": "Geçici barınma kapsamında kaç vatandaşa barınma hizmeti sağlandı?",
-      "options": [
-        "112",
-        "786",
-        "230",
-        "118"
-      ],
-      "answer": 1,
-      "explanation": "Geçici barınma kapsamında 786 vatandaşa barınma hizmeti sağlandı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html"
+      "explanation": "Sarı-lacivertliler finalde Galatasaray Çağdaş Faktoring ile karşılaşacak.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350"
     }
   ]
 }
