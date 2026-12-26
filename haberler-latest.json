@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-26",
-  "updated": "2026-12-26 02:44 TSİ",
+  "date": "2026-12-27",
+  "updated": "2026-12-27 02:44 TSİ",
   "articles": [
     {
-      "cat": "🏛️ Siyaset",
-      "time": "25 Aralık 10:54",
-      "title": "S-400'ler yılan hikâyesine döndü: Bu kez Reuters duyurdu",
-      "summary": "Reuters, biri ABD'li yetkili olmak üzere iki kaynağa dayanarak Türkiye'nin S-400 sistemlerini önümüzdeki saatlerde Endonezya'ya göndermeye başlayacağını öne sürdü. Milli Savunma Bakanlığı, 24 Aralık'ta sistemlerin mülkiyetinden çıkılması sürecinin başlatıldığını açıklamıştı. Devir tamamlanırsa CAATSA yaptırımlarının kaldırılması ve F-35 tedarikindeki hukuki engellerin aşılması süreçleri eş zamanlı yürütülebilecek. İddiaya resmi doğrulama gelmedi.",
-      "url": "https://www.cumhuriyet.com.tr/dunya/s-400-ler-yilan-hikayesine-dondu-bu-kez-reuters-duyurdu-2567976",
-      "source": "Cumhuriyet",
-      "img": "https://media.cumhuriyet.com.tr/Archive/8bc88f27-0eb0-4598-80d0-a106bd487092.jpg"
-    },
-    {
-      "cat": "🔬 Teknoloji",
-      "time": "26 Aralık 00:07",
-      "title": "Milli Muharip Uçak KAAN'a TÜBİTAK imzası",
-      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Milli Muharip Uçak KAAN'ın geliştirilmesinde TÜBİTAK enstitülerinin üstlendiği kritik görevleri paylaştı. TUSAŞ liderliğindeki projede TÜBİTAK BİLGEM uçuş kontrol ve görev yönetim bilgisayarları ile milli gerçek zamanlı işletim sistemini geliştirdi. TÜBİTAK MAM yaşam destek ve patlama önleme sistemlerinde, TÜBİTAK SAGE ise GÖKDOĞAN, BOZDOĞAN, GÖKHAN ve SOM mühimmatlarının entegrasyonunda çalışıyor.",
-      "url": "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-aa-2513044.jpg"
-    },
-    {
       "cat": "🚨 Gündem",
-      "time": "25 Aralık 22:15",
-      "title": "Mersin'de 4 kişilik aile evde ölü bulundu",
-      "summary": "Mersin'in Çamlıyayla ilçesinde Gün ailesinden haber alamayan yakınları 112 Acil Çağrı Merkezine başvurdu. Eve giren ekipler, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün'ün cansız bedenlerini buldu. İlk bulgulara göre ailenin sobadan sızan karbonmonoksit gazından zehirlendiği değerlendiriliyor. Mersin Valisi Atilla Toros, ihbarın saat 19.29'da geldiğini ve ekiplerin adrese ivedi şekilde yönlendirildiğini söyledi.",
-      "url": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_b0f585f3a21fae5bb538f17a85d58d5d.jpg"
+      "time": "27 Aralık 00:51",
+      "title": "İstanbul'da bir binada patlama",
+      "summary": "İstanbul Pendik'te, Kavakpınar Mahallesi Ilık Sokak'taki 5 katlı binanın giriş katındaki iş yerinde henüz bilinmeyen bir nedenle patlama meydana geldi. Patlamada binanın merdivenleri yıkıldı, ön cephesinde kısmi göçük oluştu. Molozların arasında kalan 1 kişi ağır yaralandı; ekipler yaralıyı çıkararak ambulansla hastaneye kaldırdı. Bina tahliye edilirken enkazda arama ve kurtarma çalışmaları sürüyor.",
+      "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/pendik-patlamaaa-2513243.jpg"
     },
     {
-      "cat": "🌧️ Hava Durumu",
-      "time": "25 Aralık 06:38",
-      "title": "Meteoroloji il il uyardı: 12 ilde kar yağışı bekleniyor",
-      "summary": "Meteoroloji Genel Müdürlüğü'nün 24-28 Aralık tahminine göre 12 ilde kar ve karla karışık yağmur, 53 ilde yağmur bekleniyor. 26 Aralık Cumartesi Marmara, Ege ve Akdeniz'de yağış sürecek; İstanbul, İzmir, Antalya ve Ankara çevrelerinde yağmur, Sivas çevresinde karla karışık yağmur ve kar görülebilecek. Yağışların 27 Aralık Pazar da Marmara, Ege, Akdeniz ve İç Anadolu'nun bazı kesimlerinde devam etmesi öngörülüyor.",
-      "url": "https://www.haberturk.com/bilgi/foto/kar-ve-saganak-yagis-geliyor-meteoroloji-il-il-uyardi-12-ilde-kar-bekleniyor-3937393",
-      "source": "Habertürk",
-      "img": "https://static.domer.tr/100/2026-12-24/3937393_cc009fae0703a19e591296cbc8cb3fe3/c0r333o6404p3602/1200x628"
+      "cat": "🌧️ Hava/Afet",
+      "time": "26 Aralık 18:31",
+      "title": "Van'da depremlerin ardından 1308 bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi",
+      "summary": "Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından hasar tespit çalışmaları sürüyor. Yaklaşık 300 ekip, yerleşim birimlerinde ev, ahır ve diğer eklentileri tek tek kontrol ediyor. İncelenen 12 bin binadaki 15 bin 644 bağımsız bölümden, 1170 binada bulunan 1308 bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi.",
+      "url": "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_594685dc8feece2e2cdb2293a82f2ef5.jpg"
+    },
+    {
+      "cat": "🌧️ Hava/Afet",
+      "time": "26 Aralık 18:38",
+      "title": "Meteoroloji'den 5 il için \"sarı kod\"lu uyarı! AKOM İstanbul için tarih verdi: Yılbaşına kadar sürecek",
+      "summary": "Meteoroloji Genel Müdürlüğü, 27 Aralık Pazar günü için Antalya, Burdur, Isparta, Mersin ve Muğla'ya sarı kodlu uyarı verdi. Muğla çevresinde yağışların saat 00.00 ile 18.00 arasında yerel olarak kuvvetli, metrekareye 21 ila 60 kilogram arasında olması bekleniyor. Yetkililer ani sel, su baskını, heyelan, yıldırım, yerel dolu, kuvvetli rüzgar, kıyılarda hortum ve ulaşımda aksamalara karşı dikkatli olunmasını istedi.",
+      "url": "https://www.cnnturk.com/turkiye/galeri/meteorolojiden-5-il-icin-sari-kodlu-uyari-akom-istanbul-icin-tarih-verdi-yilbasina-kadar-surecek-3513976",
+      "source": "CNN Türk",
+      "img": "https://image.cnnturk.com/i/cnnturk/75/1200x675/6b2fddc36b4105aa368000c7.jpg"
+    },
+    {
+      "cat": "🌍 Dünya",
+      "time": "26 Aralık 13:14",
+      "title": "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı",
+      "summary": "Endonezya, 26 Aralık Cumartesi günü yaptığı açıklamada, Türkiye'den Rus yapımı S-400 hava savunma sistemlerini satın almayı planlamadığını duyurdu. Açıklamayla, sistemlerin Türkiye'den Endonezya'ya devredileceğini öne süren Reuters haberi yalanlanmış oldu. Böylece Türkiye'den S-400 satın alınacağı iddiası, Endonezya tarafından yapılan bu açıklamayla reddedildi.",
+      "url": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbae/live/eea01930-0114-11f2-a6a4-ffccd7c10ff2.jpg"
     },
     {
       "cat": "⚽ Spor",
-      "time": "25 Aralık 22:28",
-      "title": "Fenerbahçe Tarfin, finalde Galatasaray'ın rakibi oldu!",
-      "summary": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 mağlup ederek finale yükseldi. Çayırova Belediyesi Spor Kompleksi'nde oynanan maçta Fenerbahçe ilk periyodu 20-14, devreyi 47-30 ve üçüncü periyodu 63-46 önde tamamladı. Sarı-lacivertliler finalde Galatasaray Çağdaş Faktoring ile karşılaşacak. Fenerbahçe'de Lacan 17 sayıyla takımının en skorer oyuncusu oldu.",
-      "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350",
+      "time": "26 Aralık 14:48",
+      "title": "Zehra Güneş'e büyük onur! Yılın en iyi ikinci oyuncusu seçildi",
+      "summary": "A Milli Kadın Voleybol Takımı ve VakıfBank'ın orta oyuncusu Zehra Güneş, 2026'nın en iyi 10 kadın voleybolcusu listesinde 2. sırada yer aldı. 27 yaşındaki Zehra, 2026 yılında milli takımla Avrupa Şampiyonası ve Milletler Ligi'nde, VakıfBank ile de CEV Şampiyonlar Ligi, Dünya Kulüpler Şampiyonası, Sultanlar Ligi, Kupa Voley ve Şampiyonlar Kupası'nda mutlu sona ulaştı. Avrupa Şampiyonası ve CEV Şampiyonlar Ligi'nde en iyi orta oyuncu seçildi.",
+      "url": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895",
       "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ec3869a08a601f67d674e.jpg"
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fa9199a08a601f67d6a51.jpg"
     }
   ]
 }

@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-26",
-  "generated": "2026-12-26 08:45 JST",
+  "date": "2026-12-27",
+  "generated": "2026-12-27 08:44 JST",
   "questions": [
     {
-      "question": "Reuters'ın iddiasına göre Türkiye S-400 sistemlerini hangi ülkeye göndermeye başlayacak?",
+      "question": "Patlama İstanbul'un hangi ilçesinde meydana geldi?",
       "options": [
-        "Cakarta dışında bir ülke",
-        "ABD",
-        "Rusya",
-        "Endonezya"
-      ],
-      "answer": 3,
-      "explanation": "Reuters, Türkiye'nin S-400 sistemlerini önümüzdeki saatlerde Endonezya'ya göndermeye başlayacağını öne sürdü.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/dunya/s-400-ler-yilan-hikayesine-dondu-bu-kez-reuters-duyurdu-2567976"
-    },
-    {
-      "question": "Milli Savunma Bakanlığı sistemlerin mülkiyetinden çıkılması sürecinin başlatıldığını ne zaman açıkladı?",
-      "options": [
-        "26 Aralık'ta",
-        "27 Aralık'ta",
-        "25 Aralık'ta",
-        "24 Aralık'ta"
-      ],
-      "answer": 3,
-      "explanation": "Milli Savunma Bakanlığı, 24 Aralık'ta sistemlerin mülkiyetinden çıkılması sürecinin başlatıldığını açıklamıştı.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/dunya/s-400-ler-yilan-hikayesine-dondu-bu-kez-reuters-duyurdu-2567976"
-    },
-    {
-      "question": "KAAN projesine hangi kurum liderlik ediyor?",
-      "options": [
-        "TÜBİTAK BİLGEM",
-        "TUSAŞ",
-        "TÜBİTAK SAGE",
-        "TÜBİTAK MAM"
+        "Üsküdar",
+        "Pendik",
+        "Bakırköy",
+        "Şişli"
       ],
       "answer": 1,
-      "explanation": "Projeye TUSAŞ liderlik ediyor; TÜBİTAK enstitüleri farklı kritik görevler üstleniyor.",
+      "explanation": "Patlama, İstanbul Pendik'te Kavakpınar Mahallesi'ndeki bir binada meydana geldi.",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html"
+      "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html"
     },
     {
-      "question": "TÜBİTAK SAGE hangi alanda çalışıyor?",
+      "question": "Patlamada kaç kişi ağır yaralandı?",
       "options": [
-        "Uçuş kontrol bilgisayarı",
-        "Yaşam destek sistemi",
-        "Gerçek zamanlı işletim sistemi",
-        "Mühimmat entegrasyonu"
+        "3 kişi",
+        "5 kişi",
+        "1 kişi",
+        "2 kişi"
       ],
-      "answer": 3,
-      "explanation": "TÜBİTAK SAGE, GÖKDOĞAN, BOZDOĞAN, GÖKHAN ve SOM mühimmatlarının entegrasyonunda çalışıyor.",
+      "answer": 2,
+      "explanation": "Molozların arasında kalan 1 kişi ağır yaralandı ve hastaneye kaldırıldı.",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html"
+      "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html"
     },
     {
-      "question": "Mersin'deki olay hangi ilçede yaşandı?",
+      "question": "Van'da kaç bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi?",
       "options": [
-        "Akdeniz",
-        "Toroslar",
-        "Yenişehir",
-        "Çamlıyayla"
-      ],
-      "answer": 3,
-      "explanation": "Olay, Mersin'in Çamlıyayla ilçesinde Gün ailesinin evinde yaşandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
-    },
-    {
-      "question": "İlk bulgulara göre aile neyden zehirlendi?",
-      "options": [
-        "Sobadan sızan karbonmonoksit gazından",
-        "Doğal gazdan",
-        "Gıda zehirlenmesinden",
-        "İlaçtan"
-      ],
-      "answer": 0,
-      "explanation": "İlk bulgulara göre ailenin sobadan sızan karbonmonoksit gazından zehirlendiği değerlendiriliyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
-    },
-    {
-      "question": "Tahmine göre kaç ilde kar ve karla karışık yağmur bekleniyor?",
-      "options": [
-        "28 ilde",
-        "24 ilde",
-        "53 ilde",
-        "12 ilde"
-      ],
-      "answer": 3,
-      "explanation": "Tahmine göre 12 ilde kar ve karla karışık yağmur, 53 ilde yağmur bekleniyor.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/bilgi/foto/kar-ve-saganak-yagis-geliyor-meteoroloji-il-il-uyardi-12-ilde-kar-bekleniyor-3937393"
-    },
-    {
-      "question": "26 Aralık Cumartesi Sivas çevresinde ne görülebilecek?",
-      "options": [
-        "Karla karışık yağmur ve kar",
-        "Sadece yağmur",
-        "Sis",
-        "Açık hava"
-      ],
-      "answer": 0,
-      "explanation": "Sivas çevresinde karla karışık yağmur ve kar görülebilecek.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/bilgi/foto/kar-ve-saganak-yagis-geliyor-meteoroloji-il-il-uyardi-12-ilde-kar-bekleniyor-3937393"
-    },
-    {
-      "question": "Fenerbahçe Tarfin yarı finalde hangi takımı mağlup etti?",
-      "options": [
-        "Nesibe Aydın Okulları'nı",
-        "Halkbank'ı",
-        "Çayırova Belediyesi'ni",
-        "Galatasaray Çağdaş Faktoring'i"
-      ],
-      "answer": 0,
-      "explanation": "Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 mağlup ederek finale yükseldi.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350"
-    },
-    {
-      "question": "Fenerbahçe Tarfin finalde hangi takımla karşılaşacak?",
-      "options": [
-        "Halkbank",
-        "Galatasaray Çağdaş Faktoring",
-        "Nesibe Aydın Okulları",
-        "Çayırova Belediyesi"
+        "300",
+        "1308",
+        "644",
+        "1170"
       ],
       "answer": 1,
-      "explanation": "Sarı-lacivertliler finalde Galatasaray Çağdaş Faktoring ile karşılaşacak.",
+      "explanation": "İncelenen bağımsız bölümlerden 1308'inin ağır hasarlı ve yıkık olduğu belirlendi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956"
+    },
+    {
+      "question": "Depremler Van'ın hangi ilçesinde meydana geldi?",
+      "options": [
+        "Başkale",
+        "Gevaş",
+        "Erciş",
+        "Muradiye"
+      ],
+      "answer": 3,
+      "explanation": "Depremler Van'ın Muradiye ilçesinde meydana geldi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956"
+    },
+    {
+      "question": "Sarı kodlu uyarı verilen iller hangileridir?",
+      "options": [
+        "Antalya, Burdur, Isparta, Mersin ve Muğla",
+        "İzmir, Burdur, Isparta, Mersin ve Muğla",
+        "Antalya, Burdur, Denizli, Mersin ve Muğla",
+        "Antalya, Burdur, Isparta, Mersin ve Aydın"
+      ],
+      "answer": 0,
+      "explanation": "Sarı kodlu uyarı Antalya, Burdur, Isparta, Mersin ve Muğla için verildi.",
+      "source": "CNN Türk",
+      "url": "https://www.cnnturk.com/turkiye/galeri/meteorolojiden-5-il-icin-sari-kodlu-uyari-akom-istanbul-icin-tarih-verdi-yilbasina-kadar-surecek-3513976"
+    },
+    {
+      "question": "Muğla çevresinde metrekareye ne kadar yağış bekleniyor?",
+      "options": [
+        "21 ila 60 kilogram",
+        "60 ila 90 kilogram",
+        "100 ila 120 kilogram",
+        "5 ila 10 kilogram"
+      ],
+      "answer": 0,
+      "explanation": "Muğla çevresinde yağışların metrekareye 21 ila 60 kilogram arasında olması bekleniyor.",
+      "source": "CNN Türk",
+      "url": "https://www.cnnturk.com/turkiye/galeri/meteorolojiden-5-il-icin-sari-kodlu-uyari-akom-istanbul-icin-tarih-verdi-yilbasina-kadar-surecek-3513976"
+    },
+    {
+      "question": "Endonezya hangi iddiayı yalanladı?",
+      "options": [
+        "Reuters'a açıklama yaptığı iddiasını",
+        "Türkiye'den S-400 satın alacağı iddiasını",
+        "Rusya'dan S-400 alacağı iddiasını",
+        "Türkiye'ye S-400 satacağı iddiasını"
+      ],
+      "answer": 1,
+      "explanation": "Endonezya, Türkiye'den Rus yapımı S-400 hava savunma sistemlerini satın almayı planlamadığını duyurdu.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Endonezya açıklamayı hangi gün yaptı?",
+      "options": [
+        "25 Aralık Cuma",
+        "27 Aralık Pazar",
+        "26 Aralık Cumartesi",
+        "26 Aralık Pazar"
+      ],
+      "answer": 2,
+      "explanation": "Endonezya açıklamayı 26 Aralık Cumartesi günü yaptı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Zehra Güneş, yılın en iyi kadın voleybolcuları listesinde kaçıncı sırada yer aldı?",
+      "options": [
+        "2. sırada",
+        "5. sırada",
+        "1. sırada",
+        "10. sırada"
+      ],
+      "answer": 0,
+      "explanation": "Zehra Güneş, 2026'nın en iyi 10 kadın voleybolcusu listesinde 2. sırada yer aldı.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350"
+      "url": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895"
+    },
+    {
+      "question": "Zehra Güneş hangi kulübün orta oyuncusudur?",
+      "options": [
+        "Fenerbahçe",
+        "Eczacıbaşı",
+        "Galatasaray",
+        "VakıfBank"
+      ],
+      "answer": 3,
+      "explanation": "Zehra Güneş, A Milli Kadın Voleybol Takımı ve VakıfBank'ın orta oyuncusudur.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895"
     }
   ]
 }
