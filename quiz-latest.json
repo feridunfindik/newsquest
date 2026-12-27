@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-27",
-  "generated": "2026-12-27 06:17 JST",
+  "date": "2026-12-28",
+  "generated": "2026-12-28 06:15 JST",
   "questions": [
     {
-      "question": "26日にANAとJALで欠航が決まった国内線は合計何便ですか。",
+      "question": "宮崎県知事選で当選したのは誰ですか。",
       "options": [
-        "204便",
-        "104便",
-        "304便",
-        "24便"
-      ],
-      "answer": 0,
-      "explanation": "ANAとJALでは26日に国内線204便の欠航が決まりました。",
-      "source": "Aviation Wire",
-      "url": "https://news.yahoo.co.jp/articles/7bb61647acd124389dedffa56bac7661643fe582"
-    },
-    {
-      "question": "27日午後6時までの降雪量が、多い所で80センチと予想されたのはどこですか。",
-      "options": [
-        "北陸",
-        "四国",
-        "九州北部",
-        "関東甲信"
-      ],
-      "answer": 0,
-      "explanation": "降雪量は、多い所で北陸80センチと予想されています。",
-      "source": "Aviation Wire",
-      "url": "https://news.yahoo.co.jp/articles/7bb61647acd124389dedffa56bac7661643fe582"
-    },
-    {
-      "question": "吉村洋文代表は、来年秋の自民党総裁選で誰に「再選してほしい」と述べましたか。",
-      "options": [
-        "高市早苗総裁",
-        "吉村洋文代表",
-        "自民党の党員",
-        "小泉進次郎防衛相"
-      ],
-      "answer": 0,
-      "explanation": "吉村代表は高市早苗総裁に「再選してほしい」と述べました。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261226-RDJHXMDFWBJSFER6RSOKJYUIVM/?outputType=asynd"
-    },
-    {
-      "question": "吉村代表は小泉進次郎防衛相の辞任について、どう述べましたか。",
-      "options": [
-        "決めていないとした",
-        "首相に任せるとした",
-        "反対だとした",
-        "賛成だとした"
-      ],
-      "answer": 2,
-      "explanation": "吉村代表は小泉進次郎防衛相の辞任には反対だとしました。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261226-RDJHXMDFWBJSFER6RSOKJYUIVM/?outputType=asynd"
-    },
-    {
-      "question": "政府はレアアースの開発に、2027年度から5年間でいくら投じる方針ですか。",
-      "options": [
-        "3702億円",
-        "370億円",
-        "3702万円",
-        "702億円"
-      ],
-      "answer": 0,
-      "explanation": "政府は2027年度から5年間で3702億円を投じる方針です。",
-      "source": "読売新聞オンライン",
-      "url": "https://news.yahoo.co.jp/articles/3604c9615d81321ff7064ba9d8174972385269ca"
-    },
-    {
-      "question": "レアアースは、どこの沖の深海底で採掘されますか。",
-      "options": [
-        "富士山の近く",
-        "大阪府門真市",
-        "南鳥島沖",
-        "東京・墨田区"
-      ],
-      "answer": 2,
-      "explanation": "レアアースは南鳥島沖の深海底で採掘されます。",
-      "source": "読売新聞オンライン",
-      "url": "https://news.yahoo.co.jp/articles/3604c9615d81321ff7064ba9d8174972385269ca"
-    },
-    {
-      "question": "京成電鉄押上線は26日午後3時ごろ、どうなりましたか。",
-      "options": [
-        "脱線した",
-        "全線で運転を見合わせた",
-        "一部区間だけ運転を再開した",
-        "全線で運転を再開した"
+        "東国原英夫氏と河野俊嗣氏",
+        "右松隆央氏",
+        "河野俊嗣氏",
+        "東国原英夫氏"
       ],
       "answer": 3,
-      "explanation": "京成電鉄押上線は26日午後3時ごろ、全線で運転を再開しました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.yahoo.co.jp/articles/6ade63b7d99f02b54b7113a4c880d1fdf553852e"
+      "explanation": "無所属で元職の東国原英夫氏が当選しました。",
+      "source": "時事通信",
+      "url": "https://sp.m.jiji.com/article/show/3940955"
     },
     {
-      "question": "脱線した列車の乗客のうち、重軽傷を負ったのは何人ですか。",
+      "question": "東国原氏が知事になるのは、退任以来何年ぶりですか。",
       "options": [
-        "3人",
-        "50人",
-        "5人",
-        "15人"
-      ],
-      "answer": 2,
-      "explanation": "脱線した列車では乗客5人が重軽傷を負いました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.yahoo.co.jp/articles/6ade63b7d99f02b54b7113a4c880d1fdf553852e"
-    },
-    {
-      "question": "全日本選手権で初優勝したのは誰ですか。",
-      "options": [
-        "島田麻央選手",
-        "紀平梨花選手",
-        "住吉りをん選手",
-        "中井亜美選手"
-      ],
-      "answer": 3,
-      "explanation": "18歳の中井亜美選手が初優勝しました。",
-      "source": "北國新聞",
-      "url": "https://www.hokkoku.co.jp/articles/-/2334060"
-    },
-    {
-      "question": "中井亜美選手が代表に決まった世界選手権は、どこで開かれますか。",
-      "options": [
-        "東京・墨田区",
-        "フィンランドのタンペレ",
-        "大阪府門真市",
-        "南鳥島沖"
+        "2年ぶり",
+        "16年ぶり",
+        "10年ぶり",
+        "27年ぶり"
       ],
       "answer": 1,
-      "explanation": "世界選手権はフィンランドのタンペレで開かれます。",
-      "source": "北國新聞",
-      "url": "https://www.hokkoku.co.jp/articles/-/2334060"
+      "explanation": "2011年の退任以来16年ぶりで、通算2回目です。",
+      "source": "時事通信",
+      "url": "https://sp.m.jiji.com/article/show/3940955"
+    },
+    {
+      "question": "火災があったのはどこですか。",
+      "options": [
+        "北海道岩内町万代",
+        "九州北部",
+        "インド",
+        "宮崎県"
+      ],
+      "answer": 0,
+      "explanation": "北海道岩内町万代で、新聞販売所兼住宅を含む計6棟が焼けました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss"
+    },
+    {
+      "question": "焼け跡から見つかった遺体は何人ですか。",
+      "options": [
+        "5人",
+        "6人",
+        "4人",
+        "1人"
+      ],
+      "answer": 2,
+      "explanation": "焼け跡から4人が遺体で見つかりました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss"
+    },
+    {
+      "question": "三井住友FGが買収を検討している銀行はどこですか。",
+      "options": [
+        "宮崎の銀行",
+        "三井住友銀行",
+        "イエス銀行",
+        "九州の銀行"
+      ],
+      "answer": 2,
+      "explanation": "インド大手のイエス銀行を買収することを検討しています。",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/article/20261227-SNBC7V6GNBJB3HWXYOPY5PFOTE/"
+    },
+    {
+      "question": "三井住友銀行は2025年にイエス銀行の株式を何％取得しましたか。",
+      "options": [
+        "50％",
+        "24.9％",
+        "100％",
+        "10％"
+      ],
+      "answer": 1,
+      "explanation": "約3000億円を投じ、株式24.9％をすでに取得しています。",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/article/20261227-SNBC7V6GNBJB3HWXYOPY5PFOTE/"
+    },
+    {
+      "question": "大雪のおそれがあるのは、28日朝にかけてのどこですか。",
+      "options": [
+        "北海道岩内町",
+        "宮崎県",
+        "九州北部の山沿い",
+        "インド"
+      ],
+      "answer": 2,
+      "explanation": "28日朝にかけて、九州北部の山沿いで大雪となるおそれがあります。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98606"
+    },
+    {
+      "question": "気象台が注意を呼びかけているのは何への影響ですか。",
+      "options": [
+        "選挙",
+        "交通",
+        "フィギュアスケート",
+        "銀行の取引"
+      ],
+      "answer": 1,
+      "explanation": "雪が積もったり路面が凍ったりすることによる交通への影響に注意するよう呼びかけています。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98606"
+    },
+    {
+      "question": "死去したタチアナ・タラソワさんは何歳でしたか。",
+      "options": [
+        "58歳",
+        "69歳",
+        "62歳",
+        "79歳"
+      ],
+      "answer": 3,
+      "explanation": "タラソワさんは79歳でした。",
+      "source": "スポニチアネックス",
+      "url": "https://news.yahoo.co.jp/articles/98d753c9bd0cd32d3b7499ec31668768daac782b"
+    },
+    {
+      "question": "タラソワさんが指導した日本の選手は誰ですか。",
+      "options": [
+        "右松隆央氏",
+        "浅田真央さんと荒川静香さん",
+        "東国原英夫氏",
+        "河野俊嗣氏"
+      ],
+      "answer": 1,
+      "explanation": "浅田真央さんや荒川静香さんらを指導しました。",
+      "source": "スポニチアネックス",
+      "url": "https://news.yahoo.co.jp/articles/98d753c9bd0cd32d3b7499ec31668768daac782b"
     }
   ]
 }
