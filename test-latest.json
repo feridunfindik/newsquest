@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-27",
-  "generated": "2026-12-27 08:44 JST",
+  "date": "2026-12-28",
+  "generated": "2026-12-28 08:42 JST",
   "questions": [
     {
-      "question": "Patlama İstanbul'un hangi ilçesinde meydana geldi?",
+      "question": "Muradiye'de hasar tespit çalışmalarının tamamlandığını kim açıkladı?",
       "options": [
-        "Üsküdar",
-        "Pendik",
-        "Bakırköy",
-        "Şişli"
-      ],
-      "answer": 1,
-      "explanation": "Patlama, İstanbul Pendik'te Kavakpınar Mahallesi'ndeki bir binada meydana geldi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html"
-    },
-    {
-      "question": "Patlamada kaç kişi ağır yaralandı?",
-      "options": [
-        "3 kişi",
-        "5 kişi",
-        "1 kişi",
-        "2 kişi"
-      ],
-      "answer": 2,
-      "explanation": "Molozların arasında kalan 1 kişi ağır yaralandı ve hastaneye kaldırıldı.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html"
-    },
-    {
-      "question": "Van'da kaç bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi?",
-      "options": [
-        "300",
-        "1308",
-        "644",
-        "1170"
-      ],
-      "answer": 1,
-      "explanation": "İncelenen bağımsız bölümlerden 1308'inin ağır hasarlı ve yıkık olduğu belirlendi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956"
-    },
-    {
-      "question": "Depremler Van'ın hangi ilçesinde meydana geldi?",
-      "options": [
-        "Başkale",
-        "Gevaş",
-        "Erciş",
-        "Muradiye"
+        "Halil el-Hayya",
+        "İbrahim Yumaklı",
+        "Cevdet Yılmaz",
+        "Murat Kurum"
       ],
       "answer": 3,
-      "explanation": "Depremler Van'ın Muradiye ilçesinde meydana geldi.",
+      "explanation": "Açıklamayı Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum yaptı.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956"
+      "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287"
     },
     {
-      "question": "Sarı kodlu uyarı verilen iller hangileridir?",
+      "question": "İncelenen bağımsız bölümlerden kaçının yıkıldığı belirlendi?",
       "options": [
-        "Antalya, Burdur, Isparta, Mersin ve Muğla",
-        "İzmir, Burdur, Isparta, Mersin ve Muğla",
-        "Antalya, Burdur, Denizli, Mersin ve Muğla",
-        "Antalya, Burdur, Isparta, Mersin ve Aydın"
+        "48",
+        "1617",
+        "109",
+        "19 bin 403"
       ],
       "answer": 0,
-      "explanation": "Sarı kodlu uyarı Antalya, Burdur, Isparta, Mersin ve Muğla için verildi.",
-      "source": "CNN Türk",
-      "url": "https://www.cnnturk.com/turkiye/galeri/meteorolojiden-5-il-icin-sari-kodlu-uyari-akom-istanbul-icin-tarih-verdi-yilbasina-kadar-surecek-3513976"
+      "explanation": "İncelenen 19 bin 403 bağımsız bölümden 48'inin yıkıldığı belirlendi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287"
     },
     {
-      "question": "Muğla çevresinde metrekareye ne kadar yağış bekleniyor?",
+      "question": "Sarı kodlu uyarı hangi gün için verildi?",
       "options": [
-        "21 ila 60 kilogram",
-        "60 ila 90 kilogram",
-        "100 ila 120 kilogram",
-        "5 ila 10 kilogram"
-      ],
-      "answer": 0,
-      "explanation": "Muğla çevresinde yağışların metrekareye 21 ila 60 kilogram arasında olması bekleniyor.",
-      "source": "CNN Türk",
-      "url": "https://www.cnnturk.com/turkiye/galeri/meteorolojiden-5-il-icin-sari-kodlu-uyari-akom-istanbul-icin-tarih-verdi-yilbasina-kadar-surecek-3513976"
-    },
-    {
-      "question": "Endonezya hangi iddiayı yalanladı?",
-      "options": [
-        "Reuters'a açıklama yaptığı iddiasını",
-        "Türkiye'den S-400 satın alacağı iddiasını",
-        "Rusya'dan S-400 alacağı iddiasını",
-        "Türkiye'ye S-400 satacağı iddiasını"
-      ],
-      "answer": 1,
-      "explanation": "Endonezya, Türkiye'den Rus yapımı S-400 hava savunma sistemlerini satın almayı planlamadığını duyurdu.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Endonezya açıklamayı hangi gün yaptı?",
-      "options": [
-        "25 Aralık Cuma",
+        "29 Aralık Salı",
+        "1 Ocak Cuma",
         "27 Aralık Pazar",
-        "26 Aralık Cumartesi",
-        "26 Aralık Pazar"
-      ],
-      "answer": 2,
-      "explanation": "Endonezya açıklamayı 26 Aralık Cumartesi günü yaptı.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Zehra Güneş, yılın en iyi kadın voleybolcuları listesinde kaçıncı sırada yer aldı?",
-      "options": [
-        "2. sırada",
-        "5. sırada",
-        "1. sırada",
-        "10. sırada"
-      ],
-      "answer": 0,
-      "explanation": "Zehra Güneş, 2026'nın en iyi 10 kadın voleybolcusu listesinde 2. sırada yer aldı.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895"
-    },
-    {
-      "question": "Zehra Güneş hangi kulübün orta oyuncusudur?",
-      "options": [
-        "Fenerbahçe",
-        "Eczacıbaşı",
-        "Galatasaray",
-        "VakıfBank"
+        "28 Aralık Pazartesi"
       ],
       "answer": 3,
-      "explanation": "Zehra Güneş, A Milli Kadın Voleybol Takımı ve VakıfBank'ın orta oyuncusudur.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895"
+      "explanation": "Uyarı 28 Aralık Pazartesi günü için verildi.",
+      "source": "Sabah",
+      "url": "https://www.sabah.com.tr/trend/galeri/yasam/son-dakika-meteorolojiden-bircok-il-icin-sari-kodlu-uyari-kuvvetli-saganak-ve-kar-alami-verildi"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi sarı kodlu uyarı verilen illerden biridir?",
+      "options": [
+        "Ankara",
+        "İstanbul",
+        "Antalya",
+        "İzmir"
+      ],
+      "answer": 2,
+      "explanation": "Antalya, sarı kodlu uyarı verilen iller arasında yer aldı.",
+      "source": "Sabah",
+      "url": "https://www.sabah.com.tr/trend/galeri/yasam/son-dakika-meteorolojiden-bircok-il-icin-sari-kodlu-uyari-kuvvetli-saganak-ve-kar-alami-verildi"
+    },
+    {
+      "question": "Ekonomi Koordinasyon Kurulu toplantısına kim başkanlık edecek?",
+      "options": [
+        "Murat Kurum",
+        "Cevdet Yılmaz",
+        "Halil el-Hayya",
+        "Recep Tayyip Erdoğan"
+      ],
+      "answer": 1,
+      "explanation": "Toplantıya Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlık edecek.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/ekonomi/saray-da-yilin-son-ekonomi-zirvesi-gundemde-made-in-eu-duzenlemesi-var-2568485"
+    },
+    {
+      "question": "Türkiye düzenleme dışında kalırsa otomotiv ihracatında ne kadar kayıp riski bulunuyor?",
+      "options": [
+        "Yüzde 13'e varan",
+        "Yüzde 83'e varan",
+        "Yüzde 53'e varan",
+        "Yüzde 35'e varan"
+      ],
+      "answer": 2,
+      "explanation": "AB'ye otomotiv ihracatında yüzde 53'e varan kayıp riski bulunuyor.",
+      "source": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/ekonomi/saray-da-yilin-son-ekonomi-zirvesi-gundemde-made-in-eu-duzenlemesi-var-2568485"
+    },
+    {
+      "question": "BBC'ye konuşan Filistinli yetkiliye göre Türkiye kimi koruma altına aldı?",
+      "options": [
+        "Cevdet Yılmaz",
+        "Murat Kurum",
+        "Binyamin Netanyahu",
+        "Halil el-Hayya"
+      ],
+      "answer": 3,
+      "explanation": "Yetkili, Türkiye'nin Hamas lideri Halil el-Hayya'yı koruma altına aldığını iddia etti.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c6j991npv203o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Yetkilinin iddiasına göre Türkiye neyi takip ettiklerini söyledi?",
+      "options": [
+        "Suikast planına işaret eden gizli mesajları",
+        "Hava durumu uyarılarını",
+        "Ekonomi toplantısını",
+        "Basketbol finalini"
+      ],
+      "answer": 0,
+      "explanation": "Türkiye'nin suikast planına işaret eden gizli mesajları takip ettikleri öne sürüldü.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c6j991npv203o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Kadınlar Türkiye Kupası finali hangi takımlar arasında oynanıyordu?",
+      "options": [
+        "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin",
+        "Galatasaray Çağdaş Faktoring ile Beşiktaş",
+        "Anadolu Efes ile Fenerbahçe Tarfin",
+        "Beşiktaş ile Trabzonspor"
+      ],
+      "answer": 0,
+      "explanation": "Final Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasında oynanıyordu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html"
+    },
+    {
+      "question": "Ertelenen maç nasıl devam edecek?",
+      "options": [
+        "Ankara'da seyircili",
+        "İstanbul'da seyircisiz",
+        "Çayırova'da seyircili",
+        "İzmir'de seyircisiz"
+      ],
+      "answer": 1,
+      "explanation": "Maç İstanbul'da seyircisiz olarak kaldığı yerden devam edecek.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html"
     }
   ]
 }
