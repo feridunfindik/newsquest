@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28 06:15 JST",
+  "date": "2026-12-29",
+  "generated": "2026-12-29 06:17 JST",
   "questions": [
     {
-      "question": "宮崎県知事選で当選したのは誰ですか。",
+      "question": "アメリカ軍が攻撃したのは、キューバのどこにある施設ですか。",
       "options": [
-        "東国原英夫氏と河野俊嗣氏",
-        "右松隆央氏",
-        "河野俊嗣氏",
-        "東国原英夫氏"
-      ],
-      "answer": 3,
-      "explanation": "無所属で元職の東国原英夫氏が当選しました。",
-      "source": "時事通信",
-      "url": "https://sp.m.jiji.com/article/show/3940955"
-    },
-    {
-      "question": "東国原氏が知事になるのは、退任以来何年ぶりですか。",
-      "options": [
-        "2年ぶり",
-        "16年ぶり",
-        "10年ぶり",
-        "27年ぶり"
+        "キューバ南部の学校と病院",
+        "首都ハバナの港にある軍事施設と海軍造船所",
+        "首都ハバナの空港と鉄道の駅",
+        "キューバ北部の農場と工場"
       ],
       "answer": 1,
-      "explanation": "2011年の退任以来16年ぶりで、通算2回目です。",
-      "source": "時事通信",
-      "url": "https://sp.m.jiji.com/article/show/3940955"
+      "explanation": "アメリカ軍は、キューバの首都ハバナの港にある軍事施設と海軍造船所を攻撃しました。",
+      "source": "テレビ朝日",
+      "url": "https://news.tv-asahi.co.jp/news_international/articles/900207702.html"
     },
     {
-      "question": "火災があったのはどこですか。",
+      "question": "キューバの外相は、アメリカについて何を表明しましたか。",
       "options": [
-        "北海道岩内町万代",
-        "九州北部",
-        "インド",
-        "宮崎県"
+        "アメリカと新しい貿易を始めること",
+        "アメリカへ大使を送ること",
+        "アメリカとの断交",
+        "アメリカと共同で訓練すること"
+      ],
+      "answer": 2,
+      "explanation": "キューバの外相は、アメリカとの断交を表明しています。",
+      "source": "テレビ朝日",
+      "url": "https://news.tv-asahi.co.jp/news_international/articles/900207702.html"
+    },
+    {
+      "question": "関文部科学相は28日朝、誰に辞表を提出しましたか。",
+      "options": [
+        "高階恵美子氏",
+        "文部科学省の職員",
+        "高市首相",
+        "国民民主党の玉木代表"
+      ],
+      "answer": 2,
+      "explanation": "関文部科学相は28日朝、高市首相に辞表を提出しました。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/politics/3c0e7095e4f041fc91179959e0a31610"
+    },
+    {
+      "question": "関文部科学相の後任に就いたのは誰ですか。",
+      "options": [
+        "高階恵美子氏",
+        "玉木代表",
+        "関芳弘氏",
+        "高市首相"
       ],
       "answer": 0,
-      "explanation": "北海道岩内町万代で、新聞販売所兼住宅を含む計6棟が焼けました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss"
+      "explanation": "後任には高階恵美子氏が就きました。",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/politics/3c0e7095e4f041fc91179959e0a31610"
     },
     {
-      "question": "焼け跡から見つかった遺体は何人ですか。",
+      "question": "28日に死刑が執行されたのは、植松聖死刑囚を含む何人ですか。",
       "options": [
-        "5人",
-        "6人",
-        "4人",
-        "1人"
-      ],
-      "answer": 2,
-      "explanation": "焼け跡から4人が遺体で見つかりました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss"
-    },
-    {
-      "question": "三井住友FGが買収を検討している銀行はどこですか。",
-      "options": [
-        "宮崎の銀行",
-        "三井住友銀行",
-        "イエス銀行",
-        "九州の銀行"
-      ],
-      "answer": 2,
-      "explanation": "インド大手のイエス銀行を買収することを検討しています。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261227-SNBC7V6GNBJB3HWXYOPY5PFOTE/"
-    },
-    {
-      "question": "三井住友銀行は2025年にイエス銀行の株式を何％取得しましたか。",
-      "options": [
-        "50％",
-        "24.9％",
-        "100％",
-        "10％"
+        "19人",
+        "2人",
+        "26人",
+        "45人"
       ],
       "answer": 1,
-      "explanation": "約3000億円を投じ、株式24.9％をすでに取得しています。",
+      "explanation": "法務省は、植松聖死刑囚を含む2人の死刑を執行しました。",
       "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261227-SNBC7V6GNBJB3HWXYOPY5PFOTE/"
+      "url": "https://www.sankei.com/article/20261228-NNASSL57FFJ7BBIRGRY4QGYC4Q/"
     },
     {
-      "question": "大雪のおそれがあるのは、28日朝にかけてのどこですか。",
+      "question": "「津久井やまゆり園」があるのは、どの市ですか。",
       "options": [
-        "北海道岩内町",
-        "宮崎県",
-        "九州北部の山沿い",
-        "インド"
+        "神戸市",
+        "横浜市",
+        "相模原市",
+        "広島市"
       ],
       "answer": 2,
-      "explanation": "28日朝にかけて、九州北部の山沿いで大雪となるおそれがあります。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98606"
+      "explanation": "「津久井やまゆり園」は相模原市にある知的障害者施設です。",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/article/20261228-NNASSL57FFJ7BBIRGRY4QGYC4Q/"
     },
     {
-      "question": "気象台が注意を呼びかけているのは何への影響ですか。",
+      "question": "気象庁が28日に発表したのは、どんな情報ですか。",
       "options": [
-        "選挙",
-        "交通",
-        "フィギュアスケート",
-        "銀行の取引"
+        "大雪に関する早期天候情報",
+        "大雨に関する早期天候情報",
+        "台風に関する早期天候情報",
+        "猛暑に関する早期天候情報"
       ],
-      "answer": 1,
-      "explanation": "雪が積もったり路面が凍ったりすることによる交通への影響に注意するよう呼びかけています。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98606"
+      "answer": 0,
+      "explanation": "気象庁は「大雪に関する早期天候情報」を発表しました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1180367"
     },
     {
-      "question": "死去したタチアナ・タラソワさんは何歳でしたか。",
+      "question": "雪の量がかなり多くなる可能性があるのは、いつ頃からですか。",
       "options": [
-        "58歳",
-        "69歳",
-        "62歳",
-        "79歳"
+        "1月1日頃から",
+        "12月31日頃から",
+        "12月28日頃から",
+        "1月3日頃から"
       ],
       "answer": 3,
-      "explanation": "タラソワさんは79歳でした。",
-      "source": "スポニチアネックス",
-      "url": "https://news.yahoo.co.jp/articles/98d753c9bd0cd32d3b7499ec31668768daac782b"
+      "explanation": "1月3日頃から、この時期としては雪の量がかなり多くなる可能性があります。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1180367"
     },
     {
-      "question": "タラソワさんが指導した日本の選手は誰ですか。",
+      "question": "不正アクセスが確認されたサービスは、どれですか。",
       "options": [
-        "右松隆央氏",
-        "浅田真央さんと荒川静香さん",
-        "東国原英夫氏",
-        "河野俊嗣氏"
+        "イオンの旅行会社",
+        "イオンネットスーパー",
+        "イオンの銀行窓口",
+        "イオンの映画館"
       ],
       "answer": 1,
-      "explanation": "浅田真央さんや荒川静香さんらを指導しました。",
-      "source": "スポニチアネックス",
-      "url": "https://news.yahoo.co.jp/articles/98d753c9bd0cd32d3b7499ec31668768daac782b"
+      "explanation": "「イオンネットスーパー」への不正アクセスが確認されました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
+    },
+    {
+      "question": "今回の不正アクセスの対象外だとされた情報は、どれですか。",
+      "options": [
+        "買い物の注文内容",
+        "クレジットカードの情報",
+        "配達先の住所",
+        "会員の名前"
+      ],
+      "answer": 1,
+      "explanation": "クレジットカードの情報は、今回の不正アクセスの対象外だということです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
     }
   ]
 }
