@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28 08:42 JST",
+  "date": "2026-12-29",
+  "generated": "2026-12-29 08:50 JST",
   "questions": [
     {
-      "question": "Muradiye'de hasar tespit çalışmalarının tamamlandığını kim açıkladı?",
+      "question": "Türkiye Dışişleri Bakanlığı, Küba'daki sorunların nasıl çözülmesini desteklediğini bildirdi?",
       "options": [
-        "Halil el-Hayya",
-        "İbrahim Yumaklı",
-        "Cevdet Yılmaz",
-        "Murat Kurum"
+        "Askeri müdahale yoluyla",
+        "Sorunların görmezden gelinmesiyle",
+        "Ekonomik yaptırımlarla",
+        "Uluslararası hukuk temelinde ve diyalog yoluyla"
       ],
       "answer": 3,
-      "explanation": "Açıklamayı Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum yaptı.",
+      "explanation": "Bakanlık, sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesinin desteklendiğini bildirdi.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287"
+      "url": "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868"
     },
     {
-      "question": "İncelenen bağımsız bölümlerden kaçının yıkıldığı belirlendi?",
+      "question": "Türkiye'nin hangi büyükelçiliği, ülkedeki Türk vatandaşlarıyla iletişim ve koordinasyonu sürdürüyor?",
       "options": [
-        "48",
-        "1617",
-        "109",
-        "19 bin 403"
+        "Havana Büyükelçiliği",
+        "Meksiko Büyükelçiliği",
+        "Washington Büyükelçiliği",
+        "Madrid Büyükelçiliği"
       ],
       "answer": 0,
-      "explanation": "İncelenen 19 bin 403 bağımsız bölümden 48'inin yıkıldığı belirlendi.",
+      "explanation": "Türkiye'nin Havana Büyükelçiliği, ülkedeki Türk vatandaşlarıyla iletişim ve koordinasyonu sürdürüyor.",
       "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287"
+      "url": "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868"
     },
     {
-      "question": "Sarı kodlu uyarı hangi gün için verildi?",
+      "question": "Meteoroloji raporuna göre 29 Aralık Salı günü hangi illerde kar yağışının etkili olması bekleniyor?",
       "options": [
-        "29 Aralık Salı",
-        "1 Ocak Cuma",
-        "27 Aralık Pazar",
-        "28 Aralık Pazartesi"
+        "İzmir ve Muğla",
+        "Antalya ve Adana",
+        "İstanbul ve Bursa",
+        "Erzurum ve Kars"
       ],
       "answer": 3,
-      "explanation": "Uyarı 28 Aralık Pazartesi günü için verildi.",
+      "explanation": "Rapora göre Erzurum ve Kars'ın da aralarında bulunduğu bazı illerde kar yağışı etkili olacak.",
       "source": "Sabah",
-      "url": "https://www.sabah.com.tr/trend/galeri/yasam/son-dakika-meteorolojiden-bircok-il-icin-sari-kodlu-uyari-kuvvetli-saganak-ve-kar-alami-verildi"
+      "url": "https://www.sabah.com.tr/trend/galeri/yasam/meteoroloji-yeni-hava-durumu-raporunu-yayinladi-bircok-il-icin-kar-ve-karla-karisik-yagmur-uyarisi"
     },
     {
-      "question": "Aşağıdakilerden hangisi sarı kodlu uyarı verilen illerden biridir?",
+      "question": "Yağışların yer yer kuvvetli olması beklenen yerler arasında hangisi vardır?",
       "options": [
-        "Ankara",
-        "İstanbul",
-        "Antalya",
-        "İzmir"
+        "Osmaniye",
+        "İzmir",
+        "Muğla",
+        "Antalya"
       ],
-      "answer": 2,
-      "explanation": "Antalya, sarı kodlu uyarı verilen iller arasında yer aldı.",
+      "answer": 0,
+      "explanation": "Yağışların Osmaniye, Hatay kıyıları, Samsun ve Ordu'nun batı kesimlerinde yer yer kuvvetli olması bekleniyor.",
       "source": "Sabah",
-      "url": "https://www.sabah.com.tr/trend/galeri/yasam/son-dakika-meteorolojiden-bircok-il-icin-sari-kodlu-uyari-kuvvetli-saganak-ve-kar-alami-verildi"
+      "url": "https://www.sabah.com.tr/trend/galeri/yasam/meteoroloji-yeni-hava-durumu-raporunu-yayinladi-bircok-il-icin-kar-ve-karla-karisik-yagmur-uyarisi"
     },
     {
-      "question": "Ekonomi Koordinasyon Kurulu toplantısına kim başkanlık edecek?",
+      "question": "BIST 100 endeksi 28 Aralık Pazartesi gününü hangi seviyeden tamamladı?",
       "options": [
-        "Murat Kurum",
-        "Cevdet Yılmaz",
-        "Halil el-Hayya",
-        "Recep Tayyip Erdoğan"
+        "11.443,34 puan",
+        "12.043,34 puan",
+        "10.043,34 puan",
+        "11.043,34 puan"
+      ],
+      "answer": 3,
+      "explanation": "BIST 100 endeksi günü 11.043,34 puandan tamamladı.",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088"
+    },
+    {
+      "question": "Saat 18.30 itibarıyla dolar/TL hangi seviyede işlem gördü?",
+      "options": [
+        "50,65 lira",
+        "51,65 lira",
+        "52,65 lira",
+        "55,15 lira"
       ],
       "answer": 1,
-      "explanation": "Toplantıya Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlık edecek.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/ekonomi/saray-da-yilin-son-ekonomi-zirvesi-gundemde-made-in-eu-duzenlemesi-var-2568485"
+      "explanation": "Saat 18.30 itibarıyla dolar/TL 51,65 lirada işlem gördü.",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088"
     },
     {
-      "question": "Türkiye düzenleme dışında kalırsa otomotiv ihracatında ne kadar kayıp riski bulunuyor?",
+      "question": "Arda Güler, Dubai'deki törende hangi ödülün sahibi oldu?",
       "options": [
-        "Yüzde 13'e varan",
-        "Yüzde 83'e varan",
-        "Yüzde 53'e varan",
-        "Yüzde 35'e varan"
+        "Globe Soccer Awards Maradona Ödülü",
+        "Yılın kadın oyuncusu ödülü",
+        "Yılın takımı ödülü",
+        "Yılın teknik direktörü ödülü"
       ],
-      "answer": 2,
-      "explanation": "AB'ye otomotiv ihracatında yüzde 53'e varan kayıp riski bulunuyor.",
-      "source": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/ekonomi/saray-da-yilin-son-ekonomi-zirvesi-gundemde-made-in-eu-duzenlemesi-var-2568485"
+      "answer": 0,
+      "explanation": "Arda Güler, Globe Soccer Awards Maradona Ödülü'nün sahibi oldu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html"
     },
     {
-      "question": "BBC'ye konuşan Filistinli yetkiliye göre Türkiye kimi koruma altına aldı?",
+      "question": "Arda Güler'in LaLiga'da yılın golü seçilen golü yaklaşık kaç metre mesafeden atıldı?",
       "options": [
-        "Cevdet Yılmaz",
-        "Murat Kurum",
-        "Binyamin Netanyahu",
-        "Halil el-Hayya"
+        "Yaklaşık 50 metre",
+        "Yaklaşık 40 metre",
+        "Yaklaşık 90 metre",
+        "Yaklaşık 70 metre"
       ],
       "answer": 3,
-      "explanation": "Yetkili, Türkiye'nin Hamas lideri Halil el-Hayya'yı koruma altına aldığını iddia etti.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c6j991npv203o?at_medium=RSS&at_campaign=rss"
+      "explanation": "Arda Güler'in yaklaşık 70 metre mesafeden Elche'ye attığı gol yılın golü seçildi.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html"
     },
     {
-      "question": "Yetkilinin iddiasına göre Türkiye neyi takip ettiklerini söyledi?",
+      "question": "Sakarya'da sahile vuran insansız hava aracı hangi ilçede görüldü?",
       "options": [
-        "Suikast planına işaret eden gizli mesajları",
-        "Hava durumu uyarılarını",
-        "Ekonomi toplantısını",
-        "Basketbol finalini"
+        "Kocaali",
+        "Hendek",
+        "Karasu",
+        "Akyazı"
       ],
       "answer": 0,
-      "explanation": "Türkiye'nin suikast planına işaret eden gizli mesajları takip ettikleri öne sürüldü.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/c6j991npv203o?at_medium=RSS&at_campaign=rss"
+      "explanation": "İnsansız hava aracı Sakarya'nın Kocaali ilçesinde sahilde görüldü.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/dunya/sakarya-kiyilarina-vurdu-ihanin-sirri-ankarada-cozulecek-43429969"
     },
     {
-      "question": "Kadınlar Türkiye Kupası finali hangi takımlar arasında oynanıyordu?",
+      "question": "Kıyıya vuran hava aracının kanat açıklığı yaklaşık kaç metre olarak belirlendi?",
       "options": [
-        "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin",
-        "Galatasaray Çağdaş Faktoring ile Beşiktaş",
-        "Anadolu Efes ile Fenerbahçe Tarfin",
-        "Beşiktaş ile Trabzonspor"
+        "Yaklaşık 2 metre",
+        "Yaklaşık 6 metre",
+        "Yaklaşık 8 metre",
+        "Yaklaşık 4 metre"
       ],
-      "answer": 0,
-      "explanation": "Final Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasında oynanıyordu.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html"
-    },
-    {
-      "question": "Ertelenen maç nasıl devam edecek?",
-      "options": [
-        "Ankara'da seyircili",
-        "İstanbul'da seyircisiz",
-        "Çayırova'da seyircili",
-        "İzmir'de seyircisiz"
-      ],
-      "answer": 1,
-      "explanation": "Maç İstanbul'da seyircisiz olarak kaldığı yerden devam edecek.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html"
+      "answer": 3,
+      "explanation": "Hava aracının kanat açıklığının yaklaşık 4 metre olduğu belirlendi.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/dunya/sakarya-kiyilarina-vurdu-ihanin-sirri-ankarada-cozulecek-43429969"
     }
   ]
 }
