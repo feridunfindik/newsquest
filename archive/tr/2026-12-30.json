@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-30",
+  "news": {
+    "date": "2026-12-30",
+    "updated": "2026-12-30 02:43 TSİ",
+    "articles": [
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "29 Aralık 15:40",
+        "title": "Öcalan koordinatörlüğünde İmralı'da Barış ve Demokratik Toplum Koordinasyonu oluşturuldu",
+        "summary": "İktidarın \"Terörsüz Türkiye\", DEM Parti'nin ise \"Barış ve Demokratik Toplum\" olarak nitelendirdiği çözüm süreci kapsamında yeni bir yapı oluşturulduğu açıklandı. Abdullah Öcalan'ın koordinatörlüğünde kurulan bu yapının adı Barış ve Demokratik Toplum Koordinasyonu olarak duyuruldu. Açıklama, sürecin İmralı ayağında yeni bir aşamaya işaret ediyor.",
+        "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Türkçe",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4ad/live/7f2b8610-0381-11f2-bee4-d9097f1e3b0d.jpg"
+      },
+      {
+        "cat": "🌧️ Hava/Afet",
+        "time": "29 Aralık 14:23",
+        "title": "Meteorolojiden kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+        "summary": "Meteoroloji Genel Müdürlüğü, 30 Aralık'ta beklenen kuvvetli yağış ve kuvvetli kar nedeniyle 14 il için sarı kodlu uyarı yayımladı. Artvin, Batman, Diyarbakır, Giresun, Rize, Siirt, Şırnak ve Trabzon'da kuvvetli sağanak ve kar; Bingöl, Bitlis, Hakkari, Muş ve Tunceli'de kuvvetli kar; Mardin'de kuvvetli sağanak öngörülüyor. Ani sel, su baskını, yıldırım, kuvvetli rüzgar ve ulaşımda aksamalara karşı dikkatli olunması istendi.",
+        "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_2b4a40c14e9b416aca1412ab5e80c8dc.jpg"
+      },
+      {
+        "cat": "💊 Yaşam/Sağlık",
+        "time": "30 Aralık 00:13",
+        "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+        "summary": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı. Personel, KPSS sonucuna göre ÖSYM tarafından yapılacak merkezi yerleştirmeyle alınacak. Adaylar tercihlerini 7 Ocak 2027'ye kadar ÖSYM'nin internet sitesi üzerinden yapabilecek; posta yoluyla gönderilen veya elden verilen tercih listeleri geçerli olmayacak.",
+        "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1680000/saglik-bakanligi-aa-1680605.jpg"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "time": "29 Aralık 08:57",
+        "title": "Mehmet Şimşek'in enflasyon programı 4. yılında başarılı olabilir mi?",
+        "summary": "Mehmet Şimşek yönetimindeki enflasyonla mücadele programı, 2027'de dördüncü yılını dolduracak. DW Türkçe'nin haberine göre pahalılık ve yoksulluk sorunu hâlâ çözülebilmiş değil. Haber, fon krizi gölgesindeki Türkiye ekonomisini 2027'de nelerin beklediğini ve programın yeni yılda başarılı olup olamayacağını sorguluyor.",
+        "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf",
+        "source": "DW Türkçe"
+      },
+      {
+        "cat": "🚨 Gündem",
+        "time": "30 Aralık 00:39",
+        "title": "1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
+        "summary": "1 Ocak 2027 günü bazı toplu taşıma hizmetlerinin ücretsiz olmasına dair Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. Karara göre Başkentray, Marmaray, İZBAN, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı yeni yılın ilk gününde ücretsiz hizmet verecek.",
+        "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3428a7df0e14785d7fd2b7.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-30",
+    "generated": "2026-12-30 08:44 JST",
+    "questions": [
+      {
+        "question": "Yeni oluşturulan yapının koordinatörü kimdir?",
+        "options": [
+          "Abdullah Öcalan",
+          "Recep Tayyip Erdoğan",
+          "Devlet Bahçeli",
+          "Mehmet Şimşek"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre Barış ve Demokratik Toplum Koordinasyonu, Abdullah Öcalan'ın koordinatörlüğünde kuruldu.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "DEM Parti süreci hangi adla nitelendiriyor?",
+        "options": [
+          "Demokratik Açılım",
+          "Barış ve Demokratik Toplum",
+          "Yeni Türkiye",
+          "Terörsüz Türkiye"
+        ],
+        "answer": 1,
+        "explanation": "Özette DEM Parti'nin süreci \"Barış ve Demokratik Toplum\" olarak nitelendirdiği belirtiliyor.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Sarı kodlu uyarı kaç il için yayımlandı?",
+        "options": [
+          "16 il",
+          "12 il",
+          "14 il",
+          "10 il"
+        ],
+        "answer": 2,
+        "explanation": "Meteoroloji Genel Müdürlüğü 14 il için sarı kodlu uyarı yayımladı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
+      },
+      {
+        "question": "Hangi ilde yalnızca kuvvetli sağanak öngörülüyor?",
+        "options": [
+          "Mardin",
+          "Hakkari",
+          "Muş",
+          "Bitlis"
+        ],
+        "answer": 0,
+        "explanation": "Özete göre Mardin'de kuvvetli sağanak öngörülüyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
+      },
+      {
+        "question": "Sağlık Bakanlığı kaç sözleşmeli personel alacak?",
+        "options": [
+          "29 bin 16",
+          "29 bin 61",
+          "39 bin 61",
+          "19 bin 61"
+        ],
+        "answer": 1,
+        "explanation": "İlanda 29 bin 61 sözleşmeli personel alınacağı belirtiliyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
+      },
+      {
+        "question": "Adaylar tercihlerini en geç hangi tarihe kadar yapabilecek?",
+        "options": [
+          "7 Şubat 2027",
+          "1 Ocak 2027",
+          "17 Ocak 2027",
+          "7 Ocak 2027"
+        ],
+        "answer": 3,
+        "explanation": "Adaylar tercihlerini 7 Ocak 2027'ye kadar ÖSYM'nin internet sitesi üzerinden yapabilecek.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
+      },
+      {
+        "question": "Enflasyonla mücadele programı kimin yönetiminde yürütülüyor?",
+        "options": [
+          "Abdullah Öcalan",
+          "Mehmet Şimşek",
+          "Devlet Bahçeli",
+          "Recep Tayyip Erdoğan"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre program Mehmet Şimşek yönetiminde yürütülüyor.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Program hangi yıl dördüncü yılını dolduracak?",
+        "options": [
+          "2028",
+          "2026",
+          "2027",
+          "2025"
+        ],
+        "answer": 2,
+        "explanation": "Program 2027'de dördüncü yılını dolduracak.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Ücretsiz taşıma hangi gün geçerli olacak?",
+        "options": [
+          "1 Ocak 2027",
+          "31 Aralık 2026",
+          "30 Aralık 2026",
+          "7 Ocak 2027"
+        ],
+        "answer": 0,
+        "explanation": "Karar, 1 Ocak 2027 günü bazı toplu taşıma hizmetlerinin ücretsiz olmasını öngörüyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282"
+      },
+      {
+        "question": "Aşağıdakilerden hangisi ücretsiz hizmet verecek hatlardan biridir?",
+        "options": [
+          "Ankara Metrosu",
+          "Marmaray",
+          "Antalya Tramvayı",
+          "İzmir Tramvayı"
+        ],
+        "answer": 1,
+        "explanation": "Özette Marmaray'ın ücretsiz hizmet verecek hatlar arasında olduğu belirtiliyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282"
+      }
+    ]
+  }
+}

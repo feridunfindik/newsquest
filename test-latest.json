@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-29",
-  "generated": "2026-12-29 08:50 JST",
+  "date": "2026-12-30",
+  "generated": "2026-12-30 08:44 JST",
   "questions": [
     {
-      "question": "Türkiye Dışişleri Bakanlığı, Küba'daki sorunların nasıl çözülmesini desteklediğini bildirdi?",
+      "question": "Yeni oluşturulan yapının koordinatörü kimdir?",
       "options": [
-        "Askeri müdahale yoluyla",
-        "Sorunların görmezden gelinmesiyle",
-        "Ekonomik yaptırımlarla",
-        "Uluslararası hukuk temelinde ve diyalog yoluyla"
-      ],
-      "answer": 3,
-      "explanation": "Bakanlık, sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesinin desteklendiğini bildirdi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868"
-    },
-    {
-      "question": "Türkiye'nin hangi büyükelçiliği, ülkedeki Türk vatandaşlarıyla iletişim ve koordinasyonu sürdürüyor?",
-      "options": [
-        "Havana Büyükelçiliği",
-        "Meksiko Büyükelçiliği",
-        "Washington Büyükelçiliği",
-        "Madrid Büyükelçiliği"
+        "Abdullah Öcalan",
+        "Recep Tayyip Erdoğan",
+        "Devlet Bahçeli",
+        "Mehmet Şimşek"
       ],
       "answer": 0,
-      "explanation": "Türkiye'nin Havana Büyükelçiliği, ülkedeki Türk vatandaşlarıyla iletişim ve koordinasyonu sürdürüyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868"
+      "explanation": "Özete göre Barış ve Demokratik Toplum Koordinasyonu, Abdullah Öcalan'ın koordinatörlüğünde kuruldu.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Meteoroloji raporuna göre 29 Aralık Salı günü hangi illerde kar yağışının etkili olması bekleniyor?",
+      "question": "DEM Parti süreci hangi adla nitelendiriyor?",
       "options": [
-        "İzmir ve Muğla",
-        "Antalya ve Adana",
-        "İstanbul ve Bursa",
-        "Erzurum ve Kars"
-      ],
-      "answer": 3,
-      "explanation": "Rapora göre Erzurum ve Kars'ın da aralarında bulunduğu bazı illerde kar yağışı etkili olacak.",
-      "source": "Sabah",
-      "url": "https://www.sabah.com.tr/trend/galeri/yasam/meteoroloji-yeni-hava-durumu-raporunu-yayinladi-bircok-il-icin-kar-ve-karla-karisik-yagmur-uyarisi"
-    },
-    {
-      "question": "Yağışların yer yer kuvvetli olması beklenen yerler arasında hangisi vardır?",
-      "options": [
-        "Osmaniye",
-        "İzmir",
-        "Muğla",
-        "Antalya"
-      ],
-      "answer": 0,
-      "explanation": "Yağışların Osmaniye, Hatay kıyıları, Samsun ve Ordu'nun batı kesimlerinde yer yer kuvvetli olması bekleniyor.",
-      "source": "Sabah",
-      "url": "https://www.sabah.com.tr/trend/galeri/yasam/meteoroloji-yeni-hava-durumu-raporunu-yayinladi-bircok-il-icin-kar-ve-karla-karisik-yagmur-uyarisi"
-    },
-    {
-      "question": "BIST 100 endeksi 28 Aralık Pazartesi gününü hangi seviyeden tamamladı?",
-      "options": [
-        "11.443,34 puan",
-        "12.043,34 puan",
-        "10.043,34 puan",
-        "11.043,34 puan"
-      ],
-      "answer": 3,
-      "explanation": "BIST 100 endeksi günü 11.043,34 puandan tamamladı.",
-      "source": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088"
-    },
-    {
-      "question": "Saat 18.30 itibarıyla dolar/TL hangi seviyede işlem gördü?",
-      "options": [
-        "50,65 lira",
-        "51,65 lira",
-        "52,65 lira",
-        "55,15 lira"
+        "Demokratik Açılım",
+        "Barış ve Demokratik Toplum",
+        "Yeni Türkiye",
+        "Terörsüz Türkiye"
       ],
       "answer": 1,
-      "explanation": "Saat 18.30 itibarıyla dolar/TL 51,65 lirada işlem gördü.",
-      "source": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088"
+      "explanation": "Özette DEM Parti'nin süreci \"Barış ve Demokratik Toplum\" olarak nitelendirdiği belirtiliyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Arda Güler, Dubai'deki törende hangi ödülün sahibi oldu?",
+      "question": "Sarı kodlu uyarı kaç il için yayımlandı?",
       "options": [
-        "Globe Soccer Awards Maradona Ödülü",
-        "Yılın kadın oyuncusu ödülü",
-        "Yılın takımı ödülü",
-        "Yılın teknik direktörü ödülü"
+        "16 il",
+        "12 il",
+        "14 il",
+        "10 il"
+      ],
+      "answer": 2,
+      "explanation": "Meteoroloji Genel Müdürlüğü 14 il için sarı kodlu uyarı yayımladı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
+    },
+    {
+      "question": "Hangi ilde yalnızca kuvvetli sağanak öngörülüyor?",
+      "options": [
+        "Mardin",
+        "Hakkari",
+        "Muş",
+        "Bitlis"
       ],
       "answer": 0,
-      "explanation": "Arda Güler, Globe Soccer Awards Maradona Ödülü'nün sahibi oldu.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html"
+      "explanation": "Özete göre Mardin'de kuvvetli sağanak öngörülüyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
     },
     {
-      "question": "Arda Güler'in LaLiga'da yılın golü seçilen golü yaklaşık kaç metre mesafeden atıldı?",
+      "question": "Sağlık Bakanlığı kaç sözleşmeli personel alacak?",
       "options": [
-        "Yaklaşık 50 metre",
-        "Yaklaşık 40 metre",
-        "Yaklaşık 90 metre",
-        "Yaklaşık 70 metre"
+        "29 bin 16",
+        "29 bin 61",
+        "39 bin 61",
+        "19 bin 61"
+      ],
+      "answer": 1,
+      "explanation": "İlanda 29 bin 61 sözleşmeli personel alınacağı belirtiliyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
+    },
+    {
+      "question": "Adaylar tercihlerini en geç hangi tarihe kadar yapabilecek?",
+      "options": [
+        "7 Şubat 2027",
+        "1 Ocak 2027",
+        "17 Ocak 2027",
+        "7 Ocak 2027"
       ],
       "answer": 3,
-      "explanation": "Arda Güler'in yaklaşık 70 metre mesafeden Elche'ye attığı gol yılın golü seçildi.",
+      "explanation": "Adaylar tercihlerini 7 Ocak 2027'ye kadar ÖSYM'nin internet sitesi üzerinden yapabilecek.",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html"
+      "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
     },
     {
-      "question": "Sakarya'da sahile vuran insansız hava aracı hangi ilçede görüldü?",
+      "question": "Enflasyonla mücadele programı kimin yönetiminde yürütülüyor?",
       "options": [
-        "Kocaali",
-        "Hendek",
-        "Karasu",
-        "Akyazı"
+        "Abdullah Öcalan",
+        "Mehmet Şimşek",
+        "Devlet Bahçeli",
+        "Recep Tayyip Erdoğan"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre program Mehmet Şimşek yönetiminde yürütülüyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Program hangi yıl dördüncü yılını dolduracak?",
+      "options": [
+        "2028",
+        "2026",
+        "2027",
+        "2025"
+      ],
+      "answer": 2,
+      "explanation": "Program 2027'de dördüncü yılını dolduracak.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Ücretsiz taşıma hangi gün geçerli olacak?",
+      "options": [
+        "1 Ocak 2027",
+        "31 Aralık 2026",
+        "30 Aralık 2026",
+        "7 Ocak 2027"
       ],
       "answer": 0,
-      "explanation": "İnsansız hava aracı Sakarya'nın Kocaali ilçesinde sahilde görüldü.",
+      "explanation": "Karar, 1 Ocak 2027 günü bazı toplu taşıma hizmetlerinin ücretsiz olmasını öngörüyor.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/dunya/sakarya-kiyilarina-vurdu-ihanin-sirri-ankarada-cozulecek-43429969"
+      "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282"
     },
     {
-      "question": "Kıyıya vuran hava aracının kanat açıklığı yaklaşık kaç metre olarak belirlendi?",
+      "question": "Aşağıdakilerden hangisi ücretsiz hizmet verecek hatlardan biridir?",
       "options": [
-        "Yaklaşık 2 metre",
-        "Yaklaşık 6 metre",
-        "Yaklaşık 8 metre",
-        "Yaklaşık 4 metre"
+        "Ankara Metrosu",
+        "Marmaray",
+        "Antalya Tramvayı",
+        "İzmir Tramvayı"
       ],
-      "answer": 3,
-      "explanation": "Hava aracının kanat açıklığının yaklaşık 4 metre olduğu belirlendi.",
+      "answer": 1,
+      "explanation": "Özette Marmaray'ın ücretsiz hizmet verecek hatlar arasında olduğu belirtiliyor.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/dunya/sakarya-kiyilarina-vurdu-ihanin-sirri-ankarada-cozulecek-43429969"
+      "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282"
     }
   ]
 }

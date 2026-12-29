@@ -1,51 +1,50 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026-12-29 02:46 TSİ",
+  "date": "2026-12-30",
+  "updated": "2026-12-30 02:43 TSİ",
   "articles": [
     {
-      "cat": "🌍 Dünya",
-      "time": "28 Aralık 19:38",
-      "title": "Türkiye'den Küba'daki gelişmelere ilişkin diyalog ve hukuk vurgusu",
-      "summary": "ABD Başkanı Donald Trump, Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak amacıyla ülkeye askeri saldırı düzenlediklerini duyurdu. Türkiye Dışişleri Bakanlığı, gelişmelerin yakından takip edildiğini ve sorunların uluslararası hukuk temelinde, diyalog yoluyla çözülmesinin desteklendiğini bildirdi. Türkiye'nin Havana Büyükelçiliği, ülkedeki Türk vatandaşlarıyla iletişim ve koordinasyonu sürdürüyor.",
-      "url": "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_0f099921b985c14abd4d5226c2401aad.jpg"
+      "cat": "🏛️ Siyaset",
+      "time": "29 Aralık 15:40",
+      "title": "Öcalan koordinatörlüğünde İmralı'da Barış ve Demokratik Toplum Koordinasyonu oluşturuldu",
+      "summary": "İktidarın \"Terörsüz Türkiye\", DEM Parti'nin ise \"Barış ve Demokratik Toplum\" olarak nitelendirdiği çözüm süreci kapsamında yeni bir yapı oluşturulduğu açıklandı. Abdullah Öcalan'ın koordinatörlüğünde kurulan bu yapının adı Barış ve Demokratik Toplum Koordinasyonu olarak duyuruldu. Açıklama, sürecin İmralı ayağında yeni bir aşamaya işaret ediyor.",
+      "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4ad/live/7f2b8610-0381-11f2-bee4-d9097f1e3b0d.jpg"
     },
     {
       "cat": "🌧️ Hava/Afet",
-      "time": "28 Aralık 19:19",
-      "title": "Meteoroloji yeni hava durumu raporunu yayınladı: Birçok il için kar ve karla karışık yağmur uyarısı!",
-      "summary": "Meteoroloji Genel Müdürlüğü'nün raporuna göre 29 Aralık Salı günü Erzurum ve Kars'ın da aralarında bulunduğu bazı illerde kar yağışı etkili olacak. Hakkari, Erzincan ve Sivas için de kar uyarısı yapıldı. Yağışların Osmaniye, Hatay kıyıları, Samsun ve Ordu'nun batı kesimlerinde yer yer kuvvetli olması beklenirken sıcaklıkların ülke genelinde azalarak mevsim normalleri civarında seyredeceği tahmin ediliyor.",
-      "url": "https://www.sabah.com.tr/trend/galeri/yasam/meteoroloji-yeni-hava-durumu-raporunu-yayinladi-bircok-il-icin-kar-ve-karla-karisik-yagmur-uyarisi",
-      "source": "Sabah",
-      "img": "https://iasbh.tmgrup.com.tr/af710f/1200/675/0/3/800/453?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/28/meteoroloji-yeni-hava-durumu-raporunu-yayinladi-22-il-icin-kar-ve-karla-karisik-yagmur-uyarisi-1798473902530.jpeg"
+      "time": "29 Aralık 14:23",
+      "title": "Meteorolojiden kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+      "summary": "Meteoroloji Genel Müdürlüğü, 30 Aralık'ta beklenen kuvvetli yağış ve kuvvetli kar nedeniyle 14 il için sarı kodlu uyarı yayımladı. Artvin, Batman, Diyarbakır, Giresun, Rize, Siirt, Şırnak ve Trabzon'da kuvvetli sağanak ve kar; Bingöl, Bitlis, Hakkari, Muş ve Tunceli'de kuvvetli kar; Mardin'de kuvvetli sağanak öngörülüyor. Ani sel, su baskını, yıldırım, kuvvetli rüzgar ve ulaşımda aksamalara karşı dikkatli olunması istendi.",
+      "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_2b4a40c14e9b416aca1412ab5e80c8dc.jpg"
+    },
+    {
+      "cat": "💊 Yaşam/Sağlık",
+      "time": "30 Aralık 00:13",
+      "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+      "summary": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı. Personel, KPSS sonucuna göre ÖSYM tarafından yapılacak merkezi yerleştirmeyle alınacak. Adaylar tercihlerini 7 Ocak 2027'ye kadar ÖSYM'nin internet sitesi üzerinden yapabilecek; posta yoluyla gönderilen veya elden verilen tercih listeleri geçerli olmayacak.",
+      "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
+      "source": "TRT Haber",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1680000/saglik-bakanligi-aa-1680605.jpg"
     },
     {
       "cat": "💹 Ekonomi",
-      "time": "28 Aralık 18:30",
-      "title": "Piyasa özeti: 28 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
-      "summary": "BIST 100 endeksi 28 Aralık Pazartesi gününü yüzde 0,27 düşüşle 11.043,34 puandan tamamladı. Saat 18.30 itibarıyla dolar/TL yüzde 0,05 artışla 51,65 lirada, euro/TL yüzde 0,24 düşüşle 55,15 lirada işlem gördü. Kapalıçarşı'da gram altın yüzde 1,10 düşüşle 5.969,48 liraya gerilerken ons altın 3.589 dolardan işlem gördü.",
-      "url": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088",
-      "source": "Bloomberg HT",
-      "img": "https://im.haberturk.com/cdn/dummy/bht-haber-default-image.png"
-    },
-    {
-      "cat": "⚽ Spor",
-      "time": "28 Aralık 23:26",
-      "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
-      "summary": "Real Madrid'de forma giyen 21 yaşındaki milli futbolcu Arda Güler, Dubai'de düzenlenen 2026 Küresel Futbol Ödülleri'nde Globe Soccer Awards Maradona Ödülü'nün sahibi oldu. Arda Güler'in yaklaşık 70 metre mesafeden Elche'ye attığı gol de LaLiga'da yılın golü seçildi. Böylece genç futbolcu törenden 2 ödülle ayrıldı.",
-      "url": "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html",
-      "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/arda-guler-trt-spor-2513574.jpg"
+      "time": "29 Aralık 08:57",
+      "title": "Mehmet Şimşek'in enflasyon programı 4. yılında başarılı olabilir mi?",
+      "summary": "Mehmet Şimşek yönetimindeki enflasyonla mücadele programı, 2027'de dördüncü yılını dolduracak. DW Türkçe'nin haberine göre pahalılık ve yoksulluk sorunu hâlâ çözülebilmiş değil. Haber, fon krizi gölgesindeki Türkiye ekonomisini 2027'de nelerin beklediğini ve programın yeni yılda başarılı olup olamayacağını sorguluyor.",
+      "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf",
+      "source": "DW Türkçe"
     },
     {
       "cat": "🚨 Gündem",
-      "time": "28 Aralık 19:16",
-      "title": "Sakarya kıyılarına vurdu! İHA'nın sırrı Ankara'da çözülecek",
-      "summary": "Sakarya'nın Kocaali ilçesinde sahilde insansız hava aracı gören vatandaşlar durumu yetkililere bildirdi. Bölgeye sevk edilen Sahil Güvenlik ekipleri, kıyıya vuran ve büyük ölçüde yapısal bütünlüğünü koruyan hava aracının kanat açıklığının yaklaşık 4 metre olduğunu belirledi. İHA, detaylı inceleme yapılmak üzere Ankara'ya gönderildi; nereden geldiği incelemeler sonrasında netlik kazanacak.",
-      "url": "https://www.hurriyet.com.tr/dunya/sakarya-kiyilarina-vurdu-ihanin-sirri-ankarada-cozulecek-43429969",
+      "time": "30 Aralık 00:39",
+      "title": "1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
+      "summary": "1 Ocak 2027 günü bazı toplu taşıma hizmetlerinin ücretsiz olmasına dair Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. Karara göre Başkentray, Marmaray, İZBAN, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı yeni yılın ilk gününde ücretsiz hizmet verecek.",
+      "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282",
       "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b328b629a08a601f67d7592.jpg"
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3428a7df0e14785d7fd2b7.jpg"
     }
   ]
 }
