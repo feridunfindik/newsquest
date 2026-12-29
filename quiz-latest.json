@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-29",
-  "generated": "2026-12-29 06:17 JST",
+  "date": "2026-12-30",
+  "generated": "2026-12-30 06:13 JST",
   "questions": [
     {
-      "question": "アメリカ軍が攻撃したのは、キューバのどこにある施設ですか。",
+      "question": "キューバに滞在している日本人のうち、無事が確認されたのは約何人ですか。",
       "options": [
-        "キューバ南部の学校と病院",
-        "首都ハバナの港にある軍事施設と海軍造船所",
-        "首都ハバナの空港と鉄道の駅",
-        "キューバ北部の農場と工場"
+        "約30人",
+        "約40人",
+        "約60人",
+        "約80人"
       ],
       "answer": 1,
-      "explanation": "アメリカ軍は、キューバの首都ハバナの港にある軍事施設と海軍造船所を攻撃しました。",
-      "source": "テレビ朝日",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/900207702.html"
+      "explanation": "高市早苗首相は、キューバに滞在している日本人約40人全員の無事を確認したと明らかにしました。",
+      "source": "nippon.com",
+      "url": "https://www.nippon.com/ja/articles/-/59648"
     },
     {
-      "question": "キューバの外相は、アメリカについて何を表明しましたか。",
+      "question": "外務省はキューバ全土の危険情報を何に引き上げましたか。",
       "options": [
-        "アメリカと新しい貿易を始めること",
-        "アメリカへ大使を送ること",
-        "アメリカとの断交",
-        "アメリカと共同で訓練すること"
-      ],
-      "answer": 2,
-      "explanation": "キューバの外相は、アメリカとの断交を表明しています。",
-      "source": "テレビ朝日",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/900207702.html"
-    },
-    {
-      "question": "関文部科学相は28日朝、誰に辞表を提出しましたか。",
-      "options": [
-        "高階恵美子氏",
-        "文部科学省の職員",
-        "高市首相",
-        "国民民主党の玉木代表"
-      ],
-      "answer": 2,
-      "explanation": "関文部科学相は28日朝、高市首相に辞表を提出しました。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/politics/3c0e7095e4f041fc91179959e0a31610"
-    },
-    {
-      "question": "関文部科学相の後任に就いたのは誰ですか。",
-      "options": [
-        "高階恵美子氏",
-        "玉木代表",
-        "関芳弘氏",
-        "高市首相"
+        "渡航中止勧告のレベル3",
+        "退避勧告のレベル4",
+        "十分注意のレベル1",
+        "不要不急の渡航中止のレベル2"
       ],
       "answer": 0,
-      "explanation": "後任には高階恵美子氏が就きました。",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/politics/3c0e7095e4f041fc91179959e0a31610"
+      "explanation": "外務省はキューバ全土の危険情報を、渡航中止勧告のレベル3に引き上げました。",
+      "source": "nippon.com",
+      "url": "https://www.nippon.com/ja/articles/-/59648"
     },
     {
-      "question": "28日に死刑が執行されたのは、植松聖死刑囚を含む何人ですか。",
+      "question": "元日から強まるのは、どのような気圧配置ですか。",
       "options": [
-        "19人",
-        "2人",
-        "26人",
-        "45人"
+        "秋型の気圧配置",
+        "夏型の気圧配置",
+        "冬型の気圧配置",
+        "梅雨型の気圧配置"
+      ],
+      "answer": 2,
+      "explanation": "1月1日の元日からは冬型の気圧配置が強まる見込みです。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/29/41821.html"
+    },
+    {
+      "question": "元日に日本海側を中心に強まる恐れがあるのは何ですか。",
+      "options": [
+        "黄砂",
+        "雪",
+        "猛暑",
+        "台風"
       ],
       "answer": 1,
-      "explanation": "法務省は、植松聖死刑囚を含む2人の死刑を執行しました。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261228-NNASSL57FFJ7BBIRGRY4QGYC4Q/"
+      "explanation": "日本海側を中心に雪も強まり、交通機関に影響が出る可能性があります。",
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/29/41821.html"
     },
     {
-      "question": "「津久井やまゆり園」があるのは、どの市ですか。",
+      "question": "ワタミのTOBの買い付け総額は約いくらですか。",
       "options": [
-        "神戸市",
-        "横浜市",
-        "相模原市",
-        "広島市"
-      ],
-      "answer": 2,
-      "explanation": "「津久井やまゆり園」は相模原市にある知的障害者施設です。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261228-NNASSL57FFJ7BBIRGRY4QGYC4Q/"
-    },
-    {
-      "question": "気象庁が28日に発表したのは、どんな情報ですか。",
-      "options": [
-        "大雪に関する早期天候情報",
-        "大雨に関する早期天候情報",
-        "台風に関する早期天候情報",
-        "猛暑に関する早期天候情報"
-      ],
-      "answer": 0,
-      "explanation": "気象庁は「大雪に関する早期天候情報」を発表しました。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1180367"
-    },
-    {
-      "question": "雪の量がかなり多くなる可能性があるのは、いつ頃からですか。",
-      "options": [
-        "1月1日頃から",
-        "12月31日頃から",
-        "12月28日頃から",
-        "1月3日頃から"
+        "約438億円",
+        "約138億円",
+        "約338億円",
+        "約238億円"
       ],
       "answer": 3,
-      "explanation": "1月3日頃から、この時期としては雪の量がかなり多くなる可能性があります。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1180367"
+      "explanation": "ワタミのTOBの買い付け総額は約238億円です。",
+      "source": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026122900723"
     },
     {
-      "question": "不正アクセスが確認されたサービスは、どれですか。",
+      "question": "今後、ワタミ株はどうなる予定ですか。",
       "options": [
-        "イオンの旅行会社",
-        "イオンネットスーパー",
-        "イオンの銀行窓口",
-        "イオンの映画館"
+        "新規上場する",
+        "上場廃止となる",
+        "外国市場に移る",
+        "無料になる"
       ],
       "answer": 1,
-      "explanation": "「イオンネットスーパー」への不正アクセスが確認されました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
+      "explanation": "残る株式の取得手続きを進め、ワタミ株は上場廃止となる予定です。",
+      "source": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026122900723"
     },
     {
-      "question": "今回の不正アクセスの対象外だとされた情報は、どれですか。",
+      "question": "小学館で漏えいした可能性がある個人情報はおよそ何人分ですか。",
       "options": [
-        "買い物の注文内容",
-        "クレジットカードの情報",
-        "配達先の住所",
-        "会員の名前"
+        "およそ128万人分",
+        "およそ228万人分",
+        "およそ328万人分",
+        "およそ28万人分"
       ],
       "answer": 1,
-      "explanation": "クレジットカードの情報は、今回の不正アクセスの対象外だということです。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
+      "explanation": "顧客の個人情報およそ228万人分が漏えいした可能性があります。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3190103"
+    },
+    {
+      "question": "小学館の不正アクセスで、含まれていないとされた情報は何ですか。",
+      "options": [
+        "管理者情報",
+        "クレジットカード情報",
+        "システムの情報",
+        "顧客の個人情報"
+      ],
+      "answer": 1,
+      "explanation": "クレジットカード情報は含まれておらず、二次被害も確認されていません。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3190103"
+    },
+    {
+      "question": "来年1月から3月までに値上げが予定されている食品は何品目ですか。",
+      "options": [
+        "1445品目",
+        "3445品目",
+        "4445品目",
+        "5445品目"
+      ],
+      "answer": 2,
+      "explanation": "来年1月から3月までに値上げが予定されている食品は4445品目です。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183"
+    },
+    {
+      "question": "値上げ予定の食品の品目数は、ことしの同じ時期と比べておよそ何倍ですか。",
+      "options": [
+        "およそ4倍",
+        "およそ3倍",
+        "およそ5倍",
+        "およそ2倍"
+      ],
+      "answer": 1,
+      "explanation": "ことしの同じ時期に比べておよそ3倍に上ります。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183"
     }
   ]
 }
