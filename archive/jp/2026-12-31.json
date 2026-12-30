@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-31",
+  "news": {
+    "date": "2026-12-31",
+    "updated": "2026-12-31 06:13 JST",
+    "articles": [
+      {
+        "cat": "🌦️ 天気・防災",
+        "time": "12月30日 19:10",
+        "title": "元日から強い冬型の気圧配置　日本海側では「警報級の大雪」のおそれ",
+        "summary": "気象庁によると、1月1日から日本付近は強い冬型の気圧配置となり、北日本から西日本では大荒れや大しけとなる所がある見込みです。日本海側を中心に警報級の大雪となるおそれがあり、1日午後6時から2日午後6時までの降雪量は、多い所で東北・関東甲信・北陸で70センチと予想されています。交通障害に注意・警戒が必要です。",
+        "url": "https://www.fnn.jp/articles/-/1181062",
+        "source": "FNNプライムオンライン",
+        "img": "https://fnn.ismcdn.jp/mwimgs/d/c/1200/img_dcde28f75080f389211fc4ec82d13c78337826.jpg"
+      },
+      {
+        "cat": "💹 経済",
+        "time": "12月30日 17:52",
+        "title": "「多くの方々にも恩恵が及ぶ」高市総理が経済政策の効果強調　今年の株式市場締めくくる「大納会」セレモニーに出席",
+        "summary": "高市総理は30日午後、東京証券取引所で今年の株式市場を締めくくる「大納会」のセレモニーに出席しました。日経平均株価は、去年10月の自民党総裁選前日の4万5769円から、今年の取引最終日には6万1060円になったと触れ、企業収益や株式市況の好調さが税収を通じて多くの人に恩恵を及ぼすと強調しました。",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3190792",
+        "source": "TBS NEWS DIG",
+        "img": "https://newsdig.ismcdn.jp/mwimgs/5/9/1200w/img_59fa89dd95d662a06cd9697b7daf8ade279249.jpg"
+      },
+      {
+        "cat": "🎬 エンタメ",
+        "time": "12月30日 22:03",
+        "title": "ミセスが史上初の4連覇　日本レコード大賞",
+        "summary": "第68回日本レコード大賞は30日、3人組ロックバンドMrs. GREEN APPLEの「Brand New」に決まりました。2023年から4年連続の大賞受賞で、史上初の快挙です。最優秀新人賞は男性コーラスグループのモナキが受賞しました。ミセスは大みそかのNHK紅白歌合戦で、昨年に続き大トリを務めることも決まっています。",
+        "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc",
+        "source": "時事通信",
+        "img": "https://www.jiji.com/news2/kiji_photos/202612/20261230at54S_o.jpg"
+      },
+      {
+        "cat": "🛡️ テクノロジー",
+        "time": "12月30日 7:29",
+        "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+        "summary": "米Googleは、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表しました。攻撃は12月24日から25日にかけて起き、攻撃者は従業員の認証情報に関わる弱点を使って独立したクラウドテスト環境に侵入しました。顧客データへの不正アクセスや一般ユーザーへの直接的な影響は確認されていません。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+        "source": "ITmedia NEWS",
+        "img": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004477/10016216/2048"
+      },
+      {
+        "cat": "🚨 社会・事故",
+        "time": "12月31日 5:02",
+        "title": "4歳の女児含む3人が死亡、新潟市で車3台が絡む事故　現場はカーブ",
+        "summary": "新潟市秋葉区六郷の県道で30日午後9時10分ごろ、乗用車1台と軽乗用車2台の計3台が絡む事故がありました。同じ軽乗用車に乗っていた4歳の女児と73歳の男性、67歳の女性の3人が死亡しました。軽乗用車には親族とみられる4人が乗っており、残る男性1人は意識があるということです。現場は片側1車線のカーブでした。",
+        "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss",
+        "source": "朝日新聞",
+        "img": "https://imgopt.asahi.com/ogp/AS20261231000304_comm.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2026-12-31",
+    "generated": "2026-12-31 06:14 JST",
+    "questions": [
+      {
+        "question": "1月1日から日本付近は、どのような気圧配置になる見込みですか。",
+        "options": [
+          "台風が近づく配置",
+          "梅雨前線が停滞する配置",
+          "夏型の気圧配置",
+          "強い冬型の気圧配置"
+        ],
+        "answer": 3,
+        "explanation": "1月1日から日本付近は強い冬型の気圧配置となる見込みです。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1181062"
+      },
+      {
+        "question": "1日午後6時から2日午後6時までの降雪量は、多い所で東北・関東甲信・北陸で何センチと予想されていますか。",
+        "options": [
+          "100センチ",
+          "70センチ",
+          "30センチ",
+          "50センチ"
+        ],
+        "answer": 1,
+        "explanation": "東北・関東甲信・北陸では、多い所で70センチと予想されています。",
+        "source": "FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1181062"
+      },
+      {
+        "question": "高市総理が30日午後に出席したのは、どこで行われた「大納会」のセレモニーですか。",
+        "options": [
+          "東京証券取引所",
+          "大阪証券取引所",
+          "国会議事堂",
+          "日本銀行"
+        ],
+        "answer": 0,
+        "explanation": "高市総理は東京証券取引所で行われた「大納会」のセレモニーに出席しました。",
+        "source": "TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3190792"
+      },
+      {
+        "question": "今年の取引最終日の日経平均株価は、いくらになりましたか。",
+        "options": [
+          "4万5769円",
+          "7万1060円",
+          "6万1060円",
+          "5万1060円"
+        ],
+        "answer": 2,
+        "explanation": "今年の取引最終日には、日経平均株価は6万1060円になりました。",
+        "source": "TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3190792"
+      },
+      {
+        "question": "第68回日本レコード大賞に決まったMrs. GREEN APPLEの曲はどれですか。",
+        "options": [
+          "ライラック",
+          "ケセラセラ",
+          "ダーリン",
+          "Brand New"
+        ],
+        "answer": 3,
+        "explanation": "大賞はMrs. GREEN APPLEの「Brand New」に決まりました。",
+        "source": "時事通信",
+        "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc"
+      },
+      {
+        "question": "最優秀新人賞を受賞したのは、どのグループですか。",
+        "options": [
+          "スピッツ",
+          "M!LK",
+          "モナキ",
+          "Mrs. GREEN APPLE"
+        ],
+        "answer": 2,
+        "explanation": "最優秀新人賞は男性コーラスグループのモナキが受賞しました。",
+        "source": "時事通信",
+        "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc"
+      },
+      {
+        "question": "Googleでコードが流出したと発表されたのは、どのAIモデルですか。",
+        "options": [
+          "Gemini 4 HydrogenとGemini 4 Carbon",
+          "Gemini 4とGemini 5",
+          "Gemini 1とGemini 4",
+          "Gemini 3とGemini 2"
+        ],
+        "answer": 0,
+        "explanation": "「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表されました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+      },
+      {
+        "question": "攻撃者は、どこに侵入したとされていますか。",
+        "options": [
+          "一般ユーザーのスマートフォン",
+          "独立したクラウドテスト環境",
+          "顧客の自宅のパソコン",
+          "Googleの店舗"
+        ],
+        "answer": 1,
+        "explanation": "攻撃者は独立したクラウドテスト環境に侵入しました。",
+        "source": "ITmedia NEWS",
+        "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+      },
+      {
+        "question": "事故が起きたのは、どこですか。",
+        "options": [
+          "新潟市中央区の高速道路",
+          "上越市の県道",
+          "新潟市秋葉区六郷の県道",
+          "長岡市の国道"
+        ],
+        "answer": 2,
+        "explanation": "事故は新潟市秋葉区六郷の県道で起きました。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss"
+      },
+      {
+        "question": "事故に絡んだ車は、合計で何台でしたか。",
+        "options": [
+          "4台",
+          "2台",
+          "3台",
+          "5台"
+        ],
+        "answer": 2,
+        "explanation": "乗用車1台と軽乗用車2台の計3台が絡む事故でした。",
+        "source": "朝日新聞",
+        "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss"
+      }
+    ]
+  }
+}

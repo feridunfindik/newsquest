@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30 06:13 JST",
+  "date": "2026-12-31",
+  "generated": "2026-12-31 06:14 JST",
   "questions": [
     {
-      "question": "キューバに滞在している日本人のうち、無事が確認されたのは約何人ですか。",
+      "question": "1月1日から日本付近は、どのような気圧配置になる見込みですか。",
       "options": [
-        "約30人",
-        "約40人",
-        "約60人",
-        "約80人"
-      ],
-      "answer": 1,
-      "explanation": "高市早苗首相は、キューバに滞在している日本人約40人全員の無事を確認したと明らかにしました。",
-      "source": "nippon.com",
-      "url": "https://www.nippon.com/ja/articles/-/59648"
-    },
-    {
-      "question": "外務省はキューバ全土の危険情報を何に引き上げましたか。",
-      "options": [
-        "渡航中止勧告のレベル3",
-        "退避勧告のレベル4",
-        "十分注意のレベル1",
-        "不要不急の渡航中止のレベル2"
-      ],
-      "answer": 0,
-      "explanation": "外務省はキューバ全土の危険情報を、渡航中止勧告のレベル3に引き上げました。",
-      "source": "nippon.com",
-      "url": "https://www.nippon.com/ja/articles/-/59648"
-    },
-    {
-      "question": "元日から強まるのは、どのような気圧配置ですか。",
-      "options": [
-        "秋型の気圧配置",
+        "台風が近づく配置",
+        "梅雨前線が停滞する配置",
         "夏型の気圧配置",
-        "冬型の気圧配置",
-        "梅雨型の気圧配置"
-      ],
-      "answer": 2,
-      "explanation": "1月1日の元日からは冬型の気圧配置が強まる見込みです。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/29/41821.html"
-    },
-    {
-      "question": "元日に日本海側を中心に強まる恐れがあるのは何ですか。",
-      "options": [
-        "黄砂",
-        "雪",
-        "猛暑",
-        "台風"
-      ],
-      "answer": 1,
-      "explanation": "日本海側を中心に雪も強まり、交通機関に影響が出る可能性があります。",
-      "source": "日本気象協会 tenki.jp",
-      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/29/41821.html"
-    },
-    {
-      "question": "ワタミのTOBの買い付け総額は約いくらですか。",
-      "options": [
-        "約438億円",
-        "約138億円",
-        "約338億円",
-        "約238億円"
+        "強い冬型の気圧配置"
       ],
       "answer": 3,
-      "explanation": "ワタミのTOBの買い付け総額は約238億円です。",
-      "source": "時事通信",
-      "url": "https://www.jiji.com/jc/article?k=2026122900723"
+      "explanation": "1月1日から日本付近は強い冬型の気圧配置となる見込みです。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1181062"
     },
     {
-      "question": "今後、ワタミ株はどうなる予定ですか。",
+      "question": "1日午後6時から2日午後6時までの降雪量は、多い所で東北・関東甲信・北陸で何センチと予想されていますか。",
       "options": [
-        "新規上場する",
-        "上場廃止となる",
-        "外国市場に移る",
-        "無料になる"
+        "100センチ",
+        "70センチ",
+        "30センチ",
+        "50センチ"
       ],
       "answer": 1,
-      "explanation": "残る株式の取得手続きを進め、ワタミ株は上場廃止となる予定です。",
-      "source": "時事通信",
-      "url": "https://www.jiji.com/jc/article?k=2026122900723"
+      "explanation": "東北・関東甲信・北陸では、多い所で70センチと予想されています。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1181062"
     },
     {
-      "question": "小学館で漏えいした可能性がある個人情報はおよそ何人分ですか。",
+      "question": "高市総理が30日午後に出席したのは、どこで行われた「大納会」のセレモニーですか。",
       "options": [
-        "およそ128万人分",
-        "およそ228万人分",
-        "およそ328万人分",
-        "およそ28万人分"
+        "東京証券取引所",
+        "大阪証券取引所",
+        "国会議事堂",
+        "日本銀行"
       ],
-      "answer": 1,
-      "explanation": "顧客の個人情報およそ228万人分が漏えいした可能性があります。",
+      "answer": 0,
+      "explanation": "高市総理は東京証券取引所で行われた「大納会」のセレモニーに出席しました。",
       "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3190103"
+      "url": "https://newsdig.tbs.co.jp/articles/-/3190792"
     },
     {
-      "question": "小学館の不正アクセスで、含まれていないとされた情報は何ですか。",
+      "question": "今年の取引最終日の日経平均株価は、いくらになりましたか。",
       "options": [
-        "管理者情報",
-        "クレジットカード情報",
-        "システムの情報",
-        "顧客の個人情報"
-      ],
-      "answer": 1,
-      "explanation": "クレジットカード情報は含まれておらず、二次被害も確認されていません。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3190103"
-    },
-    {
-      "question": "来年1月から3月までに値上げが予定されている食品は何品目ですか。",
-      "options": [
-        "1445品目",
-        "3445品目",
-        "4445品目",
-        "5445品目"
+        "4万5769円",
+        "7万1060円",
+        "6万1060円",
+        "5万1060円"
       ],
       "answer": 2,
-      "explanation": "来年1月から3月までに値上げが予定されている食品は4445品目です。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183"
+      "explanation": "今年の取引最終日には、日経平均株価は6万1060円になりました。",
+      "source": "TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3190792"
     },
     {
-      "question": "値上げ予定の食品の品目数は、ことしの同じ時期と比べておよそ何倍ですか。",
+      "question": "第68回日本レコード大賞に決まったMrs. GREEN APPLEの曲はどれですか。",
       "options": [
-        "およそ4倍",
-        "およそ3倍",
-        "およそ5倍",
-        "およそ2倍"
+        "ライラック",
+        "ケセラセラ",
+        "ダーリン",
+        "Brand New"
+      ],
+      "answer": 3,
+      "explanation": "大賞はMrs. GREEN APPLEの「Brand New」に決まりました。",
+      "source": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc"
+    },
+    {
+      "question": "最優秀新人賞を受賞したのは、どのグループですか。",
+      "options": [
+        "スピッツ",
+        "M!LK",
+        "モナキ",
+        "Mrs. GREEN APPLE"
+      ],
+      "answer": 2,
+      "explanation": "最優秀新人賞は男性コーラスグループのモナキが受賞しました。",
+      "source": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc"
+    },
+    {
+      "question": "Googleでコードが流出したと発表されたのは、どのAIモデルですか。",
+      "options": [
+        "Gemini 4 HydrogenとGemini 4 Carbon",
+        "Gemini 4とGemini 5",
+        "Gemini 1とGemini 4",
+        "Gemini 3とGemini 2"
+      ],
+      "answer": 0,
+      "explanation": "「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表されました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+    },
+    {
+      "question": "攻撃者は、どこに侵入したとされていますか。",
+      "options": [
+        "一般ユーザーのスマートフォン",
+        "独立したクラウドテスト環境",
+        "顧客の自宅のパソコン",
+        "Googleの店舗"
       ],
       "answer": 1,
-      "explanation": "ことしの同じ時期に比べておよそ3倍に上ります。",
-      "source": "NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183"
+      "explanation": "攻撃者は独立したクラウドテスト環境に侵入しました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+    },
+    {
+      "question": "事故が起きたのは、どこですか。",
+      "options": [
+        "新潟市中央区の高速道路",
+        "上越市の県道",
+        "新潟市秋葉区六郷の県道",
+        "長岡市の国道"
+      ],
+      "answer": 2,
+      "explanation": "事故は新潟市秋葉区六郷の県道で起きました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss"
+    },
+    {
+      "question": "事故に絡んだ車は、合計で何台でしたか。",
+      "options": [
+        "4台",
+        "2台",
+        "3台",
+        "5台"
+      ],
+      "answer": 2,
+      "explanation": "乗用車1台と軽乗用車2台の計3台が絡む事故でした。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss"
     }
   ]
 }
