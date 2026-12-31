@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-31",
-  "generated": "2026-12-31 06:14 JST",
+  "date": "2027-01-01",
+  "generated": "2027-01-01 06:15 JST",
   "questions": [
     {
-      "question": "1月1日から日本付近は、どのような気圧配置になる見込みですか。",
+      "question": "1月1日から2日にかけて、日本付近はどのような気圧配置になる見込みですか。",
       "options": [
-        "台風が近づく配置",
-        "梅雨前線が停滞する配置",
         "夏型の気圧配置",
+        "梅雨前線が停滞する配置",
+        "台風が近づく配置",
         "強い冬型の気圧配置"
       ],
       "answer": 3,
-      "explanation": "1月1日から日本付近は強い冬型の気圧配置となる見込みです。",
+      "explanation": "1月1日から2日は強い冬型の気圧配置となり、大荒れや大しけとなる所がある見込みです。",
       "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1181062"
+      "url": "https://www.fnn.jp/articles/-/1181367"
     },
     {
-      "question": "1日午後6時から2日午後6時までの降雪量は、多い所で東北・関東甲信・北陸で何センチと予想されていますか。",
+      "question": "警報級の大雪となる所があるとされているのは、どの地域ですか。",
       "options": [
-        "100センチ",
-        "70センチ",
-        "30センチ",
-        "50センチ"
+        "九州南部だけ",
+        "北日本と東日本",
+        "四国だけ",
+        "沖縄だけ"
       ],
       "answer": 1,
-      "explanation": "東北・関東甲信・北陸では、多い所で70センチと予想されています。",
+      "explanation": "北日本と東日本では警報級の大雪となる所があり、交通障害に警戒が必要です。",
       "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1181062"
+      "url": "https://www.fnn.jp/articles/-/1181367"
     },
     {
-      "question": "高市総理が30日午後に出席したのは、どこで行われた「大納会」のセレモニーですか。",
+      "question": "高市早苗首相が新年の誓いに掲げたのは、どのようなことですか。",
       "options": [
-        "東京証券取引所",
-        "大阪証券取引所",
-        "国会議事堂",
-        "日本銀行"
+        "国民の不安を未来への希望に変えていくこと",
+        "消費税をなくすこと",
+        "物価を上げること",
+        "外交をやめること"
       ],
       "answer": 0,
-      "explanation": "高市総理は東京証券取引所で行われた「大納会」のセレモニーに出席しました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3190792"
+      "explanation": "高市首相は「国民の不安を未来への希望に変えていく」ことを新年の誓いに掲げました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss"
     },
     {
-      "question": "今年の取引最終日の日経平均株価は、いくらになりましたか。",
+      "question": "4月から実施するとされたのは、何の引き下げですか。",
       "options": [
-        "4万5769円",
-        "7万1060円",
-        "6万1060円",
-        "5万1060円"
+        "高速道路料金の引き下げ",
+        "食料品の消費税引き下げ",
+        "所得税の引き下げ",
+        "電気料金の引き下げ"
+      ],
+      "answer": 1,
+      "explanation": "4月から実施する食料品の消費税引き下げなどで、手取りの増加を目指すとしました。",
+      "source": "朝日新聞",
+      "url": "http://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss"
+    },
+    {
+      "question": "能登半島地震の追悼式は、どこで開かれますか。",
+      "options": [
+        "石川県金沢市",
+        "石川県輪島市",
+        "富山県富山市",
+        "新潟県新潟市"
+      ],
+      "answer": 1,
+      "explanation": "石川県は輪島市で追悼式を開き、発生時刻に黙とうをささげます。",
+      "source": "山形新聞",
+      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=National&no=2026123101000409"
+    },
+    {
+      "question": "今も仮設住宅で暮らしている人は、およそ何人ですか。",
+      "options": [
+        "約12万人",
+        "約1200人",
+        "約1万2千人",
+        "約120人"
       ],
       "answer": 2,
-      "explanation": "今年の取引最終日には、日経平均株価は6万1060円になりました。",
-      "source": "TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3190792"
+      "explanation": "今も約1万2千人が仮設住宅で暮らしています。",
+      "source": "山形新聞",
+      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=National&no=2026123101000409"
     },
     {
-      "question": "第68回日本レコード大賞に決まったMrs. GREEN APPLEの曲はどれですか。",
+      "question": "森保一監督が来季から監督に就任することが最有力となっているのは、どのクラブですか。",
       "options": [
-        "ライラック",
-        "ケセラセラ",
-        "ダーリン",
-        "Brand New"
+        "イングランド1部リーグのクラブ",
+        "スペイン1部リーグのクラブ",
+        "ベルギー1部リーグのシントトロイデン",
+        "ドイツ1部リーグのクラブ"
+      ],
+      "answer": 2,
+      "explanation": "森保監督は来季からベルギー1部リーグのシントトロイデンで監督に就任することが最有力となっています。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261231-WDSGCCKGGFLTPK6V3DLIDMXUVY/"
+    },
+    {
+      "question": "森保監督の就任が決まれば、何が初めてになりますか。",
+      "options": [
+        "日本人選手が欧州でプレーすること",
+        "日本人がワールドカップに出ること",
+        "男子の主要な欧州1部リーグで日本人が指揮を執ること",
+        "日本代表がベルギーと対戦すること"
+      ],
+      "answer": 2,
+      "explanation": "就任が決まれば、男子の主要な欧州1部リーグで日本人が指揮を執るのは初めてです。",
+      "source": "産経新聞",
+      "url": "https://www.sankei.com/article/20261231-WDSGCCKGGFLTPK6V3DLIDMXUVY/"
+    },
+    {
+      "question": "「SecondBrain VoicePad」には、何が備わっていますか。",
+      "options": [
+        "画面とペンだけ",
+        "キーボードだけ",
+        "カメラとスピーカーだけ",
+        "5つのボタンとマイク"
       ],
       "answer": 3,
-      "explanation": "大賞はMrs. GREEN APPLEの「Brand New」に決まりました。",
-      "source": "時事通信",
-      "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc"
-    },
-    {
-      "question": "最優秀新人賞を受賞したのは、どのグループですか。",
-      "options": [
-        "スピッツ",
-        "M!LK",
-        "モナキ",
-        "Mrs. GREEN APPLE"
-      ],
-      "answer": 2,
-      "explanation": "最優秀新人賞は男性コーラスグループのモナキが受賞しました。",
-      "source": "時事通信",
-      "url": "https://www.jiji.com/jc/article?k=2026123000815&g=soc"
-    },
-    {
-      "question": "Googleでコードが流出したと発表されたのは、どのAIモデルですか。",
-      "options": [
-        "Gemini 4 HydrogenとGemini 4 Carbon",
-        "Gemini 4とGemini 5",
-        "Gemini 1とGemini 4",
-        "Gemini 3とGemini 2"
-      ],
-      "answer": 0,
-      "explanation": "「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表されました。",
+      "explanation": "「SecondBrain VoicePad」は、5つのボタンとマイクを備えたデバイスです。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
     },
     {
-      "question": "攻撃者は、どこに侵入したとされていますか。",
+      "question": "ボタンの長押しでは、どのような使い方ができますか。",
       "options": [
-        "一般ユーザーのスマートフォン",
-        "独立したクラウドテスト環境",
-        "顧客の自宅のパソコン",
-        "Googleの店舗"
+        "電源を切る",
+        "音声入力をする",
+        "写真を撮る",
+        "画面を明るくする"
       ],
       "answer": 1,
-      "explanation": "攻撃者は独立したクラウドテスト環境に侵入しました。",
+      "explanation": "ボタンは単押しで起動、長押しで音声入力といった使い方ができます。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
-    },
-    {
-      "question": "事故が起きたのは、どこですか。",
-      "options": [
-        "新潟市中央区の高速道路",
-        "上越市の県道",
-        "新潟市秋葉区六郷の県道",
-        "長岡市の国道"
-      ],
-      "answer": 2,
-      "explanation": "事故は新潟市秋葉区六郷の県道で起きました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss"
-    },
-    {
-      "question": "事故に絡んだ車は、合計で何台でしたか。",
-      "options": [
-        "4台",
-        "2台",
-        "3台",
-        "5台"
-      ],
-      "answer": 2,
-      "explanation": "乗用車1台と軽乗用車2台の計3台が絡む事故でした。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVDZ6JDJVDZUTPB006M.html?ref=rss"
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
     }
   ]
 }
