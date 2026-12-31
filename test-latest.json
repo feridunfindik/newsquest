@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30 08:44 JST",
+  "date": "2026-12-31",
+  "generated": "2026-12-31 08:43 JST",
   "questions": [
     {
-      "question": "Yeni oluşturulan yapının koordinatörü kimdir?",
+      "question": "Milli Savunma Bakanlığı hangi sistemlerin Türkiye'den ayrıldığını açıkladı?",
       "options": [
-        "Abdullah Öcalan",
-        "Recep Tayyip Erdoğan",
-        "Devlet Bahçeli",
-        "Mehmet Şimşek"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre Barış ve Demokratik Toplum Koordinasyonu, Abdullah Öcalan'ın koordinatörlüğünde kuruldu.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "DEM Parti süreci hangi adla nitelendiriyor?",
-      "options": [
-        "Demokratik Açılım",
-        "Barış ve Demokratik Toplum",
-        "Yeni Türkiye",
-        "Terörsüz Türkiye"
-      ],
-      "answer": 1,
-      "explanation": "Özette DEM Parti'nin süreci \"Barış ve Demokratik Toplum\" olarak nitelendirdiği belirtiliyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Sarı kodlu uyarı kaç il için yayımlandı?",
-      "options": [
-        "16 il",
-        "12 il",
-        "14 il",
-        "10 il"
-      ],
-      "answer": 2,
-      "explanation": "Meteoroloji Genel Müdürlüğü 14 il için sarı kodlu uyarı yayımladı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
-    },
-    {
-      "question": "Hangi ilde yalnızca kuvvetli sağanak öngörülüyor?",
-      "options": [
-        "Mardin",
-        "Hakkari",
-        "Muş",
-        "Bitlis"
-      ],
-      "answer": 0,
-      "explanation": "Özete göre Mardin'de kuvvetli sağanak öngörülüyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
-    },
-    {
-      "question": "Sağlık Bakanlığı kaç sözleşmeli personel alacak?",
-      "options": [
-        "29 bin 16",
-        "29 bin 61",
-        "39 bin 61",
-        "19 bin 61"
-      ],
-      "answer": 1,
-      "explanation": "İlanda 29 bin 61 sözleşmeli personel alınacağı belirtiliyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
-    },
-    {
-      "question": "Adaylar tercihlerini en geç hangi tarihe kadar yapabilecek?",
-      "options": [
-        "7 Şubat 2027",
-        "1 Ocak 2027",
-        "17 Ocak 2027",
-        "7 Ocak 2027"
+        "HİSAR hava savunma sistemleri",
+        "S-300 hava savunma sistemleri",
+        "Patriot hava savunma sistemleri",
+        "S-400 hava savunma sistemleri"
       ],
       "answer": 3,
-      "explanation": "Adaylar tercihlerini 7 Ocak 2027'ye kadar ÖSYM'nin internet sitesi üzerinden yapabilecek.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
+      "explanation": "Bakanlık, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Enflasyonla mücadele programı kimin yönetiminde yürütülüyor?",
+      "question": "Yaşar Güler konuya dair kime mektup gönderdi?",
       "options": [
-        "Abdullah Öcalan",
-        "Mehmet Şimşek",
-        "Devlet Bahçeli",
-        "Recep Tayyip Erdoğan"
-      ],
-      "answer": 1,
-      "explanation": "Özete göre program Mehmet Şimşek yönetiminde yürütülüyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Program hangi yıl dördüncü yılını dolduracak?",
-      "options": [
-        "2028",
-        "2026",
-        "2027",
-        "2025"
-      ],
-      "answer": 2,
-      "explanation": "Program 2027'de dördüncü yılını dolduracak.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/mehmet-şimşek-in-enflasyon-programı-4-yılında-başarılı-olabilir-mi/a-80311440?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "Ücretsiz taşıma hangi gün geçerli olacak?",
-      "options": [
-        "1 Ocak 2027",
-        "31 Aralık 2026",
-        "30 Aralık 2026",
-        "7 Ocak 2027"
+        "Pete Hegseth'e",
+        "Meteoroloji Genel Müdürüne",
+        "Magnus Carlsen'e",
+        "Metro İstanbul yetkililerine"
       ],
       "answer": 0,
-      "explanation": "Karar, 1 Ocak 2027 günü bazı toplu taşıma hizmetlerinin ücretsiz olmasını öngörüyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282"
+      "explanation": "Yaşar Güler'in ABD'li mevkidaşı Pete Hegseth'e mektup gönderdiği kaydedildi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Aşağıdakilerden hangisi ücretsiz hizmet verecek hatlardan biridir?",
+      "question": "Yılbaşı gecesi yurdun doğusunda hangi hava bekleniyor?",
       "options": [
-        "Ankara Metrosu",
-        "Marmaray",
-        "Antalya Tramvayı",
-        "İzmir Tramvayı"
+        "Yalnızca sis",
+        "Açık ve güneşli hava",
+        "Kum fırtınası",
+        "Yağmur ve kar"
+      ],
+      "answer": 3,
+      "explanation": "Meteoroloji, doğu kesimlerinde yağmur ve kar beklendiğini bildirdi.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/yilbasi-gecesi-yurdun-dogusunda-yagmur-ve-kar-bekleniyor/4175758"
+    },
+    {
+      "question": "İstanbul'da yılbaşı gecesi sıcaklık hangi aralıkta tahmin ediliyor?",
+      "options": [
+        "0 ile 5 derece",
+        "6 ile 12 derece",
+        "Eksi 10 ile eksi 4 derece",
+        "15 ile 20 derece"
       ],
       "answer": 1,
-      "explanation": "Özette Marmaray'ın ücretsiz hizmet verecek hatlar arasında olduğu belirtiliyor.",
+      "explanation": "İstanbul'da yağış beklenmezken sıcaklığın 6 ile 12 derece arasında olması tahmin ediliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/yilbasi-gecesi-yurdun-dogusunda-yagmur-ve-kar-bekleniyor/4175758"
+    },
+    {
+      "question": "İstanbul'da yılbaşı gecesi kaç metro hattında seferler sabaha kadar sürecek?",
+      "options": [
+        "9 metro hattında",
+        "7 metro hattında",
+        "5 metro hattında",
+        "3 metro hattında"
+      ],
+      "answer": 0,
+      "explanation": "Metro İstanbul, 9 metro hattında seferlerin sabaha kadar devam edeceğini bildirdi.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-43431282"
+      "url": "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462"
+    },
+    {
+      "question": "İstanbul'da yılbaşı gecesi toplu ulaşım nasıl olacak?",
+      "options": [
+        "Yalnızca kartla ücretli",
+        "Tamamen durdurulacak",
+        "İki kat ücretli",
+        "Ücretsiz"
+      ],
+      "answer": 3,
+      "explanation": "Karara göre metro kesintisiz çalışacak, toplu ulaşım ücretsiz olacak.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462"
+    },
+    {
+      "question": "Almanya'da saatlik asgari ücret kaç euroya çıkıyor?",
+      "options": [
+        "12,50 euroya",
+        "16,20 euroya",
+        "13,90 euroya",
+        "14,60 euroya"
+      ],
+      "answer": 3,
+      "explanation": "Almanya'da saatlik asgari ücret 14,60 euroya çıkıyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/almanya-da-2027-de-maaş-ve-aile-yardımlarında-neler-değişiyor/a-80311744?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Almanya'da emekli maaşlarına yüzde kaç zam bekleniyor?",
+      "options": [
+        "Yüzde 6,0",
+        "Yüzde 2,5",
+        "Yüzde 8,3",
+        "Yüzde 4,1"
+      ],
+      "answer": 3,
+      "explanation": "Emekli maaşlarına yüzde 4,1 zam bekleniyor.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/almanya-da-2027-de-maaş-ve-aile-yardımlarında-neler-değişiyor/a-80311744?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Dünya Yıldırım Satranç Şampiyonası'nda Ediz Gürel kaçıncı oldu?",
+      "options": [
+        "Dördüncü",
+        "İkinci",
+        "Birinci",
+        "Üçüncü"
+      ],
+      "answer": 1,
+      "explanation": "Milli satranççı Ediz Gürel şampiyonada ikinci oldu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html"
+    },
+    {
+      "question": "Finalde Ediz Gürel'i yenerek şampiyon olan satranççı kimdir?",
+      "options": [
+        "Yaşar Güler",
+        "Hans Moke Niemann",
+        "Yu Yangyi",
+        "Magnus Carlsen"
+      ],
+      "answer": 3,
+      "explanation": "Norveçli büyükusta Magnus Carlsen finalde Gürel'i mağlup ederek şampiyon oldu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html"
     }
   ]
 }
