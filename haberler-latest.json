@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31 02:42 TSİ",
+  "date": "2027-01-01",
+  "updated": "2027-01-01 02:42 TSİ",
   "articles": [
     {
-      "cat": "🏛️ Siyaset",
-      "time": "30 Aralık 16:14",
-      "title": "MSB: S-400 sistemleri ülkemizden ayrıldı",
-      "summary": "Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı. Milli Savunma Bakanı Yaşar Güler'in, konuya dair ABD'li mevkidaşı Pete Hegseth'e mektup gönderdiği de kaydedildi. Bakanlığın açıklaması, S-400 sistemlerinin Türkiye'den ayrıldığını duyurması bakımından günün öne çıkan gelişmeleri arasında yer aldı.",
-      "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Türkçe",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/749a/live/c9c40790-0432-11f2-867a-3f6d23f2a099.jpg"
-    },
-    {
-      "cat": "🌧️ Hava/Afet",
-      "time": "30 Aralık 14:40",
-      "title": "Yılbaşı gecesi yurdun doğusunda yağmur ve kar bekleniyor",
-      "summary": "Meteoroloji Genel Müdürlüğü, yılbaşı gecesi yurdun doğu kesimlerinde yağmur ve kar, diğer bölgelerde parçalı bulutlu hava beklendiğini bildirdi. Doğu Anadolu'nun doğusunda kar, Doğu Karadeniz'in doğusunda kıyılarda yağmur ve iç kesimlerde kar öngörülüyor. Güneydoğu'da Mardin, Batman ve Siirt çevrelerinde yağmur etkili olacak. İstanbul'da yağış beklenmezken sıcaklığın 6 ile 12 derece arasında olması tahmin ediliyor.",
-      "url": "https://www.aa.com.tr/tr/gundem/yilbasi-gecesi-yurdun-dogusunda-yagmur-ve-kar-bekleniyor/4175758",
-      "source": "Anadolu Ajansı",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_56e7b73ff8a4e1fce555feab051b3dbb.jpg"
-    },
-    {
-      "cat": "🏠 Yaşam",
-      "time": "31 Aralık 00:03",
-      "title": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
-      "summary": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar devam edeceğini bildirdi. Bazı tramvay ve füniküler hatlarında da sefer düzenlemelerine gidilecek. İstanbul için alınan yılbaşı ulaşım kararına göre metro kesintisiz çalışacak, toplu ulaşım ise ücretsiz olacak. Düzenleme, yılbaşı gecesi kentte seyahat edecek yolcuların ulaşımını kolaylaştırmayı amaçlıyor.",
-      "url": "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462",
-      "source": "Hürriyet",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3548d6496472d90e949685.jpg"
-    },
-    {
-      "cat": "💹 Ekonomi",
-      "time": "30 Aralık 20:07",
-      "title": "Almanya'da 2027'de maaş ve aile yardımlarında neler değişiyor?",
-      "summary": "Almanya'da 2027 yılında saatlik asgari ücret 14,60 euroya çıkıyor, emekli maaşlarına da yüzde 4,1 zam bekleniyor. Çocuk parası ve ebeveyn yardımında artış planlanırken emeklilik dönemi için yeni bir birikim sistemi de geliyor. Değişiklikler, çalışanların ücretlerinden aile yardımlarına ve emeklilik birikimlerine kadar farklı alanları kapsıyor.",
-      "url": "https://www.dw.com/tr/almanya-da-2027-de-maaş-ve-aile-yardımlarında-neler-değişiyor/a-80311744?maca=tur-rss-tur-all-1495-rdf",
+      "cat": "🚨 Gündem",
+      "time": "31 Aralık 20:21",
+      "title": "Erzurum'daki facia: 23 kişinin öldüğü kazada neler biliniyor?",
+      "summary": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında aşırı hız şüphesi üzerinde duruluyor. Şoförün kimliğine ve yolcuların uyarılarına ilişkin iddialar araştırılırken, yaralılardan yedisinin entübe edildiği açıklandı. Kazaya ilişkin incelemede, hız şüphesi ile bu iddiaların araştırılması öne çıkan başlıklar arasında yer alıyor.",
+      "url": "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907?maca=tur-rss-tur-all-1495-rdf",
       "source": "DW Türkçe"
     },
     {
-      "cat": "⚽ Spor",
-      "time": "30 Aralık 19:23",
-      "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
-      "summary": "İstanbul'da düzenlenen 2026 Dünya Yıldırım Satranç Şampiyonası'nda milli satranççı Ediz Gürel ikinci oldu. Açık kategorinin finalinde Norveçli büyükusta Magnus Carlsen, 18 yaşındaki Gürel'i mağlup ederek şampiyonluğa ulaştı. ABD'den Hans Moke Niemann ile Çinli Yu Yangyi üçüncülüğü paylaştı. Gürel, başarısından mutlu olduğunu ve insanlara ilham olabildiği için sevindiğini söyledi.",
-      "url": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html",
+      "cat": "🏛️ Siyaset",
+      "time": "31 Aralık 12:16",
+      "title": "MSB: S-400 sistemlerinin hangi ülkeye devredildiği güvenlik nedeniyle açıklanmayacak",
+      "summary": "Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı. Bakanlığın 31 Aralık tarihli açıklamasında, sistemlerin hangi ülkeye devredildiğinin güvenlik nedeniyle açıklanmayacağı belirtildi. Böylece S-400'lerin Türkiye'den ayrıldığı duyurulurken, devredildikleri ülke kamuoyuyla paylaşılmadı.",
+      "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Türkçe",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1e1/live/553296d0-0509-11f2-8c99-63d4bb1b0bbe.jpg"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "time": "31 Aralık 23:41",
+      "title": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
+      "summary": "AK Parti TBMM Grup Başkanı Güler, emekli maaşlarına ilişkin rakamların pazartesi günü enflasyon fark oranları ortaya çıktığında belli olacağını söyledi. Güler, kademeli emeklilikle ilgili bir çalışmanın ise gündemlerinde olmadığını belirtti. Açıklama, emekli maaşlarındaki artışın enflasyon farkının netleşmesinin ardından belirleneceğini ortaya koydu.",
+      "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
+      "source": "Anadolu Ajansı",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_84bcb0776161edb494764c0efb747705.jpg"
+    },
+    {
+      "cat": "💹 Ekonomi",
+      "time": "31 Aralık 20:54",
+      "title": "Yeni yılın vergi ve harç artışları Resmi Gazete'de yayımlandı",
+      "summary": "Resmi Gazete'de yayımlanan düzenlemeyle bazı vergi ve harçlar yeni yıldan itibaren yeniden değerleme oranında artırıldı. Yurt dışına çıkış harcı 1.250 TL'den 1.590 TL'ye, IMEI kayıt ücreti 54.258 TL'den 69.358 TL'ye, Özel İletişim Vergisi de 700 TL'den 890 TL'ye çıkarıldı. Motorlu Taşıtlar Vergisi'ndeki artış oranı yüzde 27,83 oldu.",
+      "url": "https://www.hurriyet.com.tr/gundem/mtv-pasaport-ehliyet-ve-cep-telefonu-vergileri-yeni-yilin-yergi-ve-harc-artislari-resmi-gazetede-yayimlandi-43433711",
+      "source": "Hürriyet",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3696de496472d90e949cf4.jpg"
+    },
+    {
+      "cat": "🔬 Teknoloji",
+      "time": "31 Aralık 23:07",
+      "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
+      "summary": "Milli Muharip Uçak KAAN, 31 Aralık 2026'daki test uçuşunda ilk kez iniş takımlarını başarıyla kapattı. Savunma Sanayii Başkanı Haluk Görgün'ün paylaştığı görüntülerde KAAN'ın 15 bin feet irtifaya ulaştığı, 295 knot hıza çıktığı ve 34 dakika havada kaldığı belirtildi. Uçuşun ardından KAAN piste güvenli iniş yaptı.",
+      "url": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html",
       "source": "TRT Haber",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ediz-gurel-aa-2513807.jpg"
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg"
     }
   ]
 }

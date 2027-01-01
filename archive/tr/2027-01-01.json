@@ -1,0 +1,189 @@
+{
+  "date": "2027-01-01",
+  "news": {
+    "date": "2027-01-01",
+    "updated": "2027-01-01 02:42 TSİ",
+    "articles": [
+      {
+        "cat": "🚨 Gündem",
+        "time": "31 Aralık 20:21",
+        "title": "Erzurum'daki facia: 23 kişinin öldüğü kazada neler biliniyor?",
+        "summary": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında aşırı hız şüphesi üzerinde duruluyor. Şoförün kimliğine ve yolcuların uyarılarına ilişkin iddialar araştırılırken, yaralılardan yedisinin entübe edildiği açıklandı. Kazaya ilişkin incelemede, hız şüphesi ile bu iddiaların araştırılması öne çıkan başlıklar arasında yer alıyor.",
+        "url": "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907?maca=tur-rss-tur-all-1495-rdf",
+        "source": "DW Türkçe"
+      },
+      {
+        "cat": "🏛️ Siyaset",
+        "time": "31 Aralık 12:16",
+        "title": "MSB: S-400 sistemlerinin hangi ülkeye devredildiği güvenlik nedeniyle açıklanmayacak",
+        "summary": "Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı. Bakanlığın 31 Aralık tarihli açıklamasında, sistemlerin hangi ülkeye devredildiğinin güvenlik nedeniyle açıklanmayacağı belirtildi. Böylece S-400'lerin Türkiye'den ayrıldığı duyurulurken, devredildikleri ülke kamuoyuyla paylaşılmadı.",
+        "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Türkçe",
+        "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1e1/live/553296d0-0509-11f2-8c99-63d4bb1b0bbe.jpg"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "time": "31 Aralık 23:41",
+        "title": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
+        "summary": "AK Parti TBMM Grup Başkanı Güler, emekli maaşlarına ilişkin rakamların pazartesi günü enflasyon fark oranları ortaya çıktığında belli olacağını söyledi. Güler, kademeli emeklilikle ilgili bir çalışmanın ise gündemlerinde olmadığını belirtti. Açıklama, emekli maaşlarındaki artışın enflasyon farkının netleşmesinin ardından belirleneceğini ortaya koydu.",
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
+        "source": "Anadolu Ajansı",
+        "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_84bcb0776161edb494764c0efb747705.jpg"
+      },
+      {
+        "cat": "💹 Ekonomi",
+        "time": "31 Aralık 20:54",
+        "title": "Yeni yılın vergi ve harç artışları Resmi Gazete'de yayımlandı",
+        "summary": "Resmi Gazete'de yayımlanan düzenlemeyle bazı vergi ve harçlar yeni yıldan itibaren yeniden değerleme oranında artırıldı. Yurt dışına çıkış harcı 1.250 TL'den 1.590 TL'ye, IMEI kayıt ücreti 54.258 TL'den 69.358 TL'ye, Özel İletişim Vergisi de 700 TL'den 890 TL'ye çıkarıldı. Motorlu Taşıtlar Vergisi'ndeki artış oranı yüzde 27,83 oldu.",
+        "url": "https://www.hurriyet.com.tr/gundem/mtv-pasaport-ehliyet-ve-cep-telefonu-vergileri-yeni-yilin-yergi-ve-harc-artislari-resmi-gazetede-yayimlandi-43433711",
+        "source": "Hürriyet",
+        "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3696de496472d90e949cf4.jpg"
+      },
+      {
+        "cat": "🔬 Teknoloji",
+        "time": "31 Aralık 23:07",
+        "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
+        "summary": "Milli Muharip Uçak KAAN, 31 Aralık 2026'daki test uçuşunda ilk kez iniş takımlarını başarıyla kapattı. Savunma Sanayii Başkanı Haluk Görgün'ün paylaştığı görüntülerde KAAN'ın 15 bin feet irtifaya ulaştığı, 295 knot hıza çıktığı ve 34 dakika havada kaldığı belirtildi. Uçuşun ardından KAAN piste güvenli iniş yaptı.",
+        "url": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html",
+        "source": "TRT Haber",
+        "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg"
+      }
+    ]
+  },
+  "quiz": {
+    "date": "2027-01-01",
+    "generated": "2027-01-01 08:42 JST",
+    "questions": [
+      {
+        "question": "Erzurum'daki otobüs kazasında kaç kişi hayatını kaybetti?",
+        "options": [
+          "33",
+          "7",
+          "23",
+          "13"
+        ],
+        "answer": 2,
+        "explanation": "Özete göre Erzurum'daki otobüs kazasında 23 kişi hayatını kaybetti.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Kazaya ilişkin hangi şüphe üzerinde duruluyor?",
+        "options": [
+          "Yakıtın bitmesi",
+          "Lastiklerin yeni olması",
+          "Aşırı hız",
+          "Yolun kapalı olması"
+        ],
+        "answer": 2,
+        "explanation": "Özette kazada aşırı hız şüphesi üzerinde durulduğu belirtiliyor.",
+        "source": "DW Türkçe",
+        "url": "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+        "question": "Milli Savunma Bakanlığı S-400 sistemleriyle ilgili ne açıkladı?",
+        "options": [
+          "Adının değiştiğini",
+          "Üretiminin durduğunu",
+          "Türkiye'den ayrıldığını",
+          "Türkiye'ye yeni geldiğini"
+        ],
+        "answer": 2,
+        "explanation": "Bakanlık, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Sistemlerin hangi ülkeye devredildiği neden açıklanmayacak?",
+        "options": [
+          "Zaman yetersizliği nedeniyle",
+          "Maliyet nedeniyle",
+          "Hava koşulları nedeniyle",
+          "Güvenlik nedeniyle"
+        ],
+        "answer": 3,
+        "explanation": "Özete göre devredilen ülke güvenlik nedeniyle açıklanmayacak.",
+        "source": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "question": "Emekli maaşlarına ilişkin rakamlar ne zaman belli olacak?",
+        "options": [
+          "Pazartesi günü enflasyon fark oranları ortaya çıktığında",
+          "Seçimden sonra",
+          "Yıl sonunda",
+          "Bayramdan önce"
+        ],
+        "answer": 0,
+        "explanation": "Güler, rakamların pazartesi günü enflasyon fark oranları ortaya çıktığında belli olacağını söyledi.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492"
+      },
+      {
+        "question": "Güler kademeli emeklilikle ilgili ne söyledi?",
+        "options": [
+          "Çalışmanın ertelendiğini",
+          "Çalışmanın tamamlandığını",
+          "Çalışmanın gündemlerinde olmadığını",
+          "Çalışmanın başladığını"
+        ],
+        "answer": 2,
+        "explanation": "Özette kademeli emeklilikle ilgili bir çalışmanın gündemlerinde olmadığı belirtiliyor.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492"
+      },
+      {
+        "question": "Yurt dışına çıkış harcı kaç TL'ye çıkarıldı?",
+        "options": [
+          "890 TL",
+          "1.590 TL",
+          "700 TL",
+          "1.250 TL"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre yurt dışına çıkış harcı 1.590 TL'ye çıkarıldı.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/mtv-pasaport-ehliyet-ve-cep-telefonu-vergileri-yeni-yilin-yergi-ve-harc-artislari-resmi-gazetede-yayimlandi-43433711"
+      },
+      {
+        "question": "IMEI kayıt ücreti kaç TL oldu?",
+        "options": [
+          "1.590 TL",
+          "69.358 TL",
+          "890 TL",
+          "54.258 TL"
+        ],
+        "answer": 1,
+        "explanation": "Özette IMEI kayıt ücretinin 69.358 TL'ye çıkarıldığı yazıyor.",
+        "source": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/gundem/mtv-pasaport-ehliyet-ve-cep-telefonu-vergileri-yeni-yilin-yergi-ve-harc-artislari-resmi-gazetede-yayimlandi-43433711"
+      },
+      {
+        "question": "KAAN test uçuşunda ilk kez neyi başardı?",
+        "options": [
+          "Yakıt ikmali yapmayı",
+          "İniş takımlarını kapatmayı",
+          "İnsansız uçmayı",
+          "Denizden kalkmayı"
+        ],
+        "answer": 1,
+        "explanation": "Özete göre KAAN ilk kez iniş takımlarını başarıyla kapattı.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html"
+      },
+      {
+        "question": "KAAN uçuşta kaç dakika havada kaldı?",
+        "options": [
+          "295 dakika",
+          "15 dakika",
+          "34 dakika",
+          "31 dakika"
+        ],
+        "answer": 2,
+        "explanation": "Özette KAAN'ın 34 dakika havada kaldığı belirtiliyor.",
+        "source": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html"
+      }
+    ]
+  }
+}
