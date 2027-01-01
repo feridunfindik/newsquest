@@ -1,136 +1,136 @@
 {
-  "date": "2027-01-01",
-  "generated": "2027-01-01 06:15 JST",
+  "date": "2027-01-02",
+  "generated": "2027-01-02 06:14 JST",
   "questions": [
     {
-      "question": "1月1日から2日にかけて、日本付近はどのような気圧配置になる見込みですか。",
+      "question": "2日午後6時から3日午後6時までの降雪量は、多い所で北陸では何センチと予想されていますか。",
       "options": [
-        "夏型の気圧配置",
-        "梅雨前線が停滞する配置",
-        "台風が近づく配置",
-        "強い冬型の気圧配置"
-      ],
-      "answer": 3,
-      "explanation": "1月1日から2日は強い冬型の気圧配置となり、大荒れや大しけとなる所がある見込みです。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1181367"
-    },
-    {
-      "question": "警報級の大雪となる所があるとされているのは、どの地域ですか。",
-      "options": [
-        "九州南部だけ",
-        "北日本と東日本",
-        "四国だけ",
-        "沖縄だけ"
-      ],
-      "answer": 1,
-      "explanation": "北日本と東日本では警報級の大雪となる所があり、交通障害に警戒が必要です。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1181367"
-    },
-    {
-      "question": "高市早苗首相が新年の誓いに掲げたのは、どのようなことですか。",
-      "options": [
-        "国民の不安を未来への希望に変えていくこと",
-        "消費税をなくすこと",
-        "物価を上げること",
-        "外交をやめること"
+        "100センチ",
+        "30センチ",
+        "70センチ",
+        "50センチ"
       ],
       "answer": 0,
-      "explanation": "高市首相は「国民の不安を未来への希望に変えていく」ことを新年の誓いに掲げました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss"
+      "explanation": "北陸では多い所で100センチの降雪が予想されています。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1181676"
     },
     {
-      "question": "4月から実施するとされたのは、何の引き下げですか。",
+      "question": "強い冬型の気圧配置は、いつまで続く見込みですか。",
       "options": [
-        "高速道路料金の引き下げ",
-        "食料品の消費税引き下げ",
-        "所得税の引き下げ",
-        "電気料金の引き下げ"
+        "3日にかけて",
+        "2日の昼まで",
+        "1日の朝まで",
+        "5日にかけて"
       ],
-      "answer": 1,
-      "explanation": "4月から実施する食料品の消費税引き下げなどで、手取りの増加を目指すとしました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss"
+      "answer": 0,
+      "explanation": "日本付近は3日にかけて強い冬型の気圧配置となる見込みです。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1181676"
     },
     {
-      "question": "能登半島地震の追悼式は、どこで開かれますか。",
+      "question": "アメリカのトランプ政権は、カナダから輸入される自動車などへの追加関税を何％に引き上げる意向ですか。",
       "options": [
-        "石川県金沢市",
-        "石川県輪島市",
-        "富山県富山市",
-        "新潟県新潟市"
-      ],
-      "answer": 1,
-      "explanation": "石川県は輪島市で追悼式を開き、発生時刻に黙とうをささげます。",
-      "source": "山形新聞",
-      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=National&no=2026123101000409"
-    },
-    {
-      "question": "今も仮設住宅で暮らしている人は、およそ何人ですか。",
-      "options": [
-        "約12万人",
-        "約1200人",
-        "約1万2千人",
-        "約120人"
-      ],
-      "answer": 2,
-      "explanation": "今も約1万2千人が仮設住宅で暮らしています。",
-      "source": "山形新聞",
-      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=National&no=2026123101000409"
-    },
-    {
-      "question": "森保一監督が来季から監督に就任することが最有力となっているのは、どのクラブですか。",
-      "options": [
-        "イングランド1部リーグのクラブ",
-        "スペイン1部リーグのクラブ",
-        "ベルギー1部リーグのシントトロイデン",
-        "ドイツ1部リーグのクラブ"
-      ],
-      "answer": 2,
-      "explanation": "森保監督は来季からベルギー1部リーグのシントトロイデンで監督に就任することが最有力となっています。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261231-WDSGCCKGGFLTPK6V3DLIDMXUVY/"
-    },
-    {
-      "question": "森保監督の就任が決まれば、何が初めてになりますか。",
-      "options": [
-        "日本人選手が欧州でプレーすること",
-        "日本人がワールドカップに出ること",
-        "男子の主要な欧州1部リーグで日本人が指揮を執ること",
-        "日本代表がベルギーと対戦すること"
-      ],
-      "answer": 2,
-      "explanation": "就任が決まれば、男子の主要な欧州1部リーグで日本人が指揮を執るのは初めてです。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261231-WDSGCCKGGFLTPK6V3DLIDMXUVY/"
-    },
-    {
-      "question": "「SecondBrain VoicePad」には、何が備わっていますか。",
-      "options": [
-        "画面とペンだけ",
-        "キーボードだけ",
-        "カメラとスピーカーだけ",
-        "5つのボタンとマイク"
+        "15％",
+        "25％",
+        "45％",
+        "35％"
       ],
       "answer": 3,
-      "explanation": "「SecondBrain VoicePad」は、5つのボタンとマイクを備えたデバイスです。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
+      "explanation": "追加関税は従来の25％から35％に引き上げる意向が示されました。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
     },
     {
-      "question": "ボタンの長押しでは、どのような使い方ができますか。",
+      "question": "追加関税の引き上げの対象は、どの国から輸入される自動車などですか。",
       "options": [
-        "電源を切る",
-        "音声入力をする",
-        "写真を撮る",
-        "画面を明るくする"
+        "カナダ",
+        "日本",
+        "ドイツ",
+        "メキシコ"
+      ],
+      "answer": 0,
+      "explanation": "対象はカナダから輸入される自動車などです。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
+    },
+    {
+      "question": "韓国の2026年の輸出総額は、世界で何位となる見通しですか。",
+      "options": [
+        "5位",
+        "4位",
+        "3位",
+        "2位"
       ],
       "answer": 1,
-      "explanation": "ボタンは単押しで起動、長押しで音声入力といった使い方ができます。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
+      "explanation": "韓国の輸出総額は過去最高で世界4位となる見通しです。",
+      "source": "毎日新聞",
+      "url": "https://news.yahoo.co.jp/articles/04ae23fb15d3ad6980151eaf9395d3562086c9c2"
+    },
+    {
+      "question": "韓国の輸出が大きく伸びた背景として挙げられているのは、何の輸出ですか。",
+      "options": [
+        "半導体",
+        "自動車",
+        "船舶",
+        "化粧品"
+      ],
+      "answer": 0,
+      "explanation": "半導体の輸出が大きく伸びたことが背景にあります。",
+      "source": "毎日新聞",
+      "url": "https://news.yahoo.co.jp/articles/04ae23fb15d3ad6980151eaf9395d3562086c9c2"
+    },
+    {
+      "question": "渋谷センター街の店に押し入ったのは、何人組とみられていますか。",
+      "options": [
+        "2人組",
+        "1人",
+        "3人組",
+        "4人組"
+      ],
+      "answer": 0,
+      "explanation": "店に押し入ったのは男とみられる2人組です。",
+      "source": "TBS NEWS DIG",
+      "url": "https://news.yahoo.co.jp/articles/7fae2aab24ab1a3c14f10cc8cdef6adaa95165ff"
+    },
+    {
+      "question": "奪われたとみられる金のネックレスなどは、およそいくら相当ですか。",
+      "options": [
+        "100万円相当",
+        "2000万円相当",
+        "500万円相当",
+        "1000万円相当"
+      ],
+      "answer": 3,
+      "explanation": "金のネックレスなど1000万円相当が奪われたとみられています。",
+      "source": "TBS NEWS DIG",
+      "url": "https://news.yahoo.co.jp/articles/7fae2aab24ab1a3c14f10cc8cdef6adaa95165ff"
+    },
+    {
+      "question": "ニューイヤー駅伝で優勝したのは、どのチームですか。",
+      "options": [
+        "ホンダ",
+        "サンベルクス",
+        "富士通",
+        "GMOインターネットグループ"
+      ],
+      "answer": 3,
+      "explanation": "GMOインターネットグループが優勝を果たしました。",
+      "source": "日刊スポーツ",
+      "url": "https://www.nikkansports.com/sports/athletics/news/202701010000711.html"
+    },
+    {
+      "question": "今大会から次回大会へのシード権が与えられるのは、何位までのチームですか。",
+      "options": [
+        "12位まで",
+        "8位まで",
+        "10位まで",
+        "5位まで"
+      ],
+      "answer": 2,
+      "explanation": "上位10位までのチームにシード権が与えられます。",
+      "source": "日刊スポーツ",
+      "url": "https://www.nikkansports.com/sports/athletics/news/202701010000711.html"
     }
   ]
 }
